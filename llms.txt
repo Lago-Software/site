@@ -22,6 +22,7 @@
 - [Logiciel de caisse pour restaurant : règles et choix](https://lago-caisse.fr/guides/logiciel-de-caisse-restaurant.html)
 - [Logiciel de réservation et de caisse pour escape game](https://lago-caisse.fr/guides/logiciel-reservation-escape-game.html)
 - [Logiciel de caisse pour boutique : les critères](https://lago-caisse.fr/guides/logiciel-de-caisse-boutique.html)
+- [Logiciel de caisse pour salle d'escalade](https://lago-caisse.fr/guides/logiciel-de-caisse-salle-d-escalade.html)
 - [Prix d'un logiciel de caisse en 2026](https://lago-caisse.fr/guides/prix-logiciel-de-caisse.html)
 - [Comment choisir un logiciel de caisse](https://lago-caisse.fr/guides/comment-choisir-logiciel-de-caisse.html)
 - [Contrôle de sécurité quotidien d'un parc de loisirs](https://lago-caisse.fr/guides/controle-securite-quotidien.html)
