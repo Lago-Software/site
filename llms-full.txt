@@ -734,7 +734,7 @@ URL : https://lago-caisse.fr/fonctionnalites/equipe.html
 
 Équipe
 Une équipe organisée, un planning que chacun a dans sa poche
-Construisez le planning par semaine type, repérez les créneaux en sous-effectif, validez les congés et échangez avec toute l’équipe au même endroit.
+Construisez le planning par semaine type, repérez les créneaux en sous-effectif, validez les congés, relevez les heures de chacun et échangez avec toute l’équipe au même endroit.
 Demander une démo gratuiteEssayer la caisse
 Démo gratuite et sans engagementTablette, ordinateur et mobileCaisse conforme
 Capture réelle de Lago · données de démonstration
@@ -750,6 +750,14 @@ Planning personnel
 Demandes de congés et échanges
 Chat d’équipe unique
 Capture réelle · données de démonstration
+Nouveau
+Feuille d’heures : les heures se remplissent toutes seules
+Chaque mois, les heures de chaque employé sont pré-remplies d’après le planning : il ne modifie que les jours où il a travaillé différemment, puis envoie sa feuille. Vous validez, et Lago prépare le tableau pour la paie.
+Heures pré-remplies d’après le planning
+Envoi en fin de mois, puis validation par le responsable
+Tableau pour la paie : contrat, heures supplémentaires, congés, maladie
+Export Excel, CSV et PDF
+Capture réelle de Lago · données de démonstration
 Et aussi
 Les détails qui font gagner du temps
 Comptes validés
