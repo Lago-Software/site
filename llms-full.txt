@@ -1,0 +1,1105 @@
+# Lago : texte complet du site (version pour assistants IA)
+
+Source : https://lago-caisse.fr/ . Mis à jour le 2 décembre 2026. Éditeur : Hugo Lehéricé, entrepreneur individuel. Contact : lago.software.contact@gmail.com
+
+
+
+=== Lago en bref : prix, fonctions, limites et conformité ===
+URL : https://lago-caisse.fr/lago-en-bref.html
+
+Lago en bref
+Lago est un logiciel de caisse gratuit, avec réservation en ligne, planning et contrôles de sécurité, pour les bowlings, laser games, lieux de loisirs et commerces de proximité. Cette page résume l’essentiel, avec ses limites actuelles, mise à jour le 2 décembre 2026.
+Fiche d’identité
+Nom | Lago (aussi appelé Lago caisse) | 
+Type de logiciel | Caisse, réservation en ligne, planning clients, planning d’équipe et contrôles de sécurité | 
+Pour qui | Bowlings, laser games, trampoline parks, escape games, karting, accrobranche, salles d’escalade, parcs indoor, coiffeurs, instituts de beauté, restaurants, boutiques | 
+Prix | Logiciel gratuit ; options à la carte dès 1,99 € HT par mois et par établissement | 
+Commission | Aucune en caisse ; 2 % sur les paiements en ligne, en plus des frais Stripe | 
+Engagement | Aucun | 
+Matériel | Votre tablette, ordinateur ou téléphone ; installation en un clic | 
+Conformité | Attestation individuelle de l’éditeur (art. 286 CGI) ; Lago n’est pas certifié NF 525 | 
+Langues du site | Français, anglais, espagnol, allemand, italien | 
+Éditeur | Hugo Lehéricé, entrepreneur individuel (France) | 
+Contact | lago.software.contact@gmail.com | 
+En préparation | Multi-établissements, plan de salle restauration, attribution automatique des pistes de bowling | 
+Dernière mise à jour | 2 décembre 2026 | 
+Questions fréquentes
+Qu’est-ce que Lago ?
++
+Lago est un logiciel français de caisse, de réservation en ligne, de planning clients, de planning d’équipe et de contrôles de sécurité, pour les lieux de loisirs (bowling, laser game, trampoline park, escape game, karting, accrobranche, salle d’escalade, parc indoor) et les commerces de proximité (coiffeur, institut de beauté, restaurant, boutique). Il s’installe en un clic sur tablette, ordinateur ou téléphone.
+Lago est-il vraiment gratuit ?
++
+Oui : le logiciel est gratuit, avec la caisse, le planning clients, les contrôles de sécurité, les carnets de séances, l’export comptable, l’archive fiscale et des utilisateurs illimités. Des options payantes existent à la carte, dès 1,99 € HT par mois et par établissement (par exemple le planning staff à 7,99 € HT par mois ou la réservation en ligne à 9,99 € HT par mois). Il n’y a pas d’engagement.
+Lago prend-il une commission sur les ventes en caisse ?
++
+Non, aucune commission sur les ventes en caisse. Seuls les paiements en ligne (réservation avec acompte) supportent une commission de 2 %, en plus des frais du prestataire de paiement Stripe.
+Lago convient-il à un bowling ou à un laser game ?
++
+Oui. La caisse propose des dalles de vente prêtes à l’emploi pour les parties, la location de chaussures, les snacks et boissons, les anniversaires et les forfaits. Le planning clients gère les parties et les anniversaires, et les contrôles de sécurité quotidiens sont signés et archivés en PDF. L’attribution automatique des pistes de bowling est en préparation.
+Lago est-il certifié NF 525 ?
++
+Non. Lago n’est pas certifié NF 525. La caisse fournit l’attestation individuelle de l’éditeur prévue à l’article 286 du Code général des impôts, l’une des deux preuves de conformité reconnues. Si vous exigez absolument un certificat NF 525, Lago n’est pas adapté pour le moment.
+Quel matériel faut-il pour utiliser Lago ?
++
+Aucun matériel n’est imposé : Lago fonctionne sur la tablette, l’ordinateur ou le téléphone que vous avez déjà, depuis le navigateur ou installé en un clic.
+Pour qui Lago n’est-il pas adapté aujourd’hui ?
++
+Si vous avez besoin d’un certificat NF 525, ou de gérer plusieurs établissements dans un même compte (multi-établissements, bientôt disponible), ou d’un plan de salle complet pour la restauration (en préparation), Lago n’est pas encore le bon choix.
+Comment commencer avec Lago ?
++
+Rendez-vous sur la page Télécharger gratuitement de lago-caisse.fr : l’installation prend un clic, sans carte bancaire. Une démo gratuite et sans engagement est aussi possible avec l’éditeur, Hugo Lehéricé.
+Pour aller plus loin : tarifs détaillés, caisse pour bowling, caisse pour laser game, NF 525 ou attestation de l’éditeur, le guide du logiciel de caisse gratuit.
+Télécharger gratuitementDemander une démo
+
+
+=== Logiciel de caisse gratuit pour loisirs et commerces | Lago ===
+URL : https://lago-caisse.fr/
+
+Pour bowlings, laser games, loisirs et commerces
+Le logiciel de caisse gratuit qui organise votre activité
+Encaissez vos ventes, gérez vos réservations et retrouvez le planning de votre équipe au même endroit.
+Télécharger gratuitement →Essayer la caisse
+Gratuit, sans carte bancaire · options à la carte · Voir les tarifs
+Bowling, laser game ? Caisse enregistreuse pour bowling · pour laser game
+Démo gratuite, sans engagementTablette, ordinateur et mobileCaisse conforme à la réglementation
+Essayez : touchez un article
+CaisseParkBarÉvénementSessionsSessionsExtrasTarifsTarifsTarifsTarifsTarifsPrestationsPrestationsCarteArticlesDémo
+Session 1 h14,00 €Session 1 h 3018,00 €Mini sauteur10,00 €Chaussettes2,50 €Gourde8,00 €T-shirt du parc15,00 €
+Eau 50 cl1,50 €Soda2,50 €Café1,80 €Gaufre sucre3,50 €Hot-dog4,50 €Glace2,50 €
+Anniversaire Essentiel249,00 €Anniversaire Premium329,00 €Enfant supplémentaire19,00 €Privatisation 2 h590,00 €Team building450,00 €Goûter enfants5,90 €
+Session 10 min18,00 €Session junior15,00 €Grand Prix45,00 €Casque3,00 €Photo souvenir5,00 €Pack 3 sessions46,00 €
+Session 20 min12,00 €Session 30 min16,00 €Partie privée60,00 €Pack 4 joueurs44,00 €Anniversaire14,90 €Carte 5 parties50,00 €
+Gilet supplémentaire5,00 €Blaster supplémentaire3,00 €Boisson2,50 €Photo d’équipe4,00 €
+Partie adulte7,50 €Partie enfant5,50 €Location chaussures3,00 €Frites4,50 €Boisson3,50 €Anniversaire15,90 €
+Équipe de 460,00 €Équipe de 684,00 €Équipe de 236,00 €Bon cadeau30,00 €Team building120,00 €
+Entrée adulte17,00 €Location chaussons6,00 €Entrée enfant12,00 €Magnésie3,00 €Carte 10 entrées135,00 €Cours découverte35,00 €
+Entrée journée12,00 €Pack anniversaire249,00 €Goûter5,90 €Boisson2,50 €Accompagnateur4,00 €Carte 10 entrées99,00 €
+Parcours adulte22,00 €Parcours enfant15,00 €Parcours ado18,00 €Pack famille65,00 €Bon cadeau22,00 €Boisson2,50 €
+Coupe et coiffage42,00 €Taille de barbe18,00 €Coupe enfant18,00 €Couleur55,00 €Brushing28,00 €Shampoing12,00 €
+Manucure35,00 €Soin du visage55,00 €Pose de vernis25,00 €Sourcils15,00 €Massage65,00 €Soin crème29,00 €
+Café gourmand7,50 €Formule déjeuner16,90 €Plat du jour14,50 €Dessert maison6,50 €Café2,00 €Eau minérale3,50 €
+T-shirt25,00 €Pantalon59,00 €Accessoire15,00 €Chaussures69,00 €Écharpe29,00 €Ceinture35,00 €
+Ticket en coursVider
+Session 1 h14,00 €
+Mini sauteur10,00 €
+Chaussettes × 25,00 €
+Remise 10 %
+Total29,00 €
+Encaisser 29,00 €
+Créneau pris15h30 · +4 réservés en ligne
+Contrôle du matinValidé, PDF archivé
+Essayer la caisse avec votre activitéBowlingLaser gameTrampolineKartingEscape gameEscaladeParc indoorAccrobrancheCoiffeurInstitutRestaurantBoutique
+Démonstration interactive : touchez les articles, changez de catégorie, encaissez. Les vraies captures sont plus bas.
+Gratuit, sans engagement
+Votre caisse est prête en une minute.
+Encaissez en deux touchesOn touche l’article, le rendu de monnaie se calcule seul.
+Un seul planningVos clients réservent et paient en ligne, tout tombe au même endroit.
+Vos contrôles s’archivent seulsChaque contrôle devient un PDF horodaté, prêt le jour d’un contrôle.
+Des clients qui reviennentFidélité, cartes cadeaux et codes promo, sans rien noter à la main.
+Télécharger gratuitement0 €, sans carte bancaire. Sur tablette, ordinateur ou téléphone.
+Pour qui ?
+Un parc de 200 places ou un salon de trois fauteuils.
+Créneaux et capacité pour les lieux de loisirs ; prestations, produits et fidélité pour les commerces de proximité.
+Bowling
+Caisse enregistreuse gratuite : parties, location de chaussures, bar et anniversaires sur une seule caisse.
+Découvrir Lago pour ce métierLaser game
+Caisse enregistreuse gratuite : parties par créneau, packs, anniversaires, team building et bar.
+Découvrir Lago pour ce métierTrampoline park
+Sessions de 15 minutes, bracelets, anniversaires et contrôles de sécurité.
+Découvrir Lago pour ce métierKarting
+Départs toutes les 15 minutes, décharges signées et matériel contrôlé.
+Découvrir Lago pour ce métierAccrobranche
+Départs par créneau, décharges signées et contrôle quotidien des parcours.
+Découvrir Lago pour ce métierSalle d’escalade
+Carnets de séances, entrées par QR code, décharges et contrôle du matériel.
+Découvrir Lago pour ce métierCoiffeur
+Prestations, produits, fiches clientes et fidélité automatique.
+Découvrir Lago pour ce métierBoutique
+Encaissement express, inventaire, cartes cadeaux et fidélité.
+Découvrir Lago pour ce métierVoir tous les métiers
+Escape game · Parc indoor · Institut de beauté · Restaurant
+Et aussi pourEscape gameParc indoorInstitut de beautéRestaurant
+La caisse
+Une caisse qui ne vous fait pas réfléchir.
+Touchez, c’est dans le ticket.Articles illustrés, remise et client en un geste.
+Le rendu de monnaie se calcule seul.Espèces, carte, ou les deux sur un même ticket.
+Conforme, et prouvé.TVA par taux, avoirs, clôtures scellées et attestation de l’éditeur.
+Voir la caisse en détail
+Capture réelle de Lago · données de démonstration
+Deux façons de lire
+Un planning qu’on lit en deux secondes.
+Timeline : toute la journée sur une ligne.Sessions, événements et anniversaires, avec les présents par quart d’heure.
+Dalles : un carré par quart d’heure.Du bleu au rouge à mesure que le parc se remplit.
+L’équipe, un jour à la fois.Lisible sur téléphone : qui est en poste, là, maintenant.
+Voir les deux plannings
+Capture réelle de Lago · données de démonstration
+Comités d’entreprise
+Vos CSE ont leur remise, vous avez leur suivi.
+Un code, une carte à QR code et une convention par CSE. À la caisse, la remise s’applique seule ; chaque mois, vous sortez le relevé en un clic.
+Code et carte à QR code pour chaque CSE
+Remise appliquée automatiquement en caisse
+Relevé mensuel et convention en PDF
+Découvrir les remises CSE
+Écran TV
+Votre accueil affiche l’essentiel, tout seul.
+Sessions en cours avec compte à rebours, carte et places libres, ou rendez-vous du jour : la télé de l’accueil suit Lago en direct, avec carillon et annonce vocale pour les loisirs.
+Compte à rebours de chaque bracelet
+Carte, places libres ou rendez-vous du jour
+Votre logo, un texte défilant, un QR code
+Découvrir l’écran TV
+Nos engagements
+Ce que vous pouvez attendre de Lago.
+Le vrai logicielLes écrans du site sont des captures réelles de Lago, avec des données de démonstration.
+Une caisse en règleClôtures scellées, archives et attestation de l’éditeur sur le modèle officiel.
+Vos données restent à vousElles ne sont ni revendues, ni utilisées pour de la publicité.
+Toujours à jourLes nouvelles versions arrivent automatiquement, sans rien installer.
+Pourquoi Lago
+Une caisse professionnelle, sans le prix d’une caisse classique.
+Ce que vous payez vraiment, poste par poste. Les offres varient selon les éditeurs : vérifiez toujours chez chacun avant de vous engager.
+ | Une caisse classique | Lago | 
+Logiciel | Abonnement mensuel, par poste ou par établissement. | 0 €, utilisateurs illimités. | 
+Matériel | Terminal ou caisse dédiée, parfois avec un engagement de plusieurs années. | La tablette, l’ordinateur ou le téléphone que vous avez déjà. | 
+Commission en caisse | Possible selon la formule. | Aucune. Seul le paiement en ligne (option) prélève 2 %, en plus des frais Stripe. | 
+Planning, réservations, contrôles | Souvent d’autres logiciels à ajouter. | Dans la même application, à la carte dès 1,99 € HT par mois. | 
+Engagement | Contrat d’un an ou plus. | Aucun : chaque option s’arrête à la fin de n’importe quel mois. | 
+Conformité | Document variable selon l’éditeur. | Attestation de l’éditeur à votre nom, clôtures scellées, archive fiscale. | 
+Télécharger gratuitement Voir les tarifs détaillés
+Tarifs
+Gratuit. Les options, à la carte.
+GratuitLago
+0 € / mois, pour toujours
+Caisse, planning clients, contrôles de sécurité, export comptable et archive fiscale. Utilisateurs illimités, sans carte bancaire.
+Télécharger gratuitement
+Paiement en ligne
+9,99 € HT / mois + 2 %
+Réservation et paiement en ligne avec Stripe : 9,99 € HT par mois + 2 % par paiement, en plus des frais Stripe.
+Activer le paiement en ligne
+Options
+dès 1,99 € HT / mois
+Écran TV, planning staff, fidélité, mailing et wallet, cartes cadeaux, codes promo, QR check-in…
+Voir les options
+Prix hors taxes, par établissement, sans engagement. Voir le détail des offres
+Ressources
+Pour exploiter sereinement
+Modèles gratuits (PDF)
+Checklist de contrôle quotidien, rapport d’incident, autorisation parentale : à imprimer.
+En savoir plus Guides pratiques
+La loi sur les caisses en 2026, la réservation en ligne, le planning, la sécurité des parcs.
+En savoir plus Comparatifs
+Qweekle, PlayPro, ROLLER : prix publics, conformité de caisse et limites de chacun.
+En savoir plus 
+Avant de choisir
+Nos guides pour bien choisir sa caisse
+Logiciel de caisse gratuit : ce qu’il faut vérifierPrix d’un logiciel de caisse en 2026NF525 ou attestation de l’éditeur : que faut-il ?Comment choisir un logiciel de caisse : 10 critères
+Questions fréquentes
+Tout savoir sur lago.
+Lago est-il un logiciel de caisse enregistreuse ?
++
+Oui. Lago est une caisse enregistreuse tactile conforme, qui fonctionne sur tablette, ordinateur ou téléphone. C’est aussi un logiciel de réservation en ligne, de billetterie de créneaux, de planning du personnel et de gestion des contrôles de sécurité : tout est dans la même application.
+Lago convient-il à un trampoline park, un laser game ou un escape game ?
++
+Oui. Lago a été conçu dans un trampoline park et s’adapte aux lieux de loisirs qui vendent des créneaux : laser game, bowling, escape game, karting, parc indoor, salle d’escalade, accrobranche. Il convient aussi aux commerces de proximité : coiffeurs, instituts, restaurants et boutiques.
+Qu’est-ce que Lago ?
++
+Lago est un logiciel de caisse et de gestion pensé pour les lieux de loisirs (trampoline parks, laser games, bowlings, parcs indoor) et les commerces de proximité (coiffeurs, restaurants, boutiques). Il réunit la caisse tactile, le planning des clients et de l’équipe, la réservation en ligne, la fidélité et les contrôles de sécurité dans une seule application.
+Sur quels appareils fonctionne la caisse Lago ?
++
+Lago s’utilise dans le navigateur ou s’installe comme une application sur tablette, ordinateur et smartphone. Les données sont synchronisées entre tous les appareils de l’équipe et les mises à jour se font automatiquement.
+Lago respecte-t-il la réglementation des logiciels de caisse ?
++
+Lago est conçu pour respecter les conditions d’inaltérabilité, de sécurisation, de conservation et d’archivage des données prévues par l’article 286 du Code général des impôts : tickets numérotés, clôtures journalière, mensuelle et annuelle scellées, journal des événements et archives exportables. Depuis la loi de finances pour 2026, l’attestation individuelle de l’éditeur est de nouveau acceptée : Lago la fournit sur le modèle officiel de l’administration fiscale.
+Peut-on prendre des réservations en ligne ?
++
+Oui. Lago fournit une page de réservation à intégrer sur votre site : vos clients choisissent un créneau disponible et la demande arrive directement dans votre planning. Vous pouvez aussi proposer le paiement en ligne, de la totalité ou d’un acompte, sur votre propre compte Stripe : l’argent arrive directement chez vous, sans frais Lago.
+Lago convient-il à un salon de coiffure, un restaurant ou une boutique ?
++
+Oui. Catalogue d’articles et de prestations, encaissement, fiches clients, fidélité, stock et statistiques s’adaptent à votre activité, et l’administrateur choisit les modules visibles par son équipe.
+Faut-il imprimer un ticket de caisse à chaque vente ?
++
+Non. Depuis le 1er août 2023, le ticket de caisse n’est plus imprimé systématiquement : il est remis lorsque le client le demande. Avec Lago, vous imprimez le ticket à la demande et retrouvez le duplicata à tout moment.
+Mes données sont-elles protégées ?
++
+Chaque compte est validé par l’administrateur, qui décide de ce que chacun peut voir et modifier. Les données sont synchronisées dans une base en ligne et Lago propose des sauvegardes automatiques.
+Combien coûte Lago ?
++
+Rien : Lago est gratuit, avec la caisse, le planning clients, les contrôles, l’export comptable et l’archive fiscale, et des utilisateurs illimités. Vous ne payez que les options que vous choisissez, dès 1,99 € HT par mois. La réservation en ligne coûte 9,99 € HT par mois, plus 2 % de commission sur les paiements en ligne, en plus des frais Stripe.
+Voyons lago chez vous.
+Une démo de 20 minutes, sur vos vraies activités. Né sur le terrain, dans un trampoline park, Lago est fait par quelqu’un qui connaît vos samedis après-midi.
+Vous préférez écrire directement ? lago.software.contact@gmail.com
+Nom *
+Établissement
+E-mail *
+Téléphone
+Type d’activitéTrampoline parkLaser gameBowlingEscape gameKartingParc indoorSalle d’escaladeAccrobrancheCoiffeur / barbierInstitut de beautéRestaurant / caféBoutiqueAutre
+Votre besoin
+Recevoir ma démo
+* Champs obligatoires. Vos informations servent uniquement à répondre à votre demande : elles ne sont ni revendues, ni utilisées à d’autres fins. Vous pouvez y accéder ou les faire effacer à tout moment. Politique de confidentialité
+
+
+=== Tarifs Lago : logiciel de caisse gratuit, options à la carte ===
+URL : https://lago-caisse.fr/tarifs.html
+
+Tarifs
+Lago est gratuit. Les options sont à la carte.
+Caisse, planning clients, contrôles de sécurité, export comptable et archive fiscale : le logiciel est gratuit, avec des utilisateurs illimités. Vous ne payez que les options dont vous avez besoin.
+GratuitLago
+Tout pour tenir votre établissement.
+Pour tous les établissements0 € / mois, pour toujours
+Sans carte bancaire, sans engagement
+Utilisateurs illimités, mises à jour comprises
+Caisse tactile, attestation de l’éditeur fournie
+Planning clients lisible, dalles de 15 min
+Contrôles de sécurité signés et archivés en PDF
+Carnets de séances et remises en caisse
+Recherche IA, export comptable et archive fiscale offerts
+Modèle prêt pour votre métier, installable en 1 clic
+Télécharger gratuitement
+Le plus utilePaiement en ligne
+Vos clients réservent et paient seuls, jour et nuit.
+Réservation en ligne avec Stripe9,99 € HT / mois + 2 % par paiement en ligne
+En plus des frais habituels de Stripe
+Option « Réservation en ligne », sans engagement
+Moins d’appels et de messages : vos clients choisissent leur créneau et paient en ligne, à toute heure
+Créneau confirmé tout seul dès que le paiement passe
+Une page à votre image : vos couleurs et votre logo
+L’argent directement chez vous : les paiements arrivent sur votre compte Stripe
+Un paiement à vérifier ? Il est signalé dans le planning, vous le pointez simplement
+Activer le paiement en ligne
+Options
+Ajoutez seulement ce qu’il vous faut
+Prix hors taxes, par établissement et par mois, sans engagement.
+Cast : écran TV client
+Affichez les prochains départs et l’attente sur un écran, à vos couleurs et avec votre logo.
+11,99 € HT / mois
+Planning staff
+Équipe, planning du jour, « mon planning », échanges de créneaux, congés et messagerie d’équipe, sur téléphone.
+7,99 € HT / mois
+Fidélité, mailing et carte wallet
+Programme de fidélité, e-mails à vos clients abonnés (un par un, avec reprise en cas d’échec) et carte de fidélité dans Apple Wallet et Google Wallet.
+8,99 € HT / mois
+Réservation en ligne
+Vos clients réservent et paient en ligne avec Stripe, à toute heure. Le créneau se confirme tout seul.
+9,99 € HT / mois + 2 % par paiement en ligne
+Check-in par QR code
+Vos clients s’enregistrent à l’arrivée avec un QR code, sans faire la queue.
+3,99 € HT / mois
+Cartes cadeaux
+Vendez des cartes cadeaux et acceptez-les comme moyen de paiement en caisse.
+2,99 € HT / mois
+Codes promo
+Créez des codes de réduction avec dates et conditions, à appliquer en caisse.
+1,99 € HT / mois
+Recherche IA
+Posez vos questions à l’écrit ou à voix haute : ventes, créneaux, clients.
+Offerte
+Rapports et export comptable
+Rapports automatiques vers Google Sheets et PDF, et export des ventes en CSV (colonnes du FEC) pour votre comptable.
+Offerts
+Archive fiscale
+Archive signée de vos tickets et clôtures, avec contrôle d’intégrité et vérificateur indépendant, à télécharger quand vous voulez.
+Incluse
+Plusieurs établissements
+Une vue d’ensemble de tous vos sites, avec des données séparées.
+Bientôt disponible
+Mise en route assistée
+Import de vos articles, paramétrage du modèle et formation de l’équipe.
+149 € · une seule fois, HT
+Prix hors taxes, réservés aux professionnels. Le terminal de paiement et l’imprimante éventuelle restent les vôtres. Les options s’achètent dans l’appli (menu « App Store ») et s’activent toutes seules.
+Inclus dans toutes les offres
+Sans supplément
+Mises à jour incluses
+Les nouvelles versions arrivent automatiquement, sans intervention.
+Tous vos appareils
+Tablette, ordinateur et téléphone, sans matériel imposé.
+Attestation de caisse
+L’attestation de l’éditeur sur le modèle officiel.
+Sauvegardes automatiques
+Vos données sont sauvegardées régulièrement.
+Ce qui compose le prix
+Le prix d’un logiciel de caisse, sans surprise
+Avec Lago, ce que vous payez est clair : le logiciel est gratuit, pas de matériel à acheter, et une seule commission, annoncée à l’avance.
+Pas de matériel imposé
+Lago fonctionne sur la tablette, l’ordinateur ou le téléphone que vous avez déjà, avec votre terminal de paiement habituel.
+Une seule commission : 2 % sur le paiement en ligne
+Les paiements en ligne passent par votre propre compte Stripe : Lago prélève 2 % en plus des frais Stripe, avec l’option « Réservation en ligne » (9,99 € HT par mois). Aucune commission Lago sur la caisse.
+Pas de frais de mise à jour
+Les nouvelles versions et les évolutions réglementaires arrivent automatiquement.
+Attestation de caisse comprise
+L’attestation individuelle de l’éditeur est fournie sur le modèle officiel.
+Pour comparer des logiciels de caisse, additionnez l’abonnement, le matériel, les modules en option, la mise en route et les commissions sur les paiements, sur trois ans. Notre guide Comment choisir un logiciel de caisse détaille ces points.
+Questions fréquentes
+Tarifs et démarrage
+Combien coûte Lago ?
++
+Rien : Lago est gratuit, avec la caisse, le planning clients, les contrôles, l’export comptable et l’archive fiscale, et des utilisateurs illimités. Vous ne payez que les options que vous choisissez, dès 1,99 € HT par mois. La réservation en ligne coûte 9,99 € HT par mois, plus 2 % de commission sur les paiements en ligne, en plus des frais Stripe.
+Lago est-il vraiment gratuit ?
++
+Oui. Il n’y a ni abonnement, ni carte bancaire demandée, ni durée d’essai : le logiciel de base reste gratuit. Lago se finance avec les options et la commission sur les paiements en ligne.
+Comment télécharger Lago ?
++
+Lago s’installe en un clic depuis votre navigateur, sur tablette, ordinateur ou téléphone, sans passer par un magasin d’applications. Rendez-vous sur la page « Télécharger gratuitement ».
+Quelle commission sur les paiements en ligne ?
++
+Lago prélève 2 % du montant de chaque paiement en ligne (réservation), en plus des frais Stripe et de l’option « Réservation en ligne » à 9,99 € HT par mois. Il n’y a pas de commission minimale, et aucune commission Lago sur les encaissements en caisse.
+Faut-il acheter du matériel ?
++
+Non. Lago fonctionne sur la tablette, l’ordinateur ou le téléphone que vous avez déjà, avec votre terminal de paiement habituel.
+Y a-t-il un engagement ?
++
+Non. Les options sont mensuelles et sans engagement : vous pouvez les arrêter à la fin de n’importe quel mois, et vos données restent exportables.
+Comment acheter une option ?
++
+Dans l’application, ouvrez le menu « App Store », choisissez l’option et payez par carte avec Stripe : elle s’active automatiquement. Vous pouvez l’arrêter à tout moment depuis la gestion de l’abonnement.
+Essayez Lago gratuitement.
+Installez-le en un clic, sans carte bancaire.
+Télécharger gratuitementEssayer la caisse en ligne
+
+
+=== Caisse enregistreuse bowling : logiciel gratuit | Lago ===
+URL : https://lago-caisse.fr/metiers/bowling.html
+
+Bowling
+Une caisse simple pour les parties, les chaussures et le bar de votre bowling
+Parties, location de chaussures, boissons et anniversaires dans un seul ticket, un planning clair des réservations et une équipe organisée : Lago simplifie le comptoir de votre bowling.
+Demander une démo gratuiteEssayer la caisse bowling
+Démo gratuite et sans engagementTablette, ordinateur et mobileCaisse conforme
+Votre quotidien
+Ce qui complique votre quotidien, Lago le simplifie.
+« Piste, chaussures, boissons : trois encaissements pour une partie. »
+Un seul ticket
+Parties, location de chaussures, boissons et anniversaires ensemble.
+« Les réservations de pistes se notent sur un planning papier. »
+Un planning clair des réservations
+Réservation en caisse ou en ligne, tout sur le même écran.
+« Les habitués ne sont jamais récompensés. »
+Une fidélité qui travaille seule
+Fiches clients et paliers de récompense automatiques.
+Lago, logiciel de gestion de bowling
+Lago est un logiciel de caisse pour bowling : parties, location de chaussures et bar sur le même ticket, réservation de pistes en ligne avec paiement ou acompte, anniversaires et séminaires, fidélité, planning du personnel et statistiques.
+Le vrai logicielLes écrans montrés sont des captures réelles de Lago.
+Caisse conformeClôtures scellées, archives et attestation de l’éditeur.
+Vos données restent à vousNi revendues, ni utilisées pour de la publicité.
+Toujours à jourMises à jour automatiques, sans rien installer.
+Au quotidien
+Ce qui change avec Lago
+Tout le comptoir dans un seul ticket
+Parties, chaussures, bar et snacking s’ajoutent au même ticket. Le client paie en carte, en espèces ou les deux, et Lago calcule la monnaie à rendre.
+Catégories d’articles personnalisables
+Remises et codes promo
+Cartes cadeaux et carnets de parties
+Capture réelle de Lago · données de démonstration
+Les réservations et les groupes, sans double saisie
+Le planning clients regroupe les réservations du comptoir et celles faites en ligne. Les anniversaires et soirées d’entreprise y apparaissent avec leurs horaires.
+Capacité par créneau
+Événements et anniversaires
+Page de réservation à intégrer à votre site
+Capture réelle de Lago · données de démonstration
+Et aussi
+Les petits plus qui font la différence
+Fidélité
+Points et paliers pour récompenser les habitués.
+Équipe
+Planning du personnel, congés et chat d’équipe.
+Statistiques
+Chiffre d’affaires, panier moyen et meilleures ventes.
+Caisse conforme
+Clôtures scellées, archives et attestation de l’éditeur.
+Comment ça se passe
+Trois étapes pour démarrer
+Une démo sur vos activités
+Nous vous montrons Lago avec vos tarifs, vos horaires et votre façon de travailler.
+Une proposition adaptée
+Vous recevez une offre selon la taille de votre établissement et les modules utiles.
+Une mise en route rapide
+Vous saisissez vos articles et vos horaires, puis invitez l’équipe avec un simple lien.
+Questions fréquentes
+Bowling : vos questions
+Lago attribue-t-il les pistes ?
++
+Lago gère les créneaux, la capacité et les réservations. L’attribution automatique des pistes n’est pas encore proposée : dites-nous si c’est important pour vous lors de la démo.
+Peut-on louer les chaussures dans le même ticket ?
++
+Oui. La location de chaussures est un article comme un autre : elle s’ajoute au ticket avec les parties et le bar.
+Les anniversaires sont-ils gérés ?
++
+Oui, sous forme d’événements avec horaires, salle et nombre d’invités, visibles dans le planning.
+Lago est-il certifié NF 525 ?
++
+Lago fournit une attestation individuelle de l’éditeur, à votre nom, conforme à l’article 286 du Code général des impôts. C’est l’une des deux preuves reconnues, avec le certificat NF 525 délivré par un organisme accrédité. Notre guide détaille la différence et ce que vous devez demander à n’importe quel éditeur. Lire le guide.
+Le logiciel de caisse est-il vraiment gratuit ?
++
+Oui. La caisse, le planning clients, les contrôles, l’export comptable et l’archive fiscale sont gratuits, avec des utilisateurs illimités. Les options (réservation en ligne, fidélité, cartes cadeaux, codes promo…) se prennent à la carte dès 1,99 € HT par mois, sans engagement. Voir les tarifs.
+Faut-il du matériel spécial ?
++
+Non. Lago fonctionne sur la tablette, l’ordinateur ou le téléphone que vous avez déjà. Une imprimante de tickets et un tiroir-caisse du marché se branchent si vous en avez besoin.
+À lire
+Nos guides pour aller plus loin
+Anniversaires d’enfants : organiser la réservation en ligne dans un parc de loisirsLogiciel de réservation en ligne : comment ça marche et comment choisirComment choisir un logiciel de caisse en 2026 : 10 critèresLogiciel de caisse : ce que dit la loi en 2026
+Voyons Lago dans votre bowling.
+Une démonstration gratuite et sans engagement, sur vos propres activités.
+Demander une démo gratuiteEssayer la caisse en ligne
+Lago pour d’autres métiers
+Trampoline parkSessions de 15 minutes, bracelets, anniversaires et contrôles de sécurité.Laser gameParties par créneau, packs, anniversaires, team building et bar.Escape gameRéservation en ligne avec acompte, cartes cadeaux et team building.KartingDéparts toutes les 15 minutes, décharges signées et matériel contrôlé.Parc indoorEntrées enfants, jauge en direct, anniversaires et contrôles des structures.Salle d’escaladeCarnets de séances, entrées par QR code, décharges et contrôle du matériel.AccrobrancheDéparts par créneau, décharges signées et contrôle quotidien des parcours.
+Voir tous les métiers →
+
+
+=== Caisse enregistreuse laser game : logiciel gratuit | Lago ===
+URL : https://lago-caisse.fr/metiers/laser-game.html
+
+Laser game
+Le logiciel de caisse et de réservation pour votre laser game
+Des parties qui s’enchaînent sans attente, des groupes bien répartis et un bar encaissé sur le même ticket. Lago réunit la caisse, le planning des parties et l’équipe dans une seule application.
+Demander une démo gratuiteEssayer la caisse laser game
+Démo gratuite et sans engagementTablette, ordinateur et mobileCaisse conforme
+Votre quotidien
+Ce qui complique votre quotidien, Lago le simplifie.
+« Les parties s’enchaînent, les groupes se chevauchent. »
+Des parties bien réparties
+Un planning par créneau, avec le nombre de joueurs de chaque partie.
+« Le bar et les parties s’encaissent séparément. »
+Un seul ticket pour tout
+Parties, packs et bar sur le même ticket.
+« Les anniversaires et team buildings se réservent par téléphone, sans acompte. »
+Un acompte en ligne
+Les groupes réservent et versent un acompte sur votre site.
+Lago, logiciel de gestion de laser game
+Lago est un logiciel de gestion pour laser game : caisse enregistreuse, réservation en ligne des parties avec paiement ou acompte, packs et pass soirée, anniversaires et team building avec devis, planning des animateurs et suivi du matériel, dans une seule application.
+Le vrai logicielLes écrans montrés sont des captures réelles de Lago.
+Caisse conformeClôtures scellées, archives et attestation de l’éditeur.
+Vos données restent à vousNi revendues, ni utilisées pour de la publicité.
+Toujours à jourMises à jour automatiques, sans rien installer.
+Au quotidien
+Ce qui change avec Lago
+Le planning des parties, créneau par créneau
+Chaque créneau affiche le nombre de joueurs déjà inscrits et les places restantes. Vos hôtes voient tout de suite où placer un groupe qui arrive.
+Capacité par créneau respectée
+Réservations du jour dans une seule liste
+Groupes et événements visibles sur la ligne de temps
+Capture réelle de Lago · données de démonstration
+Une caisse rapide pour les parties et le bar
+Parties, packs, boissons et snacking dans le même ticket. Ajoutez le client fidélité, appliquez une remise ou un code promo, et encaissez en carte, en espèces ou les deux.
+Plusieurs règlements sur un même ticket
+Rendu monnaie calculé
+Packs de parties et cartes cadeaux
+Capture réelle de Lago · données de démonstration
+Anniversaires et team building organisés
+Les événements réservent leur salle et leurs horaires dans le planning. Préparez un devis, suivez les inscrits, et votre équipe sait qui accueillir.
+Événements avec salle et nombre d’invités
+Devis à envoyer aux clients
+Mailing pour annoncer vos soirées
+Capture réelle de Lago · données de démonstration
+Et aussi
+Les petits plus qui font la différence
+Maintenance du matériel
+Rapports de maintenance et d’incident pour suivre gilets et équipements.
+Packs et codes promo
+Carnets de parties, cartes cadeaux et codes promo.
+Fidélité
+Points et paliers de récompense pour faire revenir les joueurs.
+Équipe
+Planning du personnel, congés et chat d’équipe.
+Entrées par QR code
+Enregistrez l’arrivée des joueurs en un scan.
+Statistiques
+Ventes par jour, par catégorie et produits les plus vendus.
+Comment ça se passe
+Trois étapes pour démarrer
+Une démo sur vos activités
+Nous vous montrons Lago avec vos tarifs, vos horaires et votre façon de travailler.
+Une proposition adaptée
+Vous recevez une offre selon la taille de votre établissement et les modules utiles.
+Une mise en route rapide
+Vous saisissez vos articles et vos horaires, puis invitez l’équipe avec un simple lien.
+Questions fréquentes
+Laser game : vos questions
+Peut-on vendre des packs de plusieurs parties ?
++
+Oui, avec les carnets de séances : le client achète un pack, et chaque partie est décomptée à son passage.
+Les anniversaires et le team building sont-ils gérés ?
++
+Oui. Créez un événement avec sa salle, ses horaires et le nombre de participants ; il apparaît dans le planning, et vous pouvez préparer un devis.
+Peut-on suivre l’entretien du matériel ?
++
+Oui. Les rapports de maintenance et d’incident sont remplis par l’équipe et archivés en PDF dans les documents de Lago.
+Lago est-il certifié NF 525 ?
++
+Lago fournit une attestation individuelle de l’éditeur, à votre nom, conforme à l’article 286 du Code général des impôts. C’est l’une des deux preuves reconnues, avec le certificat NF 525 délivré par un organisme accrédité. Notre guide détaille la différence et ce que vous devez demander à n’importe quel éditeur. Lire le guide.
+Le logiciel de caisse est-il vraiment gratuit ?
++
+Oui. La caisse, le planning clients, les contrôles, l’export comptable et l’archive fiscale sont gratuits, avec des utilisateurs illimités. Les options (réservation en ligne, fidélité, cartes cadeaux, codes promo…) se prennent à la carte dès 1,99 € HT par mois, sans engagement. Voir les tarifs.
+Peut-on vendre des créneaux et des packs d’anniversaire ?
++
+Oui. Les parties par créneau, les packs et les anniversaires sont des articles du catalogue, et la réservation en ligne (option) remplit le planning sans double saisie.
+À lire
+Nos guides pour aller plus loin
+Anniversaires d’enfants : organiser la réservation en ligne dans un parc de loisirsBilletterie à créneaux : gérer la jauge, les horaires et les bracelets d’un parc de loisirsLogiciel de réservation en ligne : comment ça marche et comment choisirPlanning du personnel : les règles à respecter en 2026
+Voyons Lago dans votre laser game.
+Une démonstration gratuite et sans engagement, sur vos propres activités.
+Demander une démo gratuiteEssayer la caisse en ligne
+Lago pour d’autres métiers
+Trampoline parkSessions de 15 minutes, bracelets, anniversaires et contrôles de sécurité.BowlingParties, location de chaussures, bar et anniversaires sur une seule caisse.Escape gameRéservation en ligne avec acompte, cartes cadeaux et team building.KartingDéparts toutes les 15 minutes, décharges signées et matériel contrôlé.Parc indoorEntrées enfants, jauge en direct, anniversaires et contrôles des structures.Salle d’escaladeCarnets de séances, entrées par QR code, décharges et contrôle du matériel.AccrobrancheDéparts par créneau, décharges signées et contrôle quotidien des parcours.
+Voir tous les métiers →
+
+
+=== Caisse tactile : encaisser vite, ticket conforme | Lago ===
+URL : https://lago-caisse.fr/fonctionnalites/caisse.html
+
+Caisse
+Une caisse tactile simple, rapide et conforme
+Vos équipes encaissent en quelques gestes, même en plein rush. Et chaque ticket respecte les obligations des logiciels de caisse.
+Demander une démo gratuiteEssayer la caisse
+Démo gratuite et sans engagementTablette, ordinateur et mobileCaisse conforme
+Capture réelle de Lago · données de démonstration
+Pensée pour le rush
+Les articles sont classés par catégorie, illustrés et recherchables. Le ticket en cours reste toujours visible, avec le total et le bouton d’encaissement.
+Catégories personnalisables
+Recherche d’article
+Mise en attente d’un ticket
+Capture réelle de Lago · données de démonstration
+Fidélité, remises et codes promo au comptoir
+Ajoutez le client en un geste pour cumuler ses points, appliquez une remise ou un code promo, utilisez une carte cadeau ou un carnet de séances.
+1 € dépensé = 1 point
+Remise en % ou en €
+Cartes cadeaux et carnets
+Capture réelle de Lago · données de démonstration
+Un ticket conforme, des clôtures scellées
+Numérotation des tickets, TVA par taux, duplicata et avoirs, clôtures journalière, mensuelle et annuelle inaltérables, journal des événements et archives à conserver.
+Mentions légales sur chaque ticket
+Ticket imprimé à la demande du client
+Attestation de l’éditeur sur le modèle officiel
+Capture réelle de Lago · données de démonstration
+Et aussi
+Les détails qui font gagner du temps
+Rendu monnaie
+Touchez le montant reçu, Lago affiche la monnaie à rendre.
+Plusieurs règlements
+Carte et espèces sur un même ticket, ou addition partagée.
+Tiroir-caisse
+Suivi du fond de caisse et des mouvements.
+Statistiques
+Chiffre d’affaires, panier moyen et meilleures ventes.
+Tout au même endroit
+Votre caisse et votre équipe, enfin au même endroit.
+Une vente remplit le planning, une réservation faite au comptoir ou sur votre site apparaît partout, et chaque employé retrouve ses horaires sur son téléphone. Fini les logiciels qui ne se parlent pas.
+La caissePour le comptoir
+Caisse tactile conforme
+Réservation de créneaux en caisse
+Réservation en ligne sur votre site
+Paiement en ligne, total ou acompte
+Fidélité, codes promo, cartes cadeaux
+Statistiques des ventes
+lagoUne seule base, synchronisée sur tous les appareils
+Les employésPour l’équipe
+Planning de l’équipe
+Congés et échanges de créneaux
+Chat d’équipe
+Contrôles de sécurité en PDF
+Planning perso sur le téléphone
+Comptes et droits validés par vous
+Une seule applicationLes mêmes données sur tous les appareilsSynchronisé en temps réel
+Le vrai logicielLes écrans montrés sont des captures réelles de Lago.
+Caisse conformeClôtures scellées, archives et attestation de l’éditeur.
+Vos données restent à vousNi revendues, ni utilisées pour de la publicité.
+Toujours à jourMises à jour automatiques, sans rien installer.
+Au quotidien
+Une journée à la caisse, du fond de caisse à la clôture
+Le matin : compter, puis ouvrir
+Avant la première vente, on compte le fond de caisse. Lago suit le tiroir-caisse et ses mouvements : une sortie d’espèces ou un rendu de monnaie laisse une trace, ce qui évite l’écart inexpliqué du soir.
+Pendant le rush : aller vite sans se tromper
+Le samedi à 14 h, la file avance quand le ticket reste visible, que l’article se trouve en deux touches et qu’on peut le mettre en attente pour servir le client suivant. Quand une table règle moitié en carte, moitié en espèces, ou se partage l’addition, les règlements multiples évitent de recompter à la main.
+Un exemple chiffré : trois taux de TVA sur un seul ticket
+Un client à emporter prend un sandwich à 6,00 €, une bouteille d’eau à 2,00 € et une canette de bière à 4,00 €. Selon la fiche officielle sur les taux de TVA alimentaires, le sandwich (consommation immédiate) est à 10 %, l’eau en bouteille à 5,5 % et la boisson alcoolisée à 20 %. Sur le ticket de 12,00 € TTC, la TVA se ventile ainsi : 0,55 € à 10 %, 0,10 € à 5,5 % et 0,67 € à 20 %, soit 1,32 € de TVA pour 10,68 € HT. Lago affiche cette ventilation par taux, sans calcul de votre part.
+Le soir : clôturer, jamais effacer
+Une erreur de saisie ne se corrige pas en supprimant la vente : on passe par un avoir, visible dans le journal. La clôture journalière est scellée, puis viennent la clôture mensuelle et l’annuelle. C’est le principe d’inaltérabilité de l’article 286 du Code général des impôts ; sans justificatif de conformité, l’amende est de 7 500 € selon LégiFiscal. Notre guide NF525 ou attestation de l’éditeur explique quel justificatif présenter, et celui sur le ticket de caisse rappelle qu’il n’est imprimé qu’à la demande du client.
+Vous tenez un snack ou une salle ? Voyez comment s’organise la caisse d’un restaurant. La caisse est gratuite : consultez les tarifs des options ou téléchargez Lago pour l’essayer.
+Questions fréquentes
+Vos questions
+Sur quel matériel fonctionne la caisse ?
++
+Sur tablette, ordinateur ou smartphone, dans le navigateur ou comme application installée. Le paiement par carte se fait sur votre terminal de paiement habituel.
+Faut-il imprimer un ticket à chaque vente ?
++
+Non. Depuis le 1er août 2023, le ticket n’est remis que si le client le demande, sauf exceptions prévues par la loi. Lago permet d’imprimer le ticket à la demande et d’en retrouver le duplicata.
+Lago est-il conforme à la loi anti-fraude ?
++
+Lago est conçu pour respecter les quatre conditions de l’article 286 du Code général des impôts et fournit l’attestation de l’éditeur, de nouveau acceptée depuis la loi de finances pour 2026.
+Combien coûte la caisse Lago ?
++
+La caisse est gratuite, avec des utilisateurs illimités. Seules les options sont payantes : par exemple les codes promo à 1,99 € HT par mois et les cartes cadeaux à 2,99 € HT par mois. Le détail est sur la page Tarifs. Pour aller plus loin : Tarifs.
+Voyez-le en vrai, sur vos activités.
+Une démonstration gratuite et sans engagement.
+Demander une démo gratuiteEssayer la caisse en ligne
+Les autres fonctionnalités
+Planning et réservation
+Créneaux de 15 minutes, réservations, événements et réservation en ligne.
+En savoir plus Équipe
+Planning du personnel, congés, échanges et chat d’équipe sur mobile.
+En savoir plus Contrôles et conformité
+Contrôles de sécurité en PDF, clôtures scellées et attestation de caisse.
+En savoir plus
+
+
+=== Logiciel de réservation en ligne avec paiement | Lago ===
+URL : https://lago-caisse.fr/fonctionnalites/planning-reservation.html
+
+Planning et réservation
+Le planning le plus clair pour vos créneaux et vos réservations
+Des créneaux de 15 minutes qui se colorent selon le remplissage, les réservations et les paiements du site au même endroit que ceux du comptoir, et les événements sur la même ligne de temps.
+Demander une démo gratuiteEssayer la caisse
+Démo gratuite et sans engagementTablette, ordinateur et mobileCaisse conforme
+Capture réelle de Lago · données de démonstration
+Deux vues
+Timeline ou Dalles : à vous de choisir
+Passez d’une vue à l’autre en un clic. Le planning de l’équipe, lui, est complètement séparé.
+Vue TimelineToute la journée sur une seule ligne : les sessions, les événements et les anniversaires, avec le nombre de présents par quart d’heure.
+Vue DallesUn carré par quart d’heure, qui passe du bleu au rouge à mesure qu’il se remplit. Un clic pour voir les réservations du créneau.
+Captures réelles de Lago · données de démonstration
+Une jauge qui se lit en un regard
+Chaque créneau affiche le nombre de présents et les arrivées. Les couleurs passent du bleu au rouge à mesure qu’il se remplit, jusqu’à « complet ».
+Vue Timeline ou Dalles
+Pic de fréquentation de la journée
+Navigation jour par jour
+Capture réelle de Lago · données de démonstration
+Toutes les réservations dans une seule liste
+Réservations du comptoir, réservations en ligne et événements, triées par heure, avec le montant et le client.
+Recherche par client ou par ticket
+Filtre par activité
+Événements mis en avant
+Capture réelle de Lago · données de démonstration
+Réservation et paiement en ligne, reliés à votre planning
+Lago publie vos places libres sur une page de réservation à intégrer à votre site. Le client choisit son créneau et peut payer la totalité ou un acompte sur une page à vos couleurs. L’argent arrive directement sur votre compte Stripe, et la part déjà payée est reprise quand il règle le solde à l’accueil.
+Places libres en temps réel, en caisse comme en ligne
+Acompte en pourcentage ou par participant
+Aucun frais Lago : seuls les frais Stripe s’appliquent
+Capture réelle de Lago · données de démonstration
+Et aussi
+Les détails qui font gagner du temps
+Événements et devis
+Anniversaires, groupes et soirées avec salle et devis.
+Bracelets
+Couleur attribuée selon l’horaire de la session.
+Entrées par QR code
+Enregistrement des arrivées en un scan.
+Horaires d’ouverture
+Ouvertures, fermetures et périodes spéciales.
+Tout au même endroit
+Votre caisse et votre équipe, enfin au même endroit.
+Une vente remplit le planning, une réservation faite au comptoir ou sur votre site apparaît partout, et chaque employé retrouve ses horaires sur son téléphone. Fini les logiciels qui ne se parlent pas.
+La caissePour le comptoir
+Caisse tactile conforme
+Réservation de créneaux en caisse
+Réservation en ligne sur votre site
+Paiement en ligne, total ou acompte
+Fidélité, codes promo, cartes cadeaux
+Statistiques des ventes
+lagoUne seule base, synchronisée sur tous les appareils
+Les employésPour l’équipe
+Planning de l’équipe
+Congés et échanges de créneaux
+Chat d’équipe
+Contrôles de sécurité en PDF
+Planning perso sur le téléphone
+Comptes et droits validés par vous
+Une seule applicationLes mêmes données sur tous les appareilsSynchronisé en temps réel
+Le vrai logicielLes écrans montrés sont des captures réelles de Lago.
+Caisse conformeClôtures scellées, archives et attestation de l’éditeur.
+Vos données restent à vousNi revendues, ni utilisées pour de la publicité.
+Toujours à jourMises à jour automatiques, sans rien installer.
+Questions fréquentes
+Vos questions
+Le paiement en ligne est-il proposé ?
++
+Oui. Vous pouvez demander la totalité ou un acompte, en pourcentage ou par participant, sur une page de paiement à vos couleurs. Le paiement passe par votre propre compte Stripe : l’argent arrive directement chez vous, Lago ne voit aucune donnée bancaire et ne prend aucun frais. L’équipe vérifie le paiement en un clic, et la part déjà payée est préremplie à l’encaissement.
+Les réservations en ligne et en caisse sont-elles mélangées ?
++
+Elles arrivent dans le même planning, ce qui évite les doubles réservations : la capacité de chaque créneau tient compte des deux.
+Peut-on gérer des événements privés ?
++
+Oui. Un événement réserve une salle et des horaires, et vous pouvez préparer un devis pour le client.
+Voyez-le en vrai, sur vos activités.
+Une démonstration gratuite et sans engagement.
+Demander une démo gratuiteEssayer la caisse en ligne
+Les autres fonctionnalités
+Caisse
+Une caisse tactile rapide, avec fidélité, remises et ticket conforme.
+En savoir plus Équipe
+Planning du personnel, congés, échanges et chat d’équipe sur mobile.
+En savoir plus Contrôles et conformité
+Contrôles de sécurité en PDF, clôtures scellées et attestation de caisse.
+En savoir plus
+
+
+=== Planning du personnel, congés et chat d’équipe | Lago ===
+URL : https://lago-caisse.fr/fonctionnalites/equipe.html
+
+Équipe
+Une équipe organisée, un planning que chacun a dans sa poche
+Construisez le planning par semaine type, repérez les créneaux en sous-effectif, validez les congés et échangez avec toute l’équipe au même endroit.
+Demander une démo gratuiteEssayer la caisse
+Démo gratuite et sans engagementTablette, ordinateur et mobileCaisse conforme
+Capture réelle de Lago · données de démonstration
+Un planning du personnel sans tableur
+Semaine type, périodes de vacances, horaires de chacun : le planning se lit un jour à la fois, une ligne par personne, et Lago signale les créneaux sous le minimum d’effectif que vous avez fixé.
+Semaine type et périodes spéciales
+Alerte de sous-effectif
+Export PDF et sauvegardes
+Capture réelle de Lago · données de démonstration
+Chacun son planning, sur son téléphone
+Les employés installent Lago sur leur téléphone : ils voient leurs horaires, demandent leurs congés, proposent des échanges et suivent les messages de l’équipe.
+Planning personnel
+Demandes de congés et échanges
+Chat d’équipe unique
+Capture réelle · données de démonstration
+Et aussi
+Les détails qui font gagner du temps
+Comptes validés
+L’administrateur valide chaque compte et règle les droits.
+Visibilité réglable
+Vous décidez de ce que chaque profil peut voir.
+Messages d’équipe
+Un message affiché sur l’accueil pour toute l’équipe.
+Synchronisé
+Les changements apparaissent sur tous les appareils.
+Tout au même endroit
+Votre caisse et votre équipe, enfin au même endroit.
+Une vente remplit le planning, une réservation faite au comptoir ou sur votre site apparaît partout, et chaque employé retrouve ses horaires sur son téléphone. Fini les logiciels qui ne se parlent pas.
+La caissePour le comptoir
+Caisse tactile conforme
+Réservation de créneaux en caisse
+Réservation en ligne sur votre site
+Paiement en ligne, total ou acompte
+Fidélité, codes promo, cartes cadeaux
+Statistiques des ventes
+lagoUne seule base, synchronisée sur tous les appareils
+Les employésPour l’équipe
+Planning de l’équipe
+Congés et échanges de créneaux
+Chat d’équipe
+Contrôles de sécurité en PDF
+Planning perso sur le téléphone
+Comptes et droits validés par vous
+Une seule applicationLes mêmes données sur tous les appareilsSynchronisé en temps réel
+Le vrai logicielLes écrans montrés sont des captures réelles de Lago.
+Caisse conformeClôtures scellées, archives et attestation de l’éditeur.
+Vos données restent à vousNi revendues, ni utilisées pour de la publicité.
+Toujours à jourMises à jour automatiques, sans rien installer.
+Au quotidien
+Du planning de la semaine au samedi de rush
+Les vrais casse-têtes
+Un lieu de loisirs ou un commerce vit au rythme des vacances scolaires, du rush du week-end et des absences de dernière minute. Un tableur ne prévient de rien : on découvre le trou le samedi matin, quand un salarié est malade.
+La méthode : une semaine type, puis des exceptions
+Vous construisez une semaine type, puis des périodes spéciales pour les vacances. Vous fixez un effectif minimum par tranche horaire : Lago signale les créneaux en dessous, avant qu’ils arrivent. Les échanges de créneaux passent par une demande que le responsable valide, au lieu d’un échange de SMS sans trace.
+Un exemple chiffré : poser les congés d’une équipe de 8
+Selon le portail officiel de l’économie, un salarié acquiert 2,5 jours ouvrables par mois, soit 30 jours ouvrables pour une année complète. Pour 8 salariés, cela fait 240 jours ouvrables à placer dans l’année. Le congé principal ne peut pas être inférieur à 12 jours ouvrables continus et se prend, sauf convention contraire, entre le 1er mai et le 31 octobre. Les dates et l’ordre des départs doivent être communiqués au moins un mois à l’avance. Quand chacun fait sa demande dans Lago et que le responsable valide, le planning montre tout de suite si deux personnes clés partent en même temps.
+Sur le téléphone de chacun
+Les employés rejoignent l’équipe par un lien, voient leurs horaires dans « Mon planning », demandent leurs congés et suivent la messagerie d’équipe. L’administrateur règle ce que chaque profil peut voir ou modifier.
+L’option « Planning staff » coûte 7,99 € HT par mois, sans engagement (voir les tarifs). Avant de remplir les cases, lisez notre guide planning du personnel : les règles à respecter, et celui sur la billetterie par créneaux pour caler l’effectif sur la fréquentation. Un exemple de métier ? Découvrez le karting, ou téléchargez Lago.
+Questions fréquentes
+Vos questions
+Les employés doivent-ils installer une application ?
++
+Lago s’ouvre dans le navigateur et peut s’installer comme une application sur le téléphone. Les employés rejoignent l’équipe avec un lien envoyé par leur responsable.
+Qui peut modifier le planning ?
++
+L’administrateur décide des droits de chaque profil : par défaut, les employés consultent le planning et font leurs demandes, le responsable valide.
+Les congés sont-ils suivis ?
++
+Oui. Les demandes de congés sont faites dans Lago, validées par le responsable et visibles dans le planning.
+Quelles règles garder en tête en construisant un planning ?
++
+Le Code du travail fixe notamment 10 heures de travail effectif par jour et 48 heures par semaine au maximum, 11 heures de repos quotidien et une pause de 20 minutes dès 6 heures de travail. Votre convention collective peut prévoir d’autres règles. Pour aller plus loin : le guide sur le planning du personnel.
+Voyez-le en vrai, sur vos activités.
+Une démonstration gratuite et sans engagement.
+Demander une démo gratuiteEssayer la caisse en ligne
+Les autres fonctionnalités
+Caisse
+Une caisse tactile rapide, avec fidélité, remises et ticket conforme.
+En savoir plus Planning et réservation
+Créneaux de 15 minutes, réservations, événements et réservation en ligne.
+En savoir plus Contrôles et conformité
+Contrôles de sécurité en PDF, clôtures scellées et attestation de caisse.
+En savoir plus
+
+
+=== Contrôles de sécurité en PDF et caisse conforme | Lago ===
+URL : https://lago-caisse.fr/fonctionnalites/controles-conformite.html
+
+Contrôles et conformité
+Des contrôles tracés et une caisse en règle
+Les contrôles de sécurité de votre établissement deviennent des PDF horodatés, et la caisse respecte les obligations des logiciels de caisse, avec l’attestation de l’éditeur.
+Demander une démo gratuiteEssayer la caisse
+Démo gratuite et sans engagementTablette, ordinateur et mobileCaisse conforme
+Capture réelle de Lago · données de démonstration
+Les contrôles de sécurité, sans papier
+Contrôle quotidien avant l’ouverture, contrôle mensuel, maintenance et rapports d’incident : l’équipe les remplit sur tablette ou téléphone, et chaque contrôle validé devient un PDF horodaté.
+Points de contrôle personnalisables
+Anomalies signalées et suivies
+Série de jours contrôlés
+Capture réelle de Lago · données de démonstration
+Un registre toujours prêt
+Tous les contrôles et rapports sont rangés par date dans les documents, avec leur statut et leur PDF, prêts à être présentés.
+Classement par type de contrôle
+Statut conforme ou anomalie
+PDF à télécharger
+Capture réelle de Lago · données de démonstration
+La mise en conformité de la caisse, étape par étape
+Identité de l’exploitant, suppression des tickets d’essai, mise en service, clôtures, vérification d’intégrité, archive annuelle et attestation de l’éditeur : Lago vous guide en sept étapes.
+Clôtures journalière, mensuelle et annuelle scellées
+Vérification d’intégrité
+Attestation de l’éditeur en PDF
+Capture réelle de Lago · données de démonstration
+Et aussi
+Les détails qui font gagner du temps
+Article 286 du CGI
+Inaltérabilité, sécurisation, conservation et archivage des données.
+Attestation de l’éditeur
+Sur le modèle officiel de l’administration fiscale.
+Données personnelles
+Un espace dédié aux obligations RGPD.
+Sauvegardes automatiques
+Et une page de santé du système.
+Tout au même endroit
+Votre caisse et votre équipe, enfin au même endroit.
+Une vente remplit le planning, une réservation faite au comptoir ou sur votre site apparaît partout, et chaque employé retrouve ses horaires sur son téléphone. Fini les logiciels qui ne se parlent pas.
+La caissePour le comptoir
+Caisse tactile conforme
+Réservation de créneaux en caisse
+Réservation en ligne sur votre site
+Paiement en ligne, total ou acompte
+Fidélité, codes promo, cartes cadeaux
+Statistiques des ventes
+lagoUne seule base, synchronisée sur tous les appareils
+Les employésPour l’équipe
+Planning de l’équipe
+Congés et échanges de créneaux
+Chat d’équipe
+Contrôles de sécurité en PDF
+Planning perso sur le téléphone
+Comptes et droits validés par vous
+Une seule applicationLes mêmes données sur tous les appareilsSynchronisé en temps réel
+Le vrai logicielLes écrans montrés sont des captures réelles de Lago.
+Caisse conformeClôtures scellées, archives et attestation de l’éditeur.
+Vos données restent à vousNi revendues, ni utilisées pour de la publicité.
+Toujours à jourMises à jour automatiques, sans rien installer.
+Au quotidien
+Avant l’ouverture : un tour des installations, tracé
+La routine du matin
+Avant d’ouvrir les portes, un membre de l’équipe formé fait le tour : toiles et protections, filets, issues de secours dégagées, propreté, éclairage, trousse de secours. Sur tablette, il valide zone par zone. Le problème du papier, c’est qu’un classeur se perd, se mouille et ne se consulte pas à distance.
+Trois niveaux de contrôle
+le contrôle quotidien, visuel, avant l’ouverture ;
+les contrôles périodiques, plus approfondis, par exemple chaque mois ;
+le contrôle principal, souvent annuel, par le fabricant ou un organisme spécialisé.
+Pour les trampolines, la norme NF EN ISO 23659 et les normes expérimentales AFNOR XP S52-370-1 (construction) et XP S52-370-2 (exploitation) servent de référence. Lors d’une enquête de la DGCCRF sur 147 parcs de trampolines, des manques d’information des clients, de surveillance et d’entretien ont été relevés : c’est ce que le contrôle quotidien cherche à éviter.
+Un exemple chiffré : combien de documents par an ?
+Un parc ouvert 7 jours sur 7 produit 365 contrôles quotidiens et 12 contrôles mensuels, soit 377 documents par an, sans compter la maintenance et les incidents. Dans Lago, chaque contrôle validé est un PDF horodaté rangé par date : on retrouve celui du 14 mars en quelques secondes, au lieu de fouiller un classeur.
+Et quand une anomalie apparaît ?
+On balise ou ferme la zone, on prévient le responsable, on répare, puis on trace la remise en service : qui, quand, après quelle vérification. Le guide contrôle de sécurité quotidien d’un parc de loisirs détaille la démarche.
+Le volet caisse
+Côté encaissement, Lago vous guide en sept étapes jusqu’à l’attestation de l’éditeur, que la loi de finances pour 2026 a rétablie comme justificatif. Le guide NF525 ou attestation de l’éditeur explique la différence entre les deux preuves.
+Cette conformité fait partie du logiciel gratuit (voir les tarifs). Pour un exemple concret, regardez l’organisation d’un trampoline park, ou téléchargez Lago.
+Questions fréquentes
+Vos questions
+L’attestation de l’éditeur suffit-elle ?
++
+Depuis la loi de finances pour 2026, l’attestation individuelle de l’éditeur est de nouveau acceptée, au même titre qu’un certificat délivré par un organisme accrédité. Lago la fournit sur le modèle officiel.
+Que risque un commerçant sans justificatif ?
++
+Une amende de 7 500 € par logiciel ou système de caisse concerné. Consultez notre guide sur la réglementation des logiciels de caisse.
+Les contrôles de sécurité sont-ils personnalisables ?
++
+Oui. Les points de contrôle et les zones s’adaptent à votre établissement depuis les réglages.
+Que devient un contrôle de sécurité une fois validé ?
++
+Il devient un PDF horodaté, rangé par date dans le registre avec son statut (conforme ou anomalie). Une anomalie se signale en un geste, et un rapport papier peut être photographié et rattaché. Pour aller plus loin : le guide du contrôle quotidien.
+Voyez-le en vrai, sur vos activités.
+Une démonstration gratuite et sans engagement.
+Demander une démo gratuiteEssayer la caisse en ligne
+Les autres fonctionnalités
+Caisse
+Une caisse tactile rapide, avec fidélité, remises et ticket conforme.
+En savoir plus Planning et réservation
+Créneaux de 15 minutes, réservations, événements et réservation en ligne.
+En savoir plus Équipe
+Planning du personnel, congés, échanges et chat d’équipe sur mobile.
+En savoir plus
+
+
+=== NF525 ou attestation de l’éditeur : que choisir en 2026 ? ===
+URL : https://lago-caisse.fr/guides/nf525-ou-attestation-editeur.html
+
+Guide
+NF525 ou attestation de l’éditeur : que faut-il pour sa caisse en 2026 ?
+« Caisse certifiée NF525 » : la mention est partout. Est-elle pour autant obligatoire ? Depuis la loi de finances pour 2026, non. Voici les deux façons de prouver que votre caisse est en règle, et comment choisir.
+Publié le 13 novembre 2026 · par l’équipe Lago
+Ce que la loi exige vraiment
+L’article 286 du Code général des impôts impose aux commerçants assujettis à la TVA qui encaissent des particuliers d’utiliser un logiciel ou un système de caisse qui garantit l’inaltérabilité, la sécurisation, la conservation et l’archivage des données. Le commerçant doit pouvoir le justifier, de l’une de deux façons :
+un certificat délivré par un organisme accrédité ;
+une attestation individuelle de l’éditeur du logiciel.
+NF525 : une certification, pas une obligation
+NF525 est une marque de certification créée en 2014 par l’organisme Infocert. Un logiciel certifié a été audité par un tiers, ce qui rassure. Mais la loi n’impose pas cette marque en particulier : elle demande un certificat d’un organisme accrédité ou une attestation de l’éditeur.
+L’attestation de l’éditeur, de retour depuis 2026
+La loi de finances pour 2025 avait supprimé l’attestation de l’éditeur et prévu de n’accepter que la certification. La loi de finances pour 2026 (loi n° 2026-103 du 19 février 2026, article 125) l’a rétablie, avec effet au 21 février 2026. L’administration fiscale en publie un modèle officiel. L’attestation doit être établie au nom de votre entreprise et identifier le logiciel, sa version et la date d’acquisition.
+Les deux se valent-ils ?
+Juridiquement, oui : l’un ou l’autre suffit. La différence tient à la façon dont la conformité est garantie. Avec le certificat, un organisme extérieur a vérifié le logiciel ; avec l’attestation, c’est l’éditeur qui s’engage par écrit sur la conformité de sa version. Dans les deux cas, gardez le document avec vos pièces comptables et mettez-le à jour quand la version majeure du logiciel change.
+Que risquez-vous sans justificatif ?
+Une amende de 7 500 € par logiciel ou système de caisse concerné, en cas de contrôle.
+Comment vérifier votre caisse en cinq minutes
+Retrouvez le certificat ou l’attestation : il doit être à votre nom, pas seulement au nom de l’éditeur.
+Vérifiez que la version indiquée correspond à celle que vous utilisez.
+Faites une clôture journalière et vérifiez qu’elle est bien enregistrée.
+Testez une annulation : elle doit passer par une opération visible, comme un avoir, et non par la suppression d’une vente.
+Exportez une archive et rangez-la avec vos documents comptables.
+Et avec Lago ?
+Lago n’est pas certifié NF525 : il fournit l’attestation individuelle de l’éditeur, générée sur le modèle officiel, au nom de votre établissement. Le logiciel est conçu pour respecter les quatre conditions : tickets numérotés et scellés, avoirs, clôtures journalière, mensuelle et annuelle, vérification d’intégrité, journal des événements et archive annuelle. Un assistant en sept étapes vous guide. Voir la conformité dans Lago.
+Sources : Legifiscal, WebLex, Sénat, question écrite n° 06482. Cet article est une information générale et ne remplace pas l’avis de votre expert-comptable.
+À lire aussi
+Logiciel de caisse : ce que dit la loi en 2026Ticket de caisse : faut-il encore l’imprimer ?Comment choisir un logiciel de caisse en 2026 : 10 critèresPrix d’un logiciel de caisse en 2026 : ce que vous allez vraiment payerPlayPro ou Lago : NF525 ou attestation de l’éditeur ?
+Une caisse en règle, sans prise de tête.
+Découvrez Lago lors d’une démonstration gratuite et sans engagement.
+Demander une démo gratuiteEssayer la caisse en ligne
+
+
+=== Logiciel de caisse gratuit en 2026 : le guide complet ===
+URL : https://lago-caisse.fr/guides/logiciel-de-caisse-gratuit.html
+
+Guide
+Logiciel de caisse gratuit en 2026 : ce qui est vraiment gratuit
+« Gratuit » veut rarement dire « sans frais ». Voici ce que couvrent vraiment les logiciels de caisse gratuits, et les trois questions à poser avant de choisir.
+Publié le 28 novembre 2026 · par l’équipe Lago
+« Gratuit » : ce que cela recouvre
+Les logiciels de caisse gratuits existent bel et bien, mais le mot recouvre quatre situations différentes. Les confondre est la première source de mauvaises surprises :
+le logiciel est gratuit, le paiement ne l’est pas : l’éditeur se rémunère sur chaque transaction par carte, avec un taux souvent plus élevé que dans une offre payante ;
+le logiciel est gratuit, des fonctions sont payantes : multi-magasins, API, statistiques, application mobile, clôture automatique… restent réservés à l’offre payante ;
+le logiciel est gratuit, le matériel ne l’est jamais : terminal de paiement, imprimante, tiroir-caisse et douchette s’achètent ou se louent à part ;
+le logiciel est gratuit, pas la conformité : le certificat ou l’attestation d’un logiciel n’est pas toujours inclus ni toujours le même d’un outil à l’autre.
+Ce que « gratuit » peut cacher, et ce que vous avez avec Lago
+Le tableau reprend ce que relèvent les comparatifs publiés en 2026. Les offres changent souvent : vérifiez toujours chez l’éditeur avant de vous engager.
+ | Ce que « gratuit » peut cacher | Chez Lago | 
+Paiement par carte | Certains outils gratuits se rémunèrent sur chaque paiement, avec un taux plus élevé que dans l’offre payante (par exemple 1,75 % contre 0,79 % selon un comparatif de 2026). | Aucune commission Lago sur les encaissements en caisse. Seul le paiement en ligne (option) prélève 2 %, en plus des frais Stripe. | 
+Fonctions | Application mobile, clôture automatique, API, multi-magasins ou statistiques réservés à la formule payante. | Caisse, planning clients, contrôles, export comptable et archive fiscale inclus, avec des utilisateurs illimités. | 
+Matériel | Terminal, caisse ou imprimante à acheter, parfois avec un engagement de 3 ans. | Aucun matériel imposé : la tablette, l’ordinateur ou le téléphone que vous avez déjà. | 
+Frais annuels | Des frais de service peuvent apparaître à partir de la 2e année (par exemple 29,90 € HT par an). | Pas de frais annuels. Les options, dès 1,99 € HT par mois, s’arrêtent à la fin de n’importe quel mois. | 
+Conformité | Certificat ou attestation parfois non précisés, ou annoncés de façon contradictoire selon les sources. | Attestation individuelle de l’éditeur, à votre nom (voir le guide). | 
+Question 1 : où l’éditeur gagne-t-il de l’argent ?
+Un logiciel gratuit est financé quelque part : commission sur les paiements par carte, abonnement pour les fonctions avancées, vente de matériel ou frais annuels. Faites le calcul avec votre chiffre d’affaires réel. À titre d’illustration, sur 10 000 € de ventes par mois payées par carte, un écart de un point de commission représente 100 € par mois, soit davantage que beaucoup d’abonnements de logiciel de caisse.
+Question 2 : le logiciel est-il en règle pour votre activité ?
+Un commerçant qui encaisse des particuliers doit pouvoir justifier que son logiciel respecte les règles de l’article 286 du Code général des impôts : inaltérabilité, sécurisation, conservation et archivage des données. La preuve est soit un certificat d’un organisme accrédité (NF 525 par exemple), soit une attestation individuelle de l’éditeur. Un logiciel gratuit n’échappe pas à cette obligation. Demandez le document à votre nom avant de vous équiper. Notre guide détaille la différence entre NF 525 et attestation de l’éditeur, et ce que dit la loi en 2026.
+Question 3 : pourrez-vous partir avec vos données ?
+Un outil gratuit est facile à adopter, moins facile à quitter. Vérifiez que vous pouvez exporter vos ventes, vos clients et vos clôtures dans un format ouvert, et que l’archive fiscale reste accessible si vous changez de logiciel. Voir aussi nos 10 critères pour choisir un logiciel de caisse et le détail des coûts d’un logiciel de caisse.
+Quelles fonctions attendre d’une caisse enregistreuse gratuite ?
+Une caisse enregistreuse gratuite digne de ce nom doit au minimum permettre d’encaisser en espèces, par carte et par chèque, d’émettre des tickets, de gérer des remises et des retours, et de produire des clôtures journalières. Pour un usage professionnel, ajoutez ces points de contrôle :
+les clôtures et l’archive fiscale : journalière, mensuelle et annuelle, avec des données inaltérables et conservées ;
+l’export comptable : un fichier que votre comptable peut importer sans ressaisie ;
+la gestion des produits et des tarifs : catégories, TVA par taux, promotions, formules ;
+plusieurs utilisateurs : un compte par vendeur, avec des droits distincts, sans supplément par poste ;
+un mode de secours : pouvoir continuer à encaisser si la connexion est coupée.
+Logiciel de caisse gratuit sans abonnement : est-ce possible ?
+Oui, à condition de repérer d’où vient le revenu de l’éditeur. Un logiciel sans abonnement peut se financer par une commission sur les paiements, par des options facultatives ou par la vente de matériel. Le plus lisible est le modèle où le cœur du logiciel reste gratuit et où chaque option est facturée au mois, clairement, avec la possibilité de l’arrêter quand vous voulez. Posez toujours la question : « Que se passe-t-il pour moi dans deux ans ? »
+Quel matériel pour une caisse gratuite ?
+Un logiciel de caisse moderne fonctionne dans un navigateur ou une application, sur une tablette, un ordinateur ou un téléphone. Selon votre activité, vous pouvez y ajouter une imprimante de tickets, un tiroir-caisse, une douchette de codes-barres ou un terminal de paiement. Vérifiez que ces accessoires sont ceux du marché, sans obligation d’achat auprès de l’éditeur : c’est ce qui vous laisse libre de changer de logiciel plus tard.
+Démarrer en trois étapes
+Listez vos besoins réels : ce que vous vendez, le nombre de postes, les moyens de paiement, la réservation en ligne si vous vendez des créneaux.
+Testez avec vos propres produits : créez votre catalogue et faites quelques ventes d’essai avant de décider.
+Demandez l’attestation à votre nom : elle prouve que le logiciel respecte l’article 286 du CGI pour votre établissement.
+Et avec Lago ?
+Le logiciel de caisse Lago est gratuit, sans limite d’utilisateurs ni d’appareils : caisse, planning clients, contrôles de sécurité, export comptable et archive fiscale sont inclus. Les options (réservation en ligne, fidélité, cartes cadeaux, codes promo…) se prennent à la carte dès 1,99 € HT par mois, sans engagement. La seule commission est de 2 % sur les paiements en ligne, en plus des frais Stripe. Lago fonctionne sur la tablette, l’ordinateur ou le téléphone que vous avez déjà. Voir les tarifs en détail ou installer Lago gratuitement.
+Questions fréquentes
+Existe-t-il vraiment un logiciel de caisse gratuit ?
+Oui. Certains éditeurs proposent un logiciel gratuit, mais le mot recouvre des modèles différents : commission sur les paiements par carte, fonctions réservées à une offre payante, matériel à acheter ou frais annuels. Lago est gratuit pour la caisse, le planning clients, les contrôles, l’export comptable et l’archive fiscale, avec des utilisateurs illimités.
+Un logiciel de caisse gratuit est-il en règle avec la loi ?
+Il doit l’être comme n’importe quel autre. L’article 286 du Code général des impôts impose l’inaltérabilité, la sécurisation, la conservation et l’archivage des données. La preuve est un certificat d’un organisme accrédité ou une attestation individuelle de l’éditeur. Demandez le document à votre nom avant de vous équiper.
+Quelle est la différence entre une caisse enregistreuse gratuite et un logiciel de caisse gratuit ?
+Une caisse enregistreuse est un appareil dédié, qui s’achète. Un logiciel de caisse s’installe sur une tablette, un ordinateur ou un téléphone que vous possédez déjà : c’est ce qui permet de le proposer gratuitement.
+Faut-il un abonnement pour utiliser un logiciel de caisse gratuit ?
+Pas forcément. Avec Lago, il n’y a pas d’abonnement obligatoire : seules les options facultatives (réservation en ligne, fidélité, cartes cadeaux, codes promo…) sont facturées, dès 1,99 € HT par mois, et peuvent s’arrêter à la fin de n’importe quel mois.
+Peut-on changer de logiciel de caisse plus tard ?
+Oui, si vous pouvez exporter vos ventes, vos clients et vos clôtures dans un format ouvert, et si l’archive fiscale reste accessible. Vérifiez-le avant de choisir, car c’est le point qui rend un outil gratuit facile à quitter.
+Sources : Tool Advisor, logiciels de caisse gratuits (mis à jour en 2026), GoCardless, logiciels de caisse gratuits (2022), Légifrance, article 286 du CGI. Offres et tarifs relevés à titre indicatif ; ils évoluent, vérifiez-les auprès de chaque éditeur.
+À lire aussi
+Logiciel de réservation et de caisse pour escape game : ce qu’il faut savoirLogiciel de caisse pour salon de coiffure : ce qu’il faut savoirPrix d’un logiciel de caisse en 2026 : ce que vous allez vraiment payerNF525 ou attestation de l’éditeur : que faut-il pour sa caisse en 2026 ?Comment choisir un logiciel de caisse en 2026 : 10 critèresLogiciel de caisse : ce que dit la loi en 2026
+Une caisse en règle, sans prise de tête.
+Découvrez Lago lors d’une démonstration gratuite et sans engagement.
+Demander une démo gratuiteEssayer la caisse en ligne
+
+
+=== Prix d’un logiciel de caisse en 2026 : abonnement et frais ===
+URL : https://lago-caisse.fr/guides/prix-logiciel-de-caisse.html
+
+Guide
+Prix d’un logiciel de caisse en 2026 : ce que vous allez vraiment payer
+Le prix affiché d’un logiciel de caisse n’est qu’une partie de la facture. Voici les postes à additionner pour comparer les offres à armes égales.
+Publié le 14 novembre 2026 · par l’équipe Lago
+1. L’abonnement au logiciel
+La plupart des logiciels de caisse se paient aujourd’hui par abonnement mensuel. Selon un relevé de juillet 2026, les prix vont de l’ordre de 15 à 150 € par mois selon les fonctions. Pour comparer, vérifiez sur quoi porte le prix :
+par établissement, par caisse ou par utilisateur : avec une équipe nombreuse, un prix par utilisateur grimpe vite ;
+les modules inclus : réservation, fidélité, stock ou planning du personnel sont parfois facturés en plus ;
+la durée d’engagement : mensuelle, ou 12 à 36 mois.
+2. Le matériel
+Une caisse tactile complète coûte de 800 à 2 500 €, une solution sur tablette de 200 à 2 000 € selon l’équipement. Beaucoup de logiciels récents fonctionnent sur une tablette ou un ordinateur que vous avez déjà. À prévoir éventuellement :
+un terminal de paiement par carte, souvent loué auprès de votre banque ou d’un prestataire de paiement ;
+une imprimante de tickets, devenue facultative pour de nombreux commerces puisque le ticket n’est plus imprimé systématiquement (voir notre guide sur le ticket de caisse) ;
+un tiroir-caisse si vous encaissez beaucoup d’espèces, et une douchette si vous vendez des produits avec code-barres.
+3. La mise en route
+Installation, paramétrage des articles et des taux de TVA, import de votre catalogue, formation de l’équipe : certains éditeurs l’incluent, d’autres la facturent. Demandez ce qui est compris et combien de temps cela prend.
+4. Les commissions sur les paiements
+Les paiements par carte au comptoir sont facturés par votre banque ou votre prestataire de terminal. Pour les paiements en ligne, les prestataires prennent une commission par transaction : chez Stripe en France, par exemple, 1,5 % + 0,25 € pour une carte standard de l’Espace économique européen. Attention : certains logiciels de réservation ajoutent leur propre commission sur chaque vente en ligne. Sur une saison, la différence se chiffre vite en centaines d’euros.
+5. Les coûts qu’on découvre trop tard
+les utilisateurs ou les caisses supplémentaires ;
+l’assistance ou les mises à jour payantes ;
+l’export de vos données ou les frais de résiliation ;
+l’absence de justificatif de conformité, qui expose à une amende de 7 500 € par logiciel concerné (voir NF525 ou attestation de l’éditeur).
+6. Comparer sur trois ans
+Pour comparer deux offres, additionnez sur trois ans : l’abonnement, le matériel, la mise en route, les options dont vous aurez besoin et les commissions estimées sur votre volume de paiements en ligne. C’est souvent l’offre la moins chère au mois qui coûte le plus cher au total.
+Les questions à poser avant de signer
+Le prix est-il par établissement, par caisse ou par utilisateur ?
+Quels modules sont inclus, lesquels sont en option ?
+Y a-t-il une commission sur les paiements ou les réservations en ligne ?
+Quelle est la durée d’engagement, et comment résilier ?
+Le logiciel fonctionne-t-il sur mon matériel actuel ?
+Puis-je récupérer mes données à tout moment ?
+L’éditeur fournit-il un certificat ou une attestation de conformité ?
+Et avec Lago ?
+Pour un établissement, le logiciel de caisse Lago revient à 0 € d’abonnement sur 12 mois : le logiciel est gratuit. Seules les options (dès 1,99 € HT par mois) sont facturées, avec 2 % de commission sur les paiements en ligne. Ce calcul ne tient compte ni du matériel ni des frais de paiement.
+Lago affiche ses prix : le logiciel est gratuit (caisse, planning clients, contrôles, export comptable, archive fiscale, utilisateurs illimités), les options coûtent de 1,99 à 11,99 € HT par mois et par établissement, et la seule commission est de 2 % sur les paiements en ligne (option Réservation en ligne à 9,99 € HT par mois), en plus des frais Stripe. Aucun engagement. Lago fonctionne sur la tablette, l’ordinateur ou le téléphone que vous avez déjà. Voir les tarifs en détail.
+Sources : La Fabrique du Net, prix d’une caisse enregistreuse (juillet 2026), Stripe, tarifs France. Prix relevés à titre indicatif ; demandez toujours un devis détaillé.
+À lire aussi
+Logiciel de caisse gratuit en 2026 : ce qui est vraiment gratuitLogiciel de caisse : ce que dit la loi en 2026Ticket de caisse : faut-il encore l’imprimer ?Comment choisir un logiciel de caisse en 2026 : 10 critèresNF525 ou attestation de l’éditeur : que faut-il pour sa caisse en 2026 ?Logiciel de caisse pour boutique : les critères pour bien choisir
+Une caisse en règle, sans prise de tête.
+Découvrez Lago lors d’une démonstration gratuite et sans engagement.
+Demander une démo gratuiteEssayer la caisse en ligne
+
+
+=== Pourquoi choisir Lago : notre histoire et nos engagements ===
+URL : https://lago-caisse.fr/pourquoi-lago.html
+
+Pourquoi Lago
+Né sur le terrain, pour les gens du terrain
+Lago a été imaginé dans un trampoline park, face à un constat simple : une caisse d’un côté, un agenda papier de l’autre, le planning de l’équipe dans un tableur et les contrôles dans un classeur. Nous avons voulu tout réunir, sans rien compliquer.
+Demander une démo gratuiteEssayer la caisse
+Démo gratuite et sans engagementTablette, ordinateur et mobileCaisse conforme
+Capture réelle de Lago · données de démonstration
+Nos principes
+Ce qui guide chaque écran de Lago
+Lisible avant tout
+Un planning qui se comprend d’un coup d’œil, même un samedi de rush.
+Simple à prendre en main
+Des écrans clairs, pensés pour des équipes qui changent souvent.
+En règle
+Une caisse conforme et des contrôles tracés, pour être serein en cas de contrôle.
+Respect de vos données
+Vos données ne sont ni revendues, ni utilisées pour de la publicité.
+Toujours à jour
+Lago évolue en continu, et les mises à jour sont automatiques.
+Conçu en France
+Par des gens qui connaissent les loisirs et le commerce de proximité.
+Transparence
+Ce que Lago fait, et ce qui arrive
+Nous préférons vous dire clairement ce qui existe déjà et ce qui est en préparation, plutôt que de promettre.
+Disponible aujourd’hui | En préparation | 
+Caisse conforme, fidélité, codes promo, cartes cadeaux, carnets | Plan de salle pour la restauration | 
+Planning clients, réservations, événements, devis, réservation et paiement en ligne | Attribution automatique des pistes de bowling | 
+Planning du personnel, congés, échanges, chat d’équipe | Agenda de rendez-vous par praticien | 
+Contrôles de sécurité, décharges signées, registre PDF, statistiques, recherche IA | Vos idées : parlons-en pendant la démo | 
+Construisons votre caisse ensemble.
+Montrez-nous votre façon de travailler : la démo est gratuite et sans engagement.
+Demander une démo gratuiteEssayer la caisse en ligne

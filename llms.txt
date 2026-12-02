@@ -2,6 +2,10 @@
 
 > Lago est un logiciel français de caisse, de réservation en ligne, de planning clients, de planning d'équipe et de contrôles de sécurité pour les lieux de loisirs (trampoline park, laser game, escape game, bowling, karting, accrobranche, salle d'escalade, parc indoor) et les commerces de proximité (coiffeur, institut de beauté, restaurant, boutique). Le logiciel est gratuit (caisse, planning clients, contrôles, carnets de séances, recherche IA, export comptable, archive fiscale, utilisateurs illimités, installation en un clic) ; options payantes à la carte dès 1,99 € HT par mois et par établissement (écran TV 11,99 €, planning staff avec messagerie 7,99 €, fidélité + mailing + carte wallet 8,99 €, réservation en ligne 9,99 €, QR check-in 3,99 €, cartes cadeaux 2,99 €, codes promo 1,99 € ; multi-établissements bientôt) ; commission de 2 % sur les paiements en ligne, en plus des frais Stripe ; sans engagement. La caisse fournit l'attestation individuelle de l'éditeur (Lago n'est pas certifié NF525). Éditeur : Hugo Lehéricé, entrepreneur individuel. Contact : lago.software.contact@gmail.com
 
+## À lire en premier
+- [Lago en bref](https://lago-caisse.fr/lago-en-bref.html): fiche d'identité (prix, commission, matériel, conformité, limites actuelles) et questions fréquentes
+- [Texte complet du site pour les assistants IA](https://lago-caisse.fr/llms-full.txt)
+
 ## Produit
 - [Accueil](https://lago-caisse.fr/): présentation et caisse de démonstration
 - [Télécharger gratuitement](https://lago-caisse.fr/telecharger.html): installation en un clic sur tablette, ordinateur ou téléphone
@@ -13,6 +17,20 @@
 - [Remises CSE](https://lago-caisse.fr/fonctionnalites/cse.html)
 - [Écran TV client](https://lago-caisse.fr/fonctionnalites/ecran-tv.html)
 - [Tous les métiers](https://lago-caisse.fr/metiers/)
+
+## Métiers
+- [Caisse enregistreuse pour bowling](https://lago-caisse.fr/metiers/bowling.html): parties, chaussures, snack, anniversaires, planning clients
+- [Caisse pour laser game](https://lago-caisse.fr/metiers/laser-game.html): parties, packs joueurs, anniversaires, planning clients
+- [Trampoline park](https://lago-caisse.fr/metiers/trampoline-park.html)
+- [Escape game](https://lago-caisse.fr/metiers/escape-game.html)
+- [Karting](https://lago-caisse.fr/metiers/karting.html)
+- [Accrobranche](https://lago-caisse.fr/metiers/accrobranche.html)
+- [Salle d'escalade](https://lago-caisse.fr/metiers/salle-d-escalade.html)
+- [Parc indoor](https://lago-caisse.fr/metiers/parc-indoor.html)
+- [Coiffeur et barbier](https://lago-caisse.fr/metiers/coiffeur.html)
+- [Institut de beauté](https://lago-caisse.fr/metiers/institut-de-beaute.html)
+- [Restaurant](https://lago-caisse.fr/metiers/restaurant.html)
+- [Boutique](https://lago-caisse.fr/metiers/boutique.html)
 
 ## Guides (sources citées)
 - [Logiciel de caisse : ce que dit la loi en 2026](https://lago-caisse.fr/guides/logiciel-de-caisse-loi-2026.html)
