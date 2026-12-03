@@ -43,6 +43,7 @@
 - [Logiciel de caisse pour salle d'escalade](https://lago-caisse.fr/guides/logiciel-de-caisse-salle-d-escalade.html)
 - [Carnets de séances et cartes cadeaux : le guide](https://lago-caisse.fr/guides/carnets-de-seances-cartes-cadeaux-parc-de-loisirs.html)
 - [Programme de fidélité pour commerce de proximité : le guide](https://lago-caisse.fr/guides/programme-fidelite-commerce-de-proximite.html)
+- [Paiement en ligne des réservations avec Stripe : frais](https://lago-caisse.fr/guides/paiement-en-ligne-reservations-stripe.html)
 - [Prix d'un logiciel de caisse en 2026](https://lago-caisse.fr/guides/prix-logiciel-de-caisse.html)
 - [Comment choisir un logiciel de caisse](https://lago-caisse.fr/guides/comment-choisir-logiciel-de-caisse.html)
 - [Contrôle de sécurité quotidien d'un parc de loisirs](https://lago-caisse.fr/guides/controle-securite-quotidien.html)
