@@ -752,11 +752,11 @@ Chat d’équipe unique
 Capture réelle · données de démonstration
 Nouveau
 Feuille d’heures : les heures se remplissent toutes seules
-Chaque mois, les heures de chaque employé sont pré-remplies d’après le planning : il ne modifie que les jours où il a travaillé différemment, puis envoie sa feuille. Vous validez, et Lago prépare le tableau pour la paie.
+Chaque mois, les heures de chaque employé sont pré-remplies d’après le planning : il ne modifie que les jours où il a travaillé différemment, puis envoie sa feuille. Vous validez, et Lago prépare le tableau pour la paie, à envoyer tel quel à votre comptable.
 Heures pré-remplies d’après le planning
 Envoi en fin de mois, puis validation par le responsable
 Tableau pour la paie : contrat, heures supplémentaires, congés, maladie
-Export Excel, CSV et PDF
+Fichier d’heures pour votre comptable ou cabinet de paie : export Excel, CSV et PDF en un clic
 Capture réelle de Lago · données de démonstration
 Et aussi
 Les détails qui font gagner du temps
