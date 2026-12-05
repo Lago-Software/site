@@ -1,0 +1,277 @@
+{
+ "fr": {
+  "dir": "",
+  "home": "Accueil",
+  "cur": "Nouveautés",
+  "foot": "Nouveautés",
+  "title": "Nouveautés de Lago : les derniers ajouts du logiciel | Lago",
+  "desc": "Feuille d’heures, tableau pour la paie, inscription des clients par QR code, connexion Odoo et API, Chèques-Vacances : les derniers ajouts de Lago.",
+  "eb": "Nouveautés",
+  "h1": "Ce que Lago a gagné ces derniers jours",
+  "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
+  "upd": "Mis à jour le 5 décembre 2026",
+  "E": [
+   {
+    "date": "4 décembre 2026",
+    "title": "Connexion Odoo et API, Chèques-Vacances",
+    "points": [
+     "Votre logiciel de gestion (Odoo ou autre) envoie ses réservations à Lago : elles sont signées et chiffrées jusqu’à l’appareil de l’établissement.",
+     "Il lit aussi les places restantes par créneau, les ventes de la caisse et les clôtures. La connexion fonctionne avec un espace Lago Cloud.",
+     "Paiement mixte : Chèques-Vacances et chèque dans le même encaissement.",
+     "Compte comptable distinct pour les chèques dans l’export des écritures."
+    ]
+   },
+   {
+    "date": "3 décembre 2026",
+    "title": "Les clients s’inscrivent seuls, menus plus clairs",
+    "points": [
+     "Inscription des clients en ligne : le client scanne un QR code ou ouvre un lien, remplit sa fiche, et vous l’importez.",
+     "L’e-mail de palier de fidélité part réellement vers le client, avec le suivi des derniers envois.",
+     "Date de naissance sur la fiche client.",
+     "Menus renommés et rangés (Mon équipe, Réservations…), Paramètres mieux classés.",
+     "Trampoline parks : relevé de la pression (hPa) des airbags de la tour de saut et des trampolines dans les contrôles."
+    ]
+   },
+   {
+    "date": "2 décembre 2026",
+    "title": "Feuille d’heures et tableau pour la paie",
+    "points": [
+     "Les heures de chaque employé sont pré-remplies d’après le planning : il ne modifie que les jours différents.",
+     "Envoi de la feuille en fin de mois, puis validation par le responsable.",
+     "Tableau pour la paie d’après le contrat de chacun : heures supplémentaires, congés, maladie. Export Excel, CSV et PDF.",
+     "Prénoms de l’équipe modifiables dans les Paramètres."
+    ]
+   },
+   {
+    "date": "1er décembre 2026",
+    "title": "Nouvelles dalles de vente, billet et carte wallet personnalisables",
+    "points": [
+     "Dalles de vente en pictogrammes plats (87 produits), identiques sur le site et dans le logiciel.",
+     "Billet de réservation personnalisable, et carte wallet simplifiée aux couleurs et au logo de l’établissement.",
+     "Devis dans le sous-menu Caisse.",
+     "Rappels automatiques sur le téléphone : contrôle du jour pas fait, rappel une heure avant un poste, alerte si un contrôle est validé avec des anomalies."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "dir": "en/",
+  "home": "Home",
+  "cur": "What’s new",
+  "foot": "What’s new",
+  "title": "What’s new in Lago: the latest additions to the software | Lago",
+  "desc": "Timesheets, payroll table, customer sign-up by QR code, Odoo and API connection, holiday vouchers: the latest additions to Lago.",
+  "eb": "What’s new",
+  "h1": "What Lago has gained lately",
+  "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
+  "upd": "Updated December 5, 2026",
+  "E": [
+   {
+    "date": "December 4, 2026",
+    "title": "Odoo and API connection, holiday vouchers",
+    "points": [
+     "Your management software (Odoo or another) sends its bookings to Lago: they are signed and encrypted all the way to the venue’s device.",
+     "It can also read the remaining places per time slot, the till’s sales and the closings. The connection works with a Lago Cloud space.",
+     "Mixed payment: holiday vouchers (Chèques-Vacances) and a cheque in the same sale.",
+     "A separate accounting account for cheques in the journal entries export."
+    ]
+   },
+   {
+    "date": "December 3, 2026",
+    "title": "Customers sign up on their own, clearer menus",
+    "points": [
+     "Online customer sign-up: the customer scans a QR code or opens a link and fills in their record, and you import it.",
+     "The loyalty tier e-mail is now really sent to the customer, with a log of the latest messages.",
+     "Date of birth on the customer record.",
+     "Menus renamed and tidied (My team, Bookings…), Settings better organised.",
+     "Trampoline parks: the pressure (hPa) of the jump-tower and trampoline airbags is recorded in the checks."
+    ]
+   },
+   {
+    "date": "December 2, 2026",
+    "title": "Timesheets and payroll table",
+    "points": [
+     "Each employee’s hours are pre-filled from the schedule: they only change the days that differ.",
+     "The sheet is sent at the end of the month, then approved by the manager.",
+     "Payroll table based on each person’s contract: overtime, leave, sick days. Excel, CSV and PDF export.",
+     "Team first names can be edited in Settings."
+    ]
+   },
+   {
+    "date": "December 1, 2026",
+    "title": "New sales tiles, customisable ticket and wallet card",
+    "points": [
+     "Flat pictogram sales tiles (87 products), identical on the website and in the software.",
+     "Customisable booking ticket, and a simplified wallet card in the venue’s colours and logo.",
+     "Quotes in the Till sub-menu.",
+     "Automatic reminders on the phone: daily check not done, reminder one hour before a shift, alert when a check is signed off with anomalies."
+    ]
+   }
+  ]
+ },
+ "es": {
+  "dir": "es/",
+  "home": "Inicio",
+  "cur": "Novedades",
+  "foot": "Novedades",
+  "title": "Novedades de Lago: las últimas mejoras del software | Lago",
+  "desc": "Hojas de horas, tabla para la nómina, registro de clientes con código QR, conexión con Odoo y API, Cheques Vacaciones: las últimas novedades de Lago.",
+  "eb": "Novedades",
+  "h1": "Lo que Lago ha ganado estos días",
+  "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
+  "upd": "Actualizado el 5 de diciembre de 2026",
+  "E": [
+   {
+    "date": "4 de diciembre de 2026",
+    "title": "Conexión con Odoo y API, Cheques Vacaciones",
+    "points": [
+     "Su software de gestión (Odoo u otro) envía sus reservas a Lago: llegan firmadas y cifradas hasta el dispositivo del establecimiento.",
+     "También lee las plazas libres por franja, las ventas de la caja y los cierres. La conexión funciona con un espacio Lago Cloud.",
+     "Pago mixto: Cheques Vacaciones y cheque en el mismo cobro.",
+     "Cuenta contable distinta para los cheques en la exportación de asientos."
+    ]
+   },
+   {
+    "date": "3 de diciembre de 2026",
+    "title": "Los clientes se registran solos, menús más claros",
+    "points": [
+     "Registro de clientes en línea: el cliente escanea un código QR o abre un enlace, rellena su ficha y usted la importa.",
+     "El e-mail de nivel de fidelidad se envía de verdad al cliente, con el seguimiento de los últimos envíos.",
+     "Fecha de nacimiento en la ficha del cliente.",
+     "Menús renombrados y ordenados (Mi equipo, Reservas…), Ajustes mejor clasificados.",
+     "Parques de trampolines: registro de la presión (hPa) de los airbags de la torre de salto y de los trampolines en los controles."
+    ]
+   },
+   {
+    "date": "2 de diciembre de 2026",
+    "title": "Hojas de horas y tabla para la nómina",
+    "points": [
+     "Las horas de cada empleado se rellenan de antemano según el planning: solo modifica los días distintos.",
+     "Envío de la hoja a final de mes y validación del responsable.",
+     "Tabla para la nómina según el contrato de cada uno: horas extra, permisos, baja. Exportación a Excel, CSV y PDF.",
+     "Nombres del equipo editables en Ajustes."
+    ]
+   },
+   {
+    "date": "1 de diciembre de 2026",
+    "title": "Nuevos botones de venta, billete y tarjeta wallet personalizables",
+    "points": [
+     "Botones de venta con pictogramas planos (87 productos), idénticos en el sitio y en el software.",
+     "Billete de reserva personalizable y tarjeta wallet simplificada con los colores y el logo del establecimiento.",
+     "Presupuestos en el submenú Caja.",
+     "Recordatorios automáticos en el teléfono: control del día sin hacer, aviso una hora antes de un turno, alerta si un control se valida con anomalías."
+    ]
+   }
+  ]
+ },
+ "de": {
+  "dir": "de/",
+  "home": "Startseite",
+  "cur": "Neuigkeiten",
+  "foot": "Neuigkeiten",
+  "title": "Neuigkeiten bei Lago: die neuesten Funktionen der Software | Lago",
+  "desc": "Stundenzettel, Lohntabelle, Kundenregistrierung per QR-Code, Odoo- und API-Anbindung, Ferienschecks: die neuesten Funktionen von Lago.",
+  "eb": "Neuigkeiten",
+  "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
+  "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
+  "upd": "Aktualisiert am 5. Dezember 2026",
+  "E": [
+   {
+    "date": "4. Dezember 2026",
+    "title": "Odoo- und API-Anbindung, Ferienschecks",
+    "points": [
+     "Ihre Verwaltungssoftware (Odoo oder eine andere) sendet ihre Buchungen an Lago: signiert und verschlüsselt bis zum Gerät des Betriebs.",
+     "Sie liest auch die freien Plätze pro Zeitfenster, die Kassenumsätze und die Abschlüsse. Die Anbindung funktioniert mit einem Lago-Cloud-Bereich.",
+     "Gemischte Zahlung: Ferienschecks (Chèques-Vacances) und Scheck im selben Verkauf.",
+     "Eigenes Buchhaltungskonto für Schecks im Export der Buchungssätze."
+    ]
+   },
+   {
+    "date": "3. Dezember 2026",
+    "title": "Kunden registrieren sich selbst, klarere Menüs",
+    "points": [
+     "Online-Kundenregistrierung: Der Kunde scannt einen QR-Code oder öffnet einen Link, füllt seine Karte aus, und Sie importieren sie.",
+     "Die E-Mail zur Treuestufe wird jetzt wirklich an den Kunden gesendet, mit Protokoll der letzten Sendungen.",
+     "Geburtsdatum in der Kundenkarte.",
+     "Menüs umbenannt und neu geordnet (Mein Team, Reservierungen …), Einstellungen besser sortiert.",
+     "Trampolinparks: Der Druck (hPa) der Airbags von Sprungturm und Trampolinen wird in den Kontrollen erfasst."
+    ]
+   },
+   {
+    "date": "2. Dezember 2026",
+    "title": "Stundenzettel und Lohntabelle",
+    "points": [
+     "Die Stunden jedes Mitarbeiters werden anhand des Dienstplans vorausgefüllt: Er ändert nur die abweichenden Tage.",
+     "Versand des Zettels zum Monatsende, danach Freigabe durch die Leitung.",
+     "Lohntabelle nach dem Vertrag jedes Mitarbeiters: Überstunden, Urlaub, Krankheit. Export als Excel, CSV und PDF.",
+     "Vornamen des Teams in den Einstellungen änderbar."
+    ]
+   },
+   {
+    "date": "1. Dezember 2026",
+    "title": "Neue Verkaufskacheln, anpassbares Ticket und Wallet-Karte",
+    "points": [
+     "Verkaufskacheln mit flachen Piktogrammen (87 Produkte), auf der Website und in der Software identisch.",
+     "Anpassbares Buchungsticket und vereinfachte Wallet-Karte in den Farben und mit dem Logo des Betriebs.",
+     "Angebote im Untermenü Kasse.",
+     "Automatische Erinnerungen auf dem Handy: Tageskontrolle nicht erledigt, Erinnerung eine Stunde vor einer Schicht, Warnung bei Freigabe einer Kontrolle mit Mängeln."
+    ]
+   }
+  ]
+ },
+ "it": {
+  "dir": "it/",
+  "home": "Home",
+  "cur": "Novità",
+  "foot": "Novità",
+  "title": "Novità di Lago: gli ultimi aggiornamenti del software | Lago",
+  "desc": "Fogli ore, tabella per le paghe, registrazione dei clienti con QR code, collegamento a Odoo e API, Chèques-Vacances: le ultime novità di Lago.",
+  "eb": "Novità",
+  "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
+  "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
+  "upd": "Aggiornato il 5 dicembre 2026",
+  "E": [
+   {
+    "date": "4 dicembre 2026",
+    "title": "Collegamento a Odoo e API, Chèques-Vacances",
+    "points": [
+     "Il vostro gestionale (Odoo o altro) invia le sue prenotazioni a Lago: arrivano firmate e cifrate fino al dispositivo dell’esercizio.",
+     "Legge anche i posti liberi per fascia oraria, le vendite della cassa e le chiusure. Il collegamento funziona con uno spazio Lago Cloud.",
+     "Pagamento misto: Chèques-Vacances e assegno nella stessa vendita.",
+     "Conto contabile distinto per gli assegni nell’esportazione delle scritture."
+    ]
+   },
+   {
+    "date": "3 dicembre 2026",
+    "title": "I clienti si registrano da soli, menu più chiari",
+    "points": [
+     "Registrazione dei clienti online: il cliente scansiona un QR code o apre un link, compila la scheda e voi la importate.",
+     "L’e-mail del livello fedeltà viene davvero inviata al cliente, con lo storico degli ultimi invii.",
+     "Data di nascita nella scheda cliente.",
+     "Menu rinominati e riordinati (Il mio team, Prenotazioni…), Impostazioni meglio organizzate.",
+     "Parchi di trampolini: nei controlli si registra la pressione (hPa) degli airbag della torre di salto e dei trampolini."
+    ]
+   },
+   {
+    "date": "2 dicembre 2026",
+    "title": "Fogli ore e tabella per le paghe",
+    "points": [
+     "Le ore di ogni dipendente sono precompilate in base al planning: modifica solo i giorni diversi.",
+     "Invio del foglio a fine mese, poi convalida del responsabile.",
+     "Tabella per le paghe in base al contratto di ciascuno: straordinari, ferie, malattia. Esportazione in Excel, CSV e PDF.",
+     "Nomi del team modificabili nelle Impostazioni."
+    ]
+   },
+   {
+    "date": "1 dicembre 2026",
+    "title": "Nuovi tasti di vendita, biglietto e carta wallet personalizzabili",
+    "points": [
+     "Tasti di vendita con pittogrammi piatti (87 prodotti), identici sul sito e nel software.",
+     "Biglietto di prenotazione personalizzabile e carta wallet semplificata con i colori e il logo dell’esercizio.",
+     "Preventivi nel sottomenu Cassa.",
+     "Promemoria automatici sul telefono: controllo del giorno non fatto, promemoria un’ora prima di un turno, avviso se un controllo viene convalidato con anomalie."
+    ]
+   }
+  ]
+ }
+}
