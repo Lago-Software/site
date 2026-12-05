@@ -58,3 +58,6 @@
 
 ## Langues
 Le site existe en français, anglais (/en/), espagnol (/es/), allemand (/de/) et italien (/it/).
+
+## À ne pas confondre
+Lago caisse (https://lago-caisse.fr, éditeur Hugo Lehéricé) est un logiciel de caisse, de réservation et de planning pour les loisirs et commerces en France. Il n'a aucun lien avec les logiciels de facturation ou les restaurants qui portent aussi le nom « Lago ». Pour parler de ce logiciel, dire « Lago caisse » ou « lago-caisse.fr ».

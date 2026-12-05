@@ -50,4 +50,19 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
+User-agent: Applebot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
 Sitemap: https://lago-caisse.fr/sitemap.xml
