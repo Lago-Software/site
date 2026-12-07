@@ -9,8 +9,28 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 5 décembre 2026",
+  "upd": "Mis à jour le 7 décembre 2026",
   "E": [
+   {
+    "date": "7 décembre 2026",
+    "title": "Attestation et tickets plus complets, écran iPhone",
+    "points": [
+     "Les tickets, les duplicatas et les clôtures indiquent l’opérateur qui les a enregistrés, et il est protégé par l’empreinte du ticket.",
+     "L’attestation de l’éditeur suit le modèle de l’administration fiscale et précise ce qu’elle couvre et ce qu’elle ne couvre pas.",
+     "Le ticket de démonstration porte la mention « sans valeur fiscale ». Une alerte prévient si l’horloge de l’appareil a reculé.",
+     "iPhone, application installée : le haut de l’écran ne passe plus sous l’heure et l’encoche."
+    ]
+   },
+   {
+    "date": "6 décembre 2026",
+    "title": "Mode salon, fermeture de la journée, vraies photos",
+    "points": [
+     "Mode salon (Paramètres › Salon : coiffeurs) : choix du coiffeur ou de la coiffeuse à l’encaissement et agenda du jour par personne (Réservations › Agenda).",
+     "Fiche technique du client : allergies et tests, cheveux, formule. Chiffre d’affaires par coiffeur dans les statistiques.",
+     "« Fermer le reste de la journée » (météo, incident) : les créneaux restants sont fermés et vous voyez la liste des clients à prévenir.",
+     "Les dalles de la caisse affichent de vraies photos pour la plupart des produits des modèles."
+    ]
+   },
    {
     "date": "4 décembre 2026",
     "title": "Connexion Odoo et API, Chèques-Vacances",
@@ -64,8 +84,28 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated December 5, 2026",
+  "upd": "Updated December 7, 2026",
   "E": [
+   {
+    "date": "7 December 2026",
+    "title": "More complete receipts and statement, iPhone screen",
+    "points": [
+     "Receipts, duplicates and closings show the operator who recorded them, and the operator is protected by the receipt’s fingerprint.",
+     "The publisher’s statement follows the tax administration’s model and states what it covers and what it does not.",
+     "The demo receipt carries the mention “no tax value”. A warning appears if the device clock has been set back.",
+     "iPhone, installed app: the top of the screen no longer slips under the clock and the notch."
+    ]
+   },
+   {
+    "date": "6 December 2026",
+    "title": "Salon mode, closing the rest of the day, real photos",
+    "points": [
+     "Salon mode (Settings › Salon: hairdressers): pick the hairdresser at checkout and see the day’s agenda per person (Bookings › Agenda).",
+     "Client technical record: allergies and tests, hair, formula. Revenue per hairdresser in the statistics.",
+     "“Close the rest of the day” (weather, incident): the remaining slots are closed and you see the list of clients to warn.",
+     "Register tiles now show real photos for most of the template products."
+    ]
+   },
    {
     "date": "December 4, 2026",
     "title": "Odoo and API connection, holiday vouchers",
@@ -119,8 +159,28 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 5 de diciembre de 2026",
+  "upd": "Actualizado el 7 de diciembre de 2026",
   "E": [
+   {
+    "date": "7 de diciembre de 2026",
+    "title": "Tickets y certificado más completos, pantalla del iPhone",
+    "points": [
+     "Los tickets, los duplicados y los cierres indican el operador que los registró, protegido por la huella del ticket.",
+     "La atestación del editor sigue el modelo de la administración tributaria e indica qué cubre y qué no cubre.",
+     "El ticket de demostración lleva la mención «sin valor fiscal». Un aviso aparece si el reloj del dispositivo ha retrocedido.",
+     "iPhone, aplicación instalada: la parte superior de la pantalla ya no queda bajo la hora y la muesca."
+    ]
+   },
+   {
+    "date": "6 de diciembre de 2026",
+    "title": "Modo salón, cierre del resto del día, fotos reales",
+    "points": [
+     "Modo salón (Ajustes › Salón: peluqueros): elección del peluquero al cobrar y agenda del día por persona (Reservas › Agenda).",
+     "Ficha técnica del cliente: alergias y pruebas, cabello, fórmula. Facturación por peluquero en las estadísticas.",
+     "«Cerrar el resto del día» (tiempo, incidente): se cierran los horarios restantes y ve la lista de clientes a avisar.",
+     "Las teclas de la caja muestran fotos reales para la mayoría de los productos de las plantillas."
+    ]
+   },
    {
     "date": "4 de diciembre de 2026",
     "title": "Conexión con Odoo y API, Cheques Vacaciones",
@@ -174,8 +234,28 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 5. Dezember 2026",
+  "upd": "Aktualisiert am 7. Dezember 2026",
   "E": [
+   {
+    "date": "7. Dezember 2026",
+    "title": "Vollständigere Belege und Bescheinigung, iPhone-Bildschirm",
+    "points": [
+     "Belege, Duplikate und Abschlüsse nennen den Bediener, der sie erfasst hat; er ist durch den Fingerabdruck des Belegs geschützt.",
+     "Die Herstellerbescheinigung folgt dem Muster der Steuerverwaltung und nennt, was sie abdeckt und was nicht.",
+     "Der Demobeleg trägt den Vermerk „ohne steuerlichen Wert“. Eine Warnung erscheint, wenn die Gerätezeit zurückgestellt wurde.",
+     "iPhone, installierte App: Der obere Bildschirmrand liegt nicht mehr unter Uhrzeit und Notch."
+    ]
+   },
+   {
+    "date": "6. Dezember 2026",
+    "title": "Salonmodus, Rest des Tages schließen, echte Fotos",
+    "points": [
+     "Salonmodus (Einstellungen › Salon: Friseure): Auswahl des Friseurs an der Kasse und Tagesagenda pro Person (Reservierungen › Agenda).",
+     "Technische Kundenkarte: Allergien und Tests, Haare, Rezeptur. Umsatz pro Friseur in den Statistiken.",
+     "„Rest des Tages schließen“ (Wetter, Störung): Die übrigen Zeitfenster werden geschlossen, und Sie sehen die Liste der zu benachrichtigenden Kunden.",
+     "Die Kassenkacheln zeigen für die meisten Produkte der Vorlagen echte Fotos."
+    ]
+   },
    {
     "date": "4. Dezember 2026",
     "title": "Odoo- und API-Anbindung, Ferienschecks",
@@ -229,8 +309,28 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato il 5 dicembre 2026",
+  "upd": "Aggiornato il 7 dicembre 2026",
   "E": [
+   {
+    "date": "7 dicembre 2026",
+    "title": "Scontrini e attestazione più completi, schermo iPhone",
+    "points": [
+     "Scontrini, duplicati e chiusure indicano l’operatore che li ha registrati, protetto dall’impronta dello scontrino.",
+     "L’attestazione dell’editore segue il modello dell’amministrazione fiscale e indica cosa copre e cosa non copre.",
+     "Lo scontrino di prova riporta la dicitura «senza valore fiscale». Un avviso compare se l’orologio del dispositivo è stato spostato indietro.",
+     "iPhone, app installata: la parte alta dello schermo non finisce più sotto l’ora e il notch."
+    ]
+   },
+   {
+    "date": "6 dicembre 2026",
+    "title": "Modalità salone, chiusura del resto della giornata, foto reali",
+    "points": [
+     "Modalità salone (Impostazioni › Salone: parrucchieri): scelta del parrucchiere alla cassa e agenda del giorno per persona (Prenotazioni › Agenda).",
+     "Scheda tecnica del cliente: allergie e test, capelli, formula. Fatturato per parrucchiere nelle statistiche.",
+     "«Chiudi il resto della giornata» (meteo, imprevisto): gli orari rimanenti si chiudono e vedi l’elenco dei clienti da avvisare.",
+     "I tasti della cassa mostrano foto reali per la maggior parte dei prodotti dei modelli."
+    ]
+   },
    {
     "date": "4 dicembre 2026",
     "title": "Collegamento a Odoo e API, Chèques-Vacances",
