@@ -9,8 +9,17 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 7 décembre 2026",
+  "upd": "Mis à jour le 8 décembre 2026",
   "E": [
+   {
+    "date": "8 décembre 2026",
+    "title": "Lago en 5 langues",
+    "points": [
+     "Le logiciel existe en français, anglais, espagnol, allemand et italien, avec un sélecteur de langue (bouton en haut de l’écran).",
+     "Les pages que voient vos clients (réservation, paiement, inscription, écran TV) sont traduites, la langue du visiteur étant détectée.",
+     "Les pluriels sont gérés dans chaque langue."
+    ]
+   },
    {
     "date": "7 décembre 2026",
     "title": "Attestation et tickets plus complets, écran iPhone",
@@ -84,8 +93,17 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated December 7, 2026",
+  "upd": "Updated December 8, 2026",
   "E": [
+   {
+    "date": "8 December 2026",
+    "title": "Lago in 5 languages",
+    "points": [
+     "The software is available in French, English, Spanish, German and Italian, with a language selector (button at the top of the screen).",
+     "The pages your customers see (booking, payment, sign-up, TV screen) are translated, and the visitor’s language is detected.",
+     "Plurals are handled in each language."
+    ]
+   },
    {
     "date": "7 December 2026",
     "title": "More complete receipts and statement, iPhone screen",
@@ -159,8 +177,17 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 7 de diciembre de 2026",
+  "upd": "Actualizado el 8 de diciembre de 2026",
   "E": [
+   {
+    "date": "8 de diciembre de 2026",
+    "title": "Lago en 5 idiomas",
+    "points": [
+     "El software está disponible en francés, inglés, español, alemán e italiano, con un selector de idioma (botón en la parte superior de la pantalla).",
+     "Las páginas que ven sus clientes (reserva, pago, inscripción, pantalla de TV) están traducidas y se detecta el idioma del visitante.",
+     "Los plurales se gestionan en cada idioma."
+    ]
+   },
    {
     "date": "7 de diciembre de 2026",
     "title": "Tickets y certificado más completos, pantalla del iPhone",
@@ -234,8 +261,17 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 7. Dezember 2026",
+  "upd": "Aktualisiert am 8. Dezember 2026",
   "E": [
+   {
+    "date": "8. Dezember 2026",
+    "title": "Lago in 5 Sprachen",
+    "points": [
+     "Die Software gibt es auf Französisch, Englisch, Spanisch, Deutsch und Italienisch, mit einer Sprachauswahl (Schaltfläche oben auf dem Bildschirm).",
+     "Die Seiten, die Ihre Kunden sehen (Buchung, Zahlung, Anmeldung, TV-Bildschirm), sind übersetzt; die Sprache des Besuchers wird erkannt.",
+     "Mehrzahlformen werden in jeder Sprache berücksichtigt."
+    ]
+   },
    {
     "date": "7. Dezember 2026",
     "title": "Vollständigere Belege und Bescheinigung, iPhone-Bildschirm",
@@ -309,8 +345,17 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato il 7 dicembre 2026",
+  "upd": "Aggiornato l’8 dicembre 2026",
   "E": [
+   {
+    "date": "8 dicembre 2026",
+    "title": "Lago in 5 lingue",
+    "points": [
+     "Il software è disponibile in francese, inglese, spagnolo, tedesco e italiano, con un selettore di lingua (pulsante in alto sullo schermo).",
+     "Le pagine che vedono i vostri clienti (prenotazione, pagamento, iscrizione, schermo TV) sono tradotte e la lingua del visitatore viene rilevata.",
+     "I plurali sono gestiti in ogni lingua."
+    ]
+   },
    {
     "date": "7 dicembre 2026",
     "title": "Scontrini e attestazione più completi, schermo iPhone",
