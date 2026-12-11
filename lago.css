@@ -934,3 +934,5 @@ html:not(:lang(fr)) .hero-home h1{font-size:clamp(34px,3.9vw,56px);line-height:1
 @media (min-width:761px){.cmp-d>summary{display:none}}
 /* allègement mobile : on garde les titres, les détails sont sur les pages dédiées */
 @media (max-width:760px){#pos .dl2 dd,#pos .row-media .cap{display:none}#pos .dl2>div{padding-bottom:0}}
+/* allègement mobile : sections répétées sur d'autres pages ou déjà dites plus haut */
+@media (max-width:760px){#engagements,#ressources{display:none}}
