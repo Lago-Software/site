@@ -47,6 +47,7 @@
 - [Carnets de séances et cartes cadeaux : le guide](https://lago-caisse.fr/guides/carnets-de-seances-cartes-cadeaux-parc-de-loisirs.html)
 - [Programme de fidélité pour commerce de proximité : le guide](https://lago-caisse.fr/guides/programme-fidelite-commerce-de-proximite.html)
 - [Facture ou ticket de caisse : vos obligations en 2026](https://lago-caisse.fr/guides/obligations-facturation-ticket-de-caisse.html)
+- [Logiciel de caisse pour micro-entrepreneur : obligatoire ?](https://lago-caisse.fr/guides/logiciel-de-caisse-auto-entrepreneur.html)
 - [Paiement en ligne des réservations avec Stripe : frais](https://lago-caisse.fr/guides/paiement-en-ligne-reservations-stripe.html)
 - [Clôture de caisse : journalière, mensuelle et annuelle](https://lago-caisse.fr/guides/cloture-de-caisse.html)
 - [Prix d'un logiciel de caisse en 2026](https://lago-caisse.fr/guides/prix-logiciel-de-caisse.html)
