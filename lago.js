@@ -115,3 +115,17 @@ document.addEventListener('submit', function (e) {
     requestAnimationFrame(function () { d.classList.toggle('on', scrollY > 420); tick = false; });
   }, { passive: true });
 })();
+
+/* allègement : comparaison ouverte sur grand écran ; vidéo lue seulement quand elle est à l'écran */
+(function () {
+  try {
+    if (innerWidth > 760) document.querySelectorAll('details.cmp-d').forEach(function (d) { d.open = true; });
+    var vs = document.querySelectorAll('video[data-lazyplay]');
+    if (vs.length && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { var v = e.target; if (e.isIntersecting) { v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); } });
+      }, { threshold: 0.25 });
+      vs.forEach(function (v) { io.observe(v); });
+    }
+  } catch (e) {}
+})();
