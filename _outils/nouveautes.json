@@ -9,8 +9,28 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 11 décembre 2026",
+  "upd": "Mis à jour le 12 décembre 2026",
   "E": [
+   {
+    "date": "12 décembre 2026",
+    "title": "Bowling et réservation sur votre site",
+    "points": [
+     "Nouveau mode « Pistes » pour le bowling (Paramètres › Établissement) : la durée dépend du nombre de joueurs par piste, et Lago place les groupes sur des pistes côte à côte quand c’est possible.",
+     "Une même piste ne peut pas être réservée deux fois, même si deux clients réservent en même temps. Le planning des pistes montre réservations en ligne, réservations manuelles et blocages.",
+     "Sur la page de réservation, le client choisit le nombre de parties et de joueurs par piste ; les créneaux sont recalculés. Un modèle « Bowling » est proposé.",
+     "Une seule ligne à coller sur votre site (Paramètres › Réservation en ligne) pour afficher la réservation dans la page ou via un bouton « Réserver » flottant.",
+     "Photos de produits corrigées pour le coiffeur, l’institut et la location d’escalade."
+    ]
+   },
+   {
+    "date": "11 décembre 2026",
+    "title": "Plus de langues pour vos clients",
+    "points": [
+     "Portugais (Portugal) et néerlandais rejoignent les langues de l’application.",
+     "Les pages que voient vos clients (réservation, paiement, inscription) sont aussi disponibles en polonais, catalan, suédois, danois, norvégien, finnois, grec, roumain, tchèque, hongrois, turc, russe, ukrainien, arabe, hébreu, chinois, japonais et coréen.",
+     "Une vingtaine de nouvelles photos de produits (coiffeur, institut, escalade, accrobranche) pour éviter les doublons."
+    ]
+   },
    {
     "date": "8 décembre 2026",
     "title": "Lago en 5 langues",
@@ -94,8 +114,28 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated December 11, 2026",
+  "upd": "Updated December 12, 2026",
   "E": [
+   {
+    "date": "12 December 2026",
+    "title": "Bowling and booking on your own website",
+    "points": [
+     "New “Lanes” mode for bowling (Settings › Business): the duration depends on the number of players per lane, and Lago puts groups on neighbouring lanes when possible.",
+     "A lane cannot be booked twice, even if two customers book at the same time. The lane schedule shows online bookings, manual bookings and blocks.",
+     "On the booking page, customers choose the number of games and players per lane; time slots are recalculated. A “Bowling” template is available.",
+     "A single line to paste on your website (Settings › Online booking) shows booking in the page or through a floating “Book” button.",
+     "Fixed product photos for hairdressers, beauty salons and climbing rental."
+    ]
+   },
+   {
+    "date": "11 December 2026",
+    "title": "More languages for your customers",
+    "points": [
+     "Portuguese (Portugal) and Dutch join the app languages.",
+     "The pages your customers see (booking, payment, sign-up) are also available in Polish, Catalan, Swedish, Danish, Norwegian, Finnish, Greek, Romanian, Czech, Hungarian, Turkish, Russian, Ukrainian, Arabic, Hebrew, Chinese, Japanese and Korean.",
+     "About twenty new product photos (hairdresser, beauty salon, climbing, treetop adventure) to avoid duplicates."
+    ]
+   },
    {
     "date": "8 December 2026",
     "title": "Lago in 5 languages",
@@ -179,8 +219,28 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 11 de diciembre de 2026",
+  "upd": "Actualizado el 12 de diciembre de 2026",
   "E": [
+   {
+    "date": "12 de diciembre de 2026",
+    "title": "Bolera y reserva en su propia web",
+    "points": [
+     "Nuevo modo « Pistas » para boleras (Ajustes › Establecimiento): la duración depende del número de jugadores por pista y Lago coloca los grupos en pistas contiguas cuando es posible.",
+     "Una pista no se puede reservar dos veces, aunque dos clientes reserven a la vez. El planning de pistas muestra reservas en línea, reservas manuales y bloqueos.",
+     "En la página de reserva, el cliente elige el número de partidas y de jugadores por pista; los horarios se recalculan. Hay una plantilla « Bowling ».",
+     "Una sola línea para pegar en su web (Ajustes › Reserva en línea) muestra la reserva en la página o con un botón « Reservar » flotante.",
+     "Fotos de productos corregidas para peluquería, centro de belleza y alquiler de escalada."
+    ]
+   },
+   {
+    "date": "11 de diciembre de 2026",
+    "title": "Más idiomas para sus clientes",
+    "points": [
+     "El portugués (Portugal) y el neerlandés se suman a los idiomas de la aplicación.",
+     "Las páginas que ven sus clientes (reserva, pago, inscripción) también están en polaco, catalán, sueco, danés, noruego, finlandés, griego, rumano, checo, húngaro, turco, ruso, ucraniano, árabe, hebreo, chino, japonés y coreano.",
+     "Unas veinte fotos de productos nuevas (peluquería, belleza, escalada, parque de aventura) para evitar repeticiones."
+    ]
+   },
    {
     "date": "8 de diciembre de 2026",
     "title": "Lago en 5 idiomas",
@@ -264,8 +324,28 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 11. Dezember 2026",
+  "upd": "Aktualisiert am 12. Dezember 2026",
   "E": [
+   {
+    "date": "12. Dezember 2026",
+    "title": "Bowling und Buchung auf Ihrer Website",
+    "points": [
+     "Neuer Modus „Bahnen“ für Bowling (Einstellungen › Betrieb): Die Dauer hängt von der Spielerzahl pro Bahn ab, und Lago legt Gruppen nach Möglichkeit auf nebeneinanderliegende Bahnen.",
+     "Eine Bahn kann nicht doppelt gebucht werden, auch wenn zwei Kunden gleichzeitig buchen. Der Bahnplan zeigt Online-Buchungen, manuelle Buchungen und Sperrungen.",
+     "Auf der Buchungsseite wählt der Kunde Spielanzahl und Spieler pro Bahn; die Zeitfenster werden neu berechnet. Eine Vorlage „Bowling“ ist verfügbar.",
+     "Eine einzige Zeile zum Einfügen auf Ihrer Website (Einstellungen › Online-Buchung) zeigt die Buchung in der Seite oder über einen schwebenden Button „Buchen“.",
+     "Korrigierte Produktfotos für Friseur, Kosmetikinstitut und Kletterausrüstung."
+    ]
+   },
+   {
+    "date": "11. Dezember 2026",
+    "title": "Mehr Sprachen für Ihre Kunden",
+    "points": [
+     "Portugiesisch (Portugal) und Niederländisch kommen als App-Sprachen hinzu.",
+     "Die Seiten, die Ihre Kunden sehen (Buchung, Zahlung, Anmeldung), gibt es auch auf Polnisch, Katalanisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Griechisch, Rumänisch, Tschechisch, Ungarisch, Türkisch, Russisch, Ukrainisch, Arabisch, Hebräisch, Chinesisch, Japanisch und Koreanisch.",
+     "Rund zwanzig neue Produktfotos (Friseur, Kosmetik, Klettern, Hochseilgarten) gegen Dopplungen."
+    ]
+   },
    {
     "date": "8. Dezember 2026",
     "title": "Lago in 5 Sprachen",
@@ -349,8 +429,28 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato l’11 dicembre 2026",
+  "upd": "Aggiornato il 12 dicembre 2026",
   "E": [
+   {
+    "date": "12 dicembre 2026",
+    "title": "Bowling e prenotazione sul vostro sito",
+    "points": [
+     "Nuova modalità « Piste » per il bowling (Impostazioni › Attività): la durata dipende dal numero di giocatori per pista e Lago mette i gruppi su piste adiacenti quando possibile.",
+     "Una pista non può essere prenotata due volte, anche se due clienti prenotano nello stesso momento. Il planning delle piste mostra prenotazioni online, manuali e blocchi.",
+     "Nella pagina di prenotazione il cliente sceglie il numero di partite e di giocatori per pista; gli orari vengono ricalcolati. È disponibile un modello « Bowling ».",
+     "Una sola riga da incollare sul vostro sito (Impostazioni › Prenotazione online) mostra la prenotazione nella pagina o con un pulsante « Prenota » flottante.",
+     "Foto dei prodotti corrette per parrucchiere, centro estetico e noleggio per arrampicata."
+    ]
+   },
+   {
+    "date": "11 dicembre 2026",
+    "title": "Più lingue per i vostri clienti",
+    "points": [
+     "Portoghese (Portogallo) e olandese si aggiungono alle lingue dell’app.",
+     "Le pagine viste dai vostri clienti (prenotazione, pagamento, iscrizione) sono disponibili anche in polacco, catalano, svedese, danese, norvegese, finlandese, greco, rumeno, ceco, ungherese, turco, russo, ucraino, arabo, ebraico, cinese, giapponese e coreano.",
+     "Una ventina di nuove foto di prodotti (parrucchiere, estetica, arrampicata, parco avventura) per evitare doppioni."
+    ]
+   },
    {
     "date": "8 dicembre 2026",
     "title": "Lago in 5 lingue",
