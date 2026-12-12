@@ -210,7 +210,7 @@ Lago respecte-t-il la réglementation des logiciels de caisse ?
 Lago est conçu pour respecter les conditions d’inaltérabilité, de sécurisation, de conservation et d’archivage des données prévues par l’article 286 du Code général des impôts : tickets numérotés, clôtures journalière, mensuelle et annuelle scellées, journal des événements et archives exportables. Depuis la loi de finances pour 2026, l’attestation individuelle de l’éditeur est de nouveau acceptée : Lago la fournit sur le modèle officiel de l’administration fiscale.
 Peut-on prendre des réservations en ligne ?
 +
-Oui. Lago fournit une page de réservation à intégrer sur votre site : vos clients choisissent un créneau disponible et la demande arrive directement dans votre planning. Vous pouvez aussi proposer le paiement en ligne, de la totalité ou d’un acompte, sur votre propre compte Stripe : l’argent arrive directement chez vous, sans frais Lago.
+Oui. Lago fournit une page de réservation à intégrer sur votre site : vos clients choisissent un créneau disponible et la demande arrive directement dans votre planning. Vous pouvez aussi proposer le paiement en ligne, de la totalité ou d’un acompte, sur votre propre compte Stripe : l’argent arrive directement chez vous ; Lago prend une commission de 2 % sur ces paiements, en plus des frais Stripe.
 Lago convient-il à un salon de coiffure, un restaurant ou une boutique ?
 +
 Oui. Catalogue d’articles et de prestations, encaissement, fiches clients, fidélité, stock et statistiques s’adaptent à votre activité, et l’administrateur choisit les modules visibles par son équipe.
@@ -390,7 +390,7 @@ Cartes cadeaux et carnets de parties
 Capture réelle de Lago · données de démonstration
 Les réservations et les groupes, sans double saisie
 Le planning clients regroupe les réservations du comptoir et celles faites en ligne. Les anniversaires et soirées d’entreprise y apparaissent avec leurs horaires.
-Capacité par créneau
+Pistes attribuées selon le nombre de joueurs
 Événements et anniversaires
 Page de réservation à intégrer à votre site
 Capture réelle de Lago · données de démonstration
@@ -416,7 +416,7 @@ Questions fréquentes
 Bowling : vos questions
 Lago attribue-t-il les pistes ?
 +
-Lago gère les créneaux, la capacité et les réservations. L’attribution automatique des pistes n’est pas encore proposée : dites-nous si c’est important pour vous lors de la démo.
+Oui. Avec le mode Pistes, vous indiquez le nombre de joueurs et de parties : Lago calcule la durée selon le nombre de joueurs par piste (durées réglables, temps de chaussage compris), répartit le groupe sur le nombre de pistes nécessaire, côte à côte si possible, et recalcule les créneaux libres piste par piste. Une piste ne peut pas être réservée deux fois, même si deux clients réservent au même moment.
 Peut-on louer les chaussures dans le même ticket ?
 +
 Oui. La location de chaussures est un article comme un autre : elle s’ajoute au ticket avec les parties et le bar.
@@ -472,7 +472,7 @@ Au quotidien
 Ce qui change avec Lago
 Le planning des parties, créneau par créneau
 Chaque créneau affiche le nombre de joueurs déjà inscrits et les places restantes. Vos hôtes voient tout de suite où placer un groupe qui arrive.
-Capacité par créneau respectée
+Pistes attribuées selon le nombre de joueurs respectée
 Réservations du jour dans une seule liste
 Groupes et événements visibles sur la ligne de temps
 Capture réelle de Lago · données de démonstration
@@ -670,7 +670,7 @@ Réservation et paiement en ligne, reliés à votre planning
 Lago publie vos places libres sur une page de réservation à intégrer à votre site. Le client choisit son créneau et peut payer la totalité ou un acompte sur une page à vos couleurs. L’argent arrive directement sur votre compte Stripe, et la part déjà payée est reprise quand il règle le solde à l’accueil.
 Places libres en temps réel, en caisse comme en ligne
 Acompte en pourcentage ou par participant
-Aucun frais Lago : seuls les frais Stripe s’appliquent
+Commission Lago : 2 %, en plus des frais Stripe
 Capture réelle de Lago · données de démonstration
 Et aussi
 Les détails qui font gagner du temps
@@ -709,7 +709,7 @@ Questions fréquentes
 Vos questions
 Le paiement en ligne est-il proposé ?
 +
-Oui. Vous pouvez demander la totalité ou un acompte, en pourcentage ou par participant, sur une page de paiement à vos couleurs. Le paiement passe par votre propre compte Stripe : l’argent arrive directement chez vous, Lago ne voit aucune donnée bancaire et ne prend aucun frais. L’équipe vérifie le paiement en un clic, et la part déjà payée est préremplie à l’encaissement.
+Oui. Vous pouvez demander la totalité ou un acompte, en pourcentage ou par participant, sur une page de paiement à vos couleurs. Le paiement passe par votre propre compte Stripe : l’argent arrive directement chez vous, Lago ne voit aucune donnée bancaire et prend une commission de 2 % sur ces paiements, en plus des frais Stripe. L’équipe vérifie le paiement en un clic, et la part déjà payée est préremplie à l’encaissement.
 Les réservations en ligne et en caisse sont-elles mélangées ?
 +
 Elles arrivent dans le même planning, ce qui évite les doubles réservations : la capacité de chaque créneau tient compte des deux.
