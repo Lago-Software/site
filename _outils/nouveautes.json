@@ -9,8 +9,20 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 11 décembre 2026",
+  "upd": "Mis à jour le 12 décembre 2026",
   "E": [
+   {
+    "date": "12 décembre 2026",
+    "title": "Pistes de bowling",
+    "points": [
+     "Nouvel onglet Réservations › Pistes : le planning se lit piste par piste, avec les réservations du comptoir, celles faites en ligne et les pistes bloquées (panne, entretien, tournoi).",
+     "La durée se calcule selon le nombre de joueurs et de parties (minutes par joueur réglables), et un groupe est réparti sur le bon nombre de pistes, côte à côte si vous le souhaitez.",
+     "Un départ possible toutes les 5 minutes (réglable), avec une heure d’arrivée conseillée et une marge avant la fermeture.",
+     "La page de réservation en ligne propose les pistes que vous ouvrez au public : le client choisit joueurs et parties, voit les horaires réellement libres et décoche « côte à côte » pour en voir plus.",
+     "Changer un groupe de piste, encaisser une réservation en un geste avec le tarif par partie (tarif de soirée possible).",
+     "Les horaires d’ouverture acceptent une fermeture après minuit (02:00 par exemple)."
+    ]
+   },
    {
     "date": "8 décembre 2026",
     "title": "Lago en 5 langues",
@@ -94,8 +106,20 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated December 11, 2026",
+  "upd": "Updated December 12, 2026",
   "E": [
+   {
+    "date": "12 December 2026",
+    "title": "Bowling lanes",
+    "points": [
+     "New Bookings › Lanes tab: the planner reads lane by lane, with counter bookings, online bookings and blocked lanes (breakdown, maintenance, tournament).",
+     "The duration is worked out from the number of players and games (minutes per player can be set), and a group is spread over the right number of lanes, side by side if you wish.",
+     "A start every 5 minutes (adjustable), with a suggested arrival time and a margin before closing.",
+     "The online booking page offers the lanes you open to the public: customers choose players and games, see the times that are really free and untick “side by side” to see more.",
+     "Move a group to another lane, and check out a booking in one tap with the price per game (evening price possible).",
+     "Opening hours accept closing after midnight (02:00 for example)."
+    ]
+   },
    {
     "date": "8 December 2026",
     "title": "Lago in 5 languages",
@@ -179,8 +203,20 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 11 de diciembre de 2026",
+  "upd": "Actualizado el 12 de diciembre de 2026",
   "E": [
+   {
+    "date": "12 de diciembre de 2026",
+    "title": "Pistas de bolos",
+    "points": [
+     "Nueva pestaña Reservas › Pistas: la planificación se lee pista por pista, con las reservas del mostrador, las hechas en línea y las pistas bloqueadas (avería, mantenimiento, torneo).",
+     "La duración se calcula según el número de jugadores y de partidas (minutos por jugador ajustables), y un grupo se reparte en el número de pistas necesario, contiguas si lo desea.",
+     "Una salida posible cada 5 minutos (ajustable), con una hora de llegada recomendada y un margen antes del cierre.",
+     "La página de reserva en línea ofrece las pistas que abre al público: el cliente elige jugadores y partidas, ve los horarios realmente libres y desmarca «contiguas» para ver más.",
+     "Cambiar un grupo de pista y cobrar una reserva en un gesto con la tarifa por partida (tarifa de noche posible).",
+     "El horario de apertura admite un cierre después de medianoche (02:00, por ejemplo)."
+    ]
+   },
    {
     "date": "8 de diciembre de 2026",
     "title": "Lago en 5 idiomas",
@@ -264,8 +300,20 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 11. Dezember 2026",
+  "upd": "Aktualisiert am 12. Dezember 2026",
   "E": [
+   {
+    "date": "12. Dezember 2026",
+    "title": "Bowlingbahnen",
+    "points": [
+     "Neuer Reiter Buchungen › Bahnen: Der Plan zeigt jede Bahn einzeln, mit Buchungen an der Theke, Online-Buchungen und gesperrten Bahnen (Defekt, Wartung, Turnier).",
+     "Die Dauer ergibt sich aus der Zahl der Spieler und Spiele (Minuten pro Spieler einstellbar), und eine Gruppe wird auf die nötige Zahl von Bahnen verteilt, auf Wunsch nebeneinander.",
+     "Alle 5 Minuten ein möglicher Start (einstellbar), mit empfohlener Ankunftszeit und einem Puffer vor Ladenschluss.",
+     "Die Online-Buchungsseite bietet die Bahnen an, die Sie freigeben: Der Kunde wählt Spieler und Spiele, sieht die wirklich freien Zeiten und kann „nebeneinander“ abwählen, um mehr zu sehen.",
+     "Eine Gruppe auf eine andere Bahn verlegen und eine Buchung mit einem Tipp zum Preis pro Spiel kassieren (Abendpreis möglich).",
+     "Öffnungszeiten erlauben eine Schließung nach Mitternacht (zum Beispiel 02:00)."
+    ]
+   },
    {
     "date": "8. Dezember 2026",
     "title": "Lago in 5 Sprachen",
@@ -349,8 +397,20 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato l’11 dicembre 2026",
+  "upd": "Aggiornato il 12 dicembre 2026",
   "E": [
+   {
+    "date": "12 dicembre 2026",
+    "title": "Piste da bowling",
+    "points": [
+     "Nuova scheda Prenotazioni › Piste: il planning si legge pista per pista, con le prenotazioni alla cassa, quelle online e le piste bloccate (guasto, manutenzione, torneo).",
+     "La durata si calcola in base al numero di giocatori e di partite (minuti per giocatore regolabili) e un gruppo viene distribuito sul numero di piste necessario, affiancate se lo desideri.",
+     "Una partenza possibile ogni 5 minuti (regolabile), con un orario di arrivo consigliato e un margine prima della chiusura.",
+     "La pagina di prenotazione online propone le piste che apri al pubblico: il cliente sceglie giocatori e partite, vede gli orari davvero liberi e toglie la spunta «affiancate» per vederne di più.",
+     "Spostare un gruppo su un’altra pista e incassare una prenotazione con un tocco al prezzo per partita (tariffa serale possibile).",
+     "Gli orari di apertura accettano una chiusura dopo mezzanotte (per esempio 02:00)."
+    ]
+   },
    {
     "date": "8 dicembre 2026",
     "title": "Lago in 5 lingue",
