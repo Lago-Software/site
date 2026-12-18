@@ -23,6 +23,11 @@ def build(code):
     head=setmeta(head,'property','og:url',url)
     head=re.sub(r'<link\b[^>]*rel="canonical"[^>]*>',lambda m:'<link rel="canonical" href="'+url+'"/>',head,count=1)
     head=re.sub(r'<link\b[^>]*rel="alternate"[^>]*hreflang[^>]*>|<link\b[^>]*hreflang[^>]*rel="alternate"[^>]*>',lambda m:m.group(0).replace('tarifs.html','nouveautes.html'),head)
+    # hreflang : uniquement les langues où la page Nouveautés existe (les autres pointeraient vers des pages absentes)
+    def _keep(m):
+        t=m.group(0); l=re.search(r'hreflang="([^"]+)"',t).group(1)
+        return t if (l=='x-default' and 'en' in L) or l in L else ''
+    head=re.sub(r'<link\b(?=[^>]*\bhreflang=")(?=[^>]*\brel="alternate")[^>]*>',_keep,head)
     head=re.sub(r'<meta\b[^>]*\b(twitter:title|twitter:description)"[^>]*>',lambda m:m.group(0),head)
     foot=re.sub(r'<a\b[^>]*hreflang[^>]*>',lambda m:m.group(0).replace('tarifs.html','nouveautes.html'),foot)
     head=head.replace(' aria-current="page"','')
