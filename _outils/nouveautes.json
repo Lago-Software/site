@@ -9,8 +9,19 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 12 décembre 2026",
+  "upd": "Mis à jour le 18 décembre 2026",
   "E": [
+   {
+    "date": "12 décembre 2026",
+    "title": "Bulletins de paie, escape game et nouvelle interface",
+    "points": [
+     "Nouveau menu « Bulletins » : l’administrateur dépose le bulletin de chaque employé, mois par mois (PDF, JPG ou PNG), et chaque employé ne voit que les siens. Les bulletins sont chiffrés et l’administrateur ne peut pas les lire. Le bouton « Déposer plusieurs bulletins » envoie tous les fichiers d’un mois d’un coup : l’employé et le mois sont reconnus grâce au nom du fichier, avec un aperçu pour corriger.",
+     "Escape game : chaque salle est réservée par une seule équipe. Le client choisit sa salle en ligne, avec une durée et un nombre de joueurs maximum par salle, et le planning et l’écran TV des salles se mettent à jour. Les départs peuvent se faire toutes les 5 minutes.",
+     "Bowling : nouvel écran TV qui montre chaque piste en direct (libre, en jeu avec le temps restant, réservée bientôt, bloquée, hors service), avec les tarifs et un QR code. Aucun nom de client n’y est affiché. Dans le planning des pistes, un blocage (ligue, entretien) ne décale plus les colonnes.",
+     "Interface refaite : police Inter, écran de bienvenue avec démonstration séparée de vos données, recherche et actions rapides avec Ctrl+K, favoris, cloche de notifications, accueil dont on déplace et redimensionne les blocs.",
+     "Caisse : mode plein écran, mode Rush, panier à gauche ou à droite, raccourcis clavier (/ pour chercher, F2 pour payer, F4 pour mettre en attente) et panier toujours visible sur tablette."
+    ]
+   },
    {
     "date": "12 décembre 2026",
     "title": "Bowling et réservation sur votre site",
@@ -114,8 +125,19 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated December 12, 2026",
+  "upd": "Updated December 18, 2026",
   "E": [
+   {
+    "date": "12 December 2026",
+    "title": "Payslips, escape games and a new look",
+    "points": [
+     "New “Bulletins” menu: the administrator uploads each employee’s payslip month by month (PDF, JPG or PNG), and each employee sees only their own. Payslips are encrypted and the administrator cannot read them. The “Upload several payslips” button sends a whole month at once: employee and month are recognised from the file name, with a preview to correct.",
+     "Escape games: each room is booked by one team only. Customers pick their room online, with a duration and a maximum number of players per room, and the room planning and TV screen update. Start times can be every 5 minutes.",
+     "Bowling: a new TV screen shows every lane live (free, in play with time left, booked soon, blocked, out of service), with prices and a QR code. No customer name is shown. In the lane planning, a block (league, maintenance) no longer shifts the columns.",
+     "New interface: Inter font, a welcome screen with a demo kept apart from your data, search and quick actions with Ctrl+K, favourites, a notification bell, and a home screen whose blocks you can move and resize.",
+     "Till: full-screen mode, Rush mode, basket on the left or right, keyboard shortcuts (/ to search, F2 to pay, F4 to put on hold) and the basket always visible on a tablet."
+    ]
+   },
    {
     "date": "12 December 2026",
     "title": "Bowling and booking on your own website",
@@ -219,8 +241,19 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 12 de diciembre de 2026",
+  "upd": "Actualizado el 18 de diciembre de 2026",
   "E": [
+   {
+    "date": "12 de diciembre de 2026",
+    "title": "Nóminas, escape room y nueva interfaz",
+    "points": [
+     "Nuevo menú «Bulletins»: el administrador sube la nómina de cada empleado, mes a mes (PDF, JPG o PNG), y cada empleado solo ve las suyas. Las nóminas están cifradas y el administrador no puede leerlas. El botón «Subir varias nóminas» envía todo un mes de una vez: el empleado y el mes se reconocen por el nombre del archivo, con una vista previa para corregir.",
+     "Escape room: cada sala la reserva un solo equipo. El cliente elige su sala en línea, con una duración y un máximo de jugadores por sala, y el planning y la pantalla TV de las salas se actualizan. Las salidas pueden ser cada 5 minutos.",
+     "Bolera: nueva pantalla TV que muestra cada pista en directo (libre, en juego con el tiempo restante, reservada pronto, bloqueada, fuera de servicio), con las tarifas y un código QR. No se muestra ningún nombre de cliente. En el planning de pistas, un bloqueo (liga, mantenimiento) ya no desplaza las columnas.",
+     "Nueva interfaz: fuente Inter, pantalla de bienvenida con una demostración separada de sus datos, búsqueda y acciones rápidas con Ctrl+K, favoritos, campana de notificaciones y una portada cuyos bloques se mueven y cambian de tamaño.",
+     "Caja: modo pantalla completa, modo Rush, cesta a la izquierda o a la derecha, atajos de teclado (/ para buscar, F2 para cobrar, F4 para poner en espera) y cesta siempre visible en tableta."
+    ]
+   },
    {
     "date": "12 de diciembre de 2026",
     "title": "Bolera y reserva en su propia web",
@@ -324,8 +357,19 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 12. Dezember 2026",
+  "upd": "Aktualisiert am 18. Dezember 2026",
   "E": [
+   {
+    "date": "12. Dezember 2026",
+    "title": "Gehaltsabrechnungen, Escape Game und neue Oberfläche",
+    "points": [
+     "Neues Menü „Bulletins“: Die Administration lädt die Gehaltsabrechnung jedes Mitarbeiters Monat für Monat hoch (PDF, JPG oder PNG), und jeder Mitarbeiter sieht nur seine eigenen. Die Abrechnungen sind verschlüsselt, die Administration kann sie nicht lesen. Mit „Mehrere Abrechnungen hochladen“ wird ein ganzer Monat auf einmal gesendet: Mitarbeiter und Monat werden am Dateinamen erkannt, mit Vorschau zum Korrigieren.",
+     "Escape Game: Jeder Raum wird nur von einem Team gebucht. Der Kunde wählt seinen Raum online, mit Dauer und maximaler Spielerzahl pro Raum; Raumplan und TV-Bildschirm werden aktualisiert. Starts sind alle 5 Minuten möglich.",
+     "Bowling: Neuer TV-Bildschirm mit jeder Bahn live (frei, im Spiel mit Restzeit, bald reserviert, gesperrt, außer Betrieb), mit Preisen und QR-Code. Es wird kein Kundenname angezeigt. Im Bahnplan verschiebt eine Sperrung (Liga, Wartung) die Spalten nicht mehr.",
+     "Neue Oberfläche: Schriftart Inter, Willkommensseite mit einer von Ihren Daten getrennten Demo, Suche und Schnellaktionen mit Strg+K, Favoriten, Benachrichtigungsglocke und eine Startseite, deren Blöcke sich verschieben und in der Größe ändern lassen.",
+     "Kasse: Vollbildmodus, Rush-Modus, Warenkorb links oder rechts, Tastenkürzel (/ zum Suchen, F2 zum Bezahlen, F4 zum Parken) und Warenkorb auf dem Tablet immer sichtbar."
+    ]
+   },
    {
     "date": "12. Dezember 2026",
     "title": "Bowling und Buchung auf Ihrer Website",
@@ -429,8 +473,19 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato il 12 dicembre 2026",
+  "upd": "Aggiornato il 18 dicembre 2026",
   "E": [
+   {
+    "date": "12 dicembre 2026",
+    "title": "Buste paga, escape game e nuova interfaccia",
+    "points": [
+     "Nuovo menu «Bulletins»: l’amministratore carica la busta paga di ogni dipendente, mese per mese (PDF, JPG o PNG), e ogni dipendente vede solo le proprie. Le buste paga sono cifrate e l’amministratore non può leggerle. Il pulsante «Carica più buste paga» invia un mese intero in una volta: dipendente e mese sono riconosciuti dal nome del file, con anteprima per correggere.",
+     "Escape game: ogni sala è prenotata da una sola squadra. Il cliente sceglie la sala online, con una durata e un numero massimo di giocatori per sala, e il planning e lo schermo TV delle sale si aggiornano. Le partenze possono essere ogni 5 minuti.",
+     "Bowling: nuovo schermo TV che mostra ogni pista in diretta (libera, in gioco con il tempo rimasto, prenotata a breve, bloccata, fuori servizio), con le tariffe e un codice QR. Non compare alcun nome di cliente. Nel planning delle piste, un blocco (campionato, manutenzione) non sposta più le colonne.",
+     "Nuova interfaccia: carattere Inter, schermata di benvenuto con una demo separata dai vostri dati, ricerca e azioni rapide con Ctrl+K, preferiti, campanella delle notifiche e una home i cui blocchi si spostano e si ridimensionano.",
+     "Cassa: modalità a schermo intero, modalità Rush, carrello a sinistra o a destra, scorciatoie da tastiera (/ per cercare, F2 per pagare, F4 per mettere in attesa) e carrello sempre visibile su tablet."
+    ]
+   },
    {
     "date": "12 dicembre 2026",
     "title": "Bowling e prenotazione sul vostro sito",
