@@ -62,6 +62,7 @@
 .pl-win .chrome i{width:10px;height:10px;border-radius:50%;background:#D5DEEC}.pl-win .chrome i:first-child{background:#FF7A1A}
 .pl-win a{display:block;color:inherit}
 .pl-img{width:100%;height:auto;aspect-ratio:1440/1080;background:#EEF3FA;transition:opacity .22s}
+.pl-win{touch-action:pan-y}
 .pl-img.sw{opacity:.0}
 .pl-hint{position:absolute;right:14px;bottom:14px;background:rgba(10,31,77,.82);color:#fff;font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;opacity:0;transform:translateY(4px);transition:.2s;pointer-events:none}
 .pl-win:hover .pl-hint,.pl-win:focus-within .pl-hint{opacity:1;transform:none}
@@ -76,7 +77,8 @@
 .pl-dots i{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.28);transition:width .25s,background .25s}
 .pl-dots i.on{width:26px;background:var(--sky)}
 .pl-note{text-align:center;margin-top:22px;font-size:14px;color:#9FB1CE}
-@media (max-width:640px){.pl-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:20px}.pl-tabs button{font-size:14px;padding:8px 10px;gap:8px;min-height:56px}.pl-tabs button svg{flex:none}.pl-cap{font-size:15.5px}}
+@media (max-width:640px){.pl-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:20px}.pl-tabs button{font-size:14px;padding:8px 10px;gap:8px;min-height:56px}.pl-tabs button svg{flex:none}.pl-cap{font-size:15.5px}.pl-b{width:48px;height:48px}.pl-ctl{gap:10px}.pl-bar{margin-top:14px}.pl-dots{margin-left:6px}
+.lb.lb-pan{width:100vw;max-width:none;max-height:100dvh;overflow:auto;overscroll-behavior:contain;padding:64px 0 16px}.lb.lb-pan img{width:max(100%,1000px);max-width:none;border-radius:0}.lb.lb-pan p{position:sticky;left:0;width:100vw;padding:0 16px;box-sizing:border-box}}
 
 /* ---------- Bento asymétrique ---------- */
 #bento .head{max-width:760px}
