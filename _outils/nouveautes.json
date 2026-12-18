@@ -12,6 +12,17 @@
   "upd": "Mis à jour le 18 décembre 2026",
   "E": [
    {
+    "date": "18 décembre 2026",
+    "title": "Caisse plus rapide, caisse personnalisable et vue Direction",
+    "points": [
+     "Vente en deux pressions : touchez une activité, puis « Prochain créneau disponible ». Des créneaux rapides montrent les places restantes, et on peut ajouter une personne au même départ d’un geste.",
+     "Suggestions en caisse (Gestion › Suggestions) : vous définissez des produits à proposer quand le ticket contient tel produit. Rien n’est ajouté sans votre validation.",
+     "Caisse personnalisable : favoris par utilisateur, dalles à déplacer (glisser-déposer ou flèches), taille et couleur au choix, raccourcis de quantité, packs de plusieurs produits (Gestion › Packs) et tickets en attente toujours visibles.",
+     "Tableau de bord : blocs en option (objectifs, remplissage à venir, acomptes, ventes par activité, comparaisons) et nouvelle vue « Direction », l’essentiel en une colonne pour le téléphone.",
+     "Démonstration : choix parmi 12 métiers, horloge de démonstration, données fictives cohérentes avec l’heure, visite guidée en 5 étapes et bouton « Créer mon établissement gratuitement »."
+    ]
+   },
+   {
     "date": "12 décembre 2026",
     "title": "Bulletins de paie, escape game et nouvelle interface",
     "points": [
@@ -127,6 +138,17 @@
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
   "upd": "Updated December 18, 2026",
   "E": [
+   {
+    "date": "18 December 2026",
+    "title": "Faster checkout, customisable till and Management view",
+    "points": [
+     "Sell in two taps: tap an activity, then “Next available slot”. Quick slots show the places left, and you can add a person to the same departure in one tap.",
+     "Suggestions at the till (Gestion › Suggestions): you choose products to suggest when the ticket contains a given product. Nothing is added without your confirmation.",
+     "Customisable till: favourites per user, tiles you move (drag and drop or arrows), your choice of size and colour, quantity shortcuts, multi-product packs (Gestion › Packs) and held tickets always visible.",
+     "Dashboard: optional blocks (targets, upcoming occupancy, deposits, sales by activity, comparisons) and a new “Direction” view, the essentials in one column for your phone.",
+     "Demo: pick from 12 business types, a demo clock, fictional data consistent with the time, a 5-step guided tour and a “Create my business for free” button."
+    ]
+   },
    {
     "date": "12 December 2026",
     "title": "Payslips, escape games and a new look",
@@ -244,6 +266,17 @@
   "upd": "Actualizado el 18 de diciembre de 2026",
   "E": [
    {
+    "date": "18 de diciembre de 2026",
+    "title": "Caja más rápida, caja personalizable y vista Dirección",
+    "points": [
+     "Venda en dos toques: toque una actividad y luego « Próximo horario disponible ». Los horarios rápidos muestran las plazas libres, y puede añadir una persona a la misma salida de un solo gesto.",
+     "Sugerencias en caja (Gestion › Suggestions): usted define los productos que se proponen cuando el ticket contiene cierto producto. No se añade nada sin su confirmación.",
+     "Caja personalizable: favoritos por usuario, teselas que se mueven (arrastrar y soltar o flechas), tamaño y color a elegir, atajos de cantidad, packs de varios productos (Gestion › Packs) y tickets en espera siempre visibles.",
+     "Panel de control: bloques opcionales (objetivos, ocupación futura, anticipos, ventas por actividad, comparaciones) y nueva vista « Direction », lo esencial en una columna para el teléfono.",
+     "Demostración: elección entre 12 oficios, reloj de demostración, datos ficticios coherentes con la hora, visita guiada en 5 pasos y botón « Crear mi establecimiento gratis »."
+    ]
+   },
+   {
     "date": "12 de diciembre de 2026",
     "title": "Nóminas, escape room y nueva interfaz",
     "points": [
@@ -360,6 +393,17 @@
   "upd": "Aktualisiert am 18. Dezember 2026",
   "E": [
    {
+    "date": "18. Dezember 2026",
+    "title": "Schnellere Kasse, anpassbare Kasse und Ansicht „Direction“",
+    "points": [
+     "Verkauf in zwei Tipps: Aktivität antippen, dann „Nächster freier Termin“. Schnelle Zeitfenster zeigen die freien Plätze, und eine Person lässt sich mit einem Tipp zur selben Abfahrt hinzufügen.",
+     "Vorschläge an der Kasse (Gestion › Suggestions): Sie legen Produkte fest, die vorgeschlagen werden, wenn der Bon ein bestimmtes Produkt enthält. Ohne Ihre Bestätigung wird nichts hinzugefügt.",
+     "Anpassbare Kasse: Favoriten je Benutzer, verschiebbare Kacheln (Ziehen und Ablegen oder Pfeile), Größe und Farbe frei wählbar, Mengen-Kürzel, Pakete aus mehreren Produkten (Gestion › Packs) und wartende Bons immer sichtbar.",
+     "Dashboard: optionale Blöcke (Ziele, künftige Auslastung, Anzahlungen, Umsatz je Aktivität, Vergleiche) und neue Ansicht „Direction“ mit dem Wichtigsten in einer Spalte für das Smartphone.",
+     "Demo: Auswahl aus 12 Branchen, Demo-Uhr, zur Uhrzeit passende fiktive Daten, geführte Tour in 5 Schritten und Schaltfläche „Meinen Betrieb kostenlos erstellen“."
+    ]
+   },
+   {
     "date": "12. Dezember 2026",
     "title": "Gehaltsabrechnungen, Escape Game und neue Oberfläche",
     "points": [
@@ -475,6 +519,17 @@
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
   "upd": "Aggiornato il 18 dicembre 2026",
   "E": [
+   {
+    "date": "18 dicembre 2026",
+    "title": "Cassa più veloce, cassa personalizzabile e vista Direzione",
+    "points": [
+     "Vendita in due tocchi: tocchi un’attività, poi « Prossimo orario disponibile ». Gli orari rapidi mostrano i posti rimasti e si può aggiungere una persona alla stessa partenza con un gesto.",
+     "Suggerimenti in cassa (Gestion › Suggestions): lei sceglie i prodotti da proporre quando lo scontrino contiene un certo prodotto. Nulla viene aggiunto senza la sua conferma.",
+     "Cassa personalizzabile: preferiti per utente, tessere da spostare (trascinamento o frecce), dimensione e colore a scelta, scorciatoie di quantità, pacchetti di più prodotti (Gestion › Packs) e scontrini in attesa sempre visibili.",
+     "Cruscotto: blocchi facoltativi (obiettivi, riempimento futuro, acconti, vendite per attività, confronti) e nuova vista « Direction », l’essenziale in una colonna per il telefono.",
+     "Demo: scelta tra 12 mestieri, orologio di dimostrazione, dati fittizi coerenti con l’ora, visita guidata in 5 passaggi e pulsante « Crea la mia attività gratis »."
+    ]
+   },
    {
     "date": "12 dicembre 2026",
     "title": "Buste paga, escape game e nuova interfaccia",
