@@ -46,6 +46,7 @@
 - [Logiciel de caisse pour salle d'escalade](https://lago-caisse.fr/guides/logiciel-de-caisse-salle-d-escalade.html)
 - [Carnets de séances et cartes cadeaux : le guide](https://lago-caisse.fr/guides/carnets-de-seances-cartes-cadeaux-parc-de-loisirs.html)
 - [Programme de fidélité pour commerce de proximité : le guide](https://lago-caisse.fr/guides/programme-fidelite-commerce-de-proximite.html)
+- [Accepter les Chèques-Vacances ANCV : conditions, coûts et caisse](https://lago-caisse.fr/guides/accepter-cheques-vacances-ancv.html)
 - [Facture ou ticket de caisse : vos obligations en 2026](https://lago-caisse.fr/guides/obligations-facturation-ticket-de-caisse.html)
 - [Facture électronique : que doit faire un commerce ou un lieu de loisirs ?](https://lago-caisse.fr/guides/facturation-electronique-commerce-loisirs.html)
 - [Logiciel de caisse pour micro-entrepreneur : obligatoire ?](https://lago-caisse.fr/guides/logiciel-de-caisse-auto-entrepreneur.html)
