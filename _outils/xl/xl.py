@@ -123,11 +123,28 @@ def build(lang):
     src=open(f'{R}/en/lago.js',encoding='utf-8').read()
     open(f'{R}/{lang}/lago.js','w',encoding='utf-8').write(src)
     print('construit',lang,len(CORE),'pages')
+# Pages qui n'existent que dans certaines langues (hreflang limité aux langues où la page existe).
+EXTRA=['nouveautes.html']
+ALT=re.compile(r'[ \t]*<link\b(?=[^>]*\bhreflang=")(?=[^>]*\brel="alternate")[^>]*>')
+def page_file(l,p): return f'{R}/{(l+"/") if l!="fr" else ""}{p}'
 def links():
     langs=BASE+done_langs()
+    def has(l,p): return os.path.exists(page_file(l,p))
     def block(p):
-        hs=''.join(f'<link href="{url(l,p)}" hreflang="{l}" rel="alternate"/>' for l in langs)
-        return hs+f'<link href="{url("en",p)}" hreflang="x-default" rel="alternate"/>'
+        ls=[l for l in langs if has(l,p)]
+        hs=''.join(f'<link href="{url(l,p)}" hreflang="{l}" rel="alternate"/>' for l in ls)
+        return hs+(f'<link href="{url("en",p)}" hreflang="x-default" rel="alternate"/>' if has('en',p) else '')
+    def put_hreflang(s,p):
+        """Retire TOUTES les balises hreflang existantes (collées ou séparées par des retours à la ligne),
+        puis écrit un seul bloc à la place de la première. Résultat identique si on relance (idempotent)."""
+        tags=list(ALT.finditer(s))
+        if not tags:
+            pos=s.find('</head>')
+            return s if pos<0 else s[:pos]+block(p)+'\n'+s[pos:]
+        pos,end=tags[0].start(),tags[-1].end()
+        ws=re.match(r'\s*',s[end:]).group(0)
+        autres=ALT.sub('',s[pos:end]).strip()   # d'éventuelles autres balises prises entre deux hreflang
+        return s[:pos]+block(p)+('\n' if '\n' in ws else '')+((autres+'\n') if autres else '')+s[end+len(ws):]
     def nav(cur,p,lab):
         parts=[]
         for l in langs:
@@ -137,20 +154,21 @@ def links():
         return ''.join(parts)
     n=0
     for l in langs:
-        for p in CORE:
-            f=f'{R}/{(l+"/") if l!="fr" else ""}{p}'
+        for p in CORE+EXTRA:
+            f=page_file(l,p)
             if not os.path.exists(f): continue
             s=open(f,encoding='utf-8').read()
-            s2=re.sub(r'(?:<link[^>]*hreflang="[^"]*"[^>]*>)+',lambda m:block(p),s,count=1)
+            s2=put_hreflang(s,p)
             # nav langues : on remplace tout ce qui suit le libellé jusqu'à </nav>
             m=re.search(r'(<nav[^>]*class="lg-langs"[^>]*>.*?<span style="font-weight:600">[^<]*</span>)(.*?)(</nav>)',s2,re.S)
             if m: s2=s2[:m.start(2)]+nav(l,p,'')+s2[m.end(2):]
             if s2!=s: open(f,'w',encoding='utf-8').write(s2); n+=1
     # sitemap
     sm=open(f'{R}/sitemap.xml',encoding='utf-8').read()
-    def alt_block(p): return ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(l,p)}"/>' for l in langs)+f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("en",p)}"/>'
+    def alt_block(p): return ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(l,p)}"/>' for l in langs if has(l,p))+(f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("en",p)}"/>' if has('en',p) else '')
     for l in langs:
-        for p in CORE:
+        for p in CORE+EXTRA:
+            if not has(l,p): continue
             u=url(l,p)
             m=re.search(r'<url><loc>'+re.escape(u)+r'</loc>(.*?)</url>',sm,re.S)
             if m:
