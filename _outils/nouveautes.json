@@ -9,8 +9,17 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 18 décembre 2026",
+  "upd": "Mis à jour le 21 décembre 2026",
   "E": [
+   {
+    "date": "20 décembre 2026",
+    "title": "Planning du personnel : PDF identique à l’écran",
+    "points": [
+     "Le PDF du planning du personnel reprend la grille de la vue Semaine : une ligne par personne, une colonne par jour, en format paysage.",
+     "On y retrouve les blocs de couleur avec les horaires, les heures de gestion, les congés et la couverture par jour.",
+     "L’alerte « créneaux sous le minimum » est retirée de l’écran et du PDF."
+    ]
+   },
    {
     "date": "18 décembre 2026",
     "title": "Caisse plus rapide, caisse personnalisable et vue Direction",
@@ -136,8 +145,17 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated December 18, 2026",
+  "upd": "Updated 21 December 2026",
   "E": [
+   {
+    "date": "20 December 2026",
+    "title": "Staff planning: PDF matches the screen",
+    "points": [
+     "The staff planning PDF now follows the Week view grid: one row per person, one column per day, in landscape format.",
+     "It shows the colour blocks with hours, management hours, leave and daily coverage.",
+     "The “slots below the minimum” alert is removed from the screen and the PDF."
+    ]
+   },
    {
     "date": "18 December 2026",
     "title": "Faster checkout, customisable till and Management view",
@@ -263,8 +281,17 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 18 de diciembre de 2026",
+  "upd": "Actualizado el 21 de diciembre de 2026",
   "E": [
+   {
+    "date": "20 de diciembre de 2026",
+    "title": "Planning del personal: PDF idéntico a la pantalla",
+    "points": [
+     "El PDF del planning del personal sigue la cuadrícula de la vista Semana: una fila por persona, una columna por día, en formato horizontal.",
+     "Incluye los bloques de color con horarios, las horas de gestión, las vacaciones y la cobertura por día.",
+     "La alerta de «franjas por debajo del mínimo» se retira de la pantalla y del PDF."
+    ]
+   },
    {
     "date": "18 de diciembre de 2026",
     "title": "Caja más rápida, caja personalizable y vista Dirección",
@@ -390,8 +417,17 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 18. Dezember 2026",
+  "upd": "Aktualisiert am 21. Dezember 2026",
   "E": [
+   {
+    "date": "20. Dezember 2026",
+    "title": "Personalplanung: PDF wie am Bildschirm",
+    "points": [
+     "Das PDF der Personalplanung folgt dem Raster der Wochenansicht: eine Zeile pro Person, eine Spalte pro Tag, im Querformat.",
+     "Es zeigt die Farbblöcke mit Zeiten, Verwaltungsstunden, Urlaub und die Besetzung pro Tag.",
+     "Der Hinweis „Zeitfenster unter dem Minimum“ entfällt auf dem Bildschirm und im PDF."
+    ]
+   },
    {
     "date": "18. Dezember 2026",
     "title": "Schnellere Kasse, anpassbare Kasse und Ansicht „Direction“",
@@ -517,8 +553,17 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato il 18 dicembre 2026",
+  "upd": "Aggiornato il 21 dicembre 2026",
   "E": [
+   {
+    "date": "20 dicembre 2026",
+    "title": "Planning del personale: PDF identico allo schermo",
+    "points": [
+     "Il PDF del planning del personale segue la griglia della vista Settimana: una riga per persona, una colonna per giorno, in formato orizzontale.",
+     "Mostra i blocchi colorati con gli orari, le ore di gestione, i permessi e la copertura giornaliera.",
+     "L’avviso «fasce sotto il minimo» è rimosso dallo schermo e dal PDF."
+    ]
+   },
    {
     "date": "18 dicembre 2026",
     "title": "Cassa più veloce, cassa personalizzabile e vista Direzione",
