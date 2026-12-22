@@ -64,12 +64,14 @@
   var pl = $('[data-player]');
   if (pl) {
     var tabs = $$('.pl-tabs [role=tab]', pl), img = $('.pl-img', pl), zoom = $('.pl-zoom', pl), cap = $('.pl-cap', pl),
-        dots = $('.pl-dots', pl), playB = $('.pl-play', pl), t = 0, f = 0, playing = false, tour = true, timer = null, vis = false, seen = {};
+        dots = $('.pl-dots', pl), playB = $('.pl-play', pl), win = $('.pl-win', pl), swiped = false, t = 0, f = 0, playing = false, tour = true, timer = null, vis = false, seen = {};
     var frames = tabs.map(function (b) { try { return JSON.parse(b.dataset.frames); } catch (x) { return []; } });
     var src = function (n) { return '/img/seq/' + n + '.webp'; };
     function preload(i, j) { var n = frames[i] && frames[i][j]; if (n && !seen[n[0]]) { seen[n[0]] = 1; var im = new Image(); im.src = src(n[0]); } }
     function drawDots() {
       dots.innerHTML = frames[t].map(function (_, i) { return '<i' + (i === f ? ' class="on"' : '') + '></i>'; }).join('');
+      dots.removeAttribute('aria-hidden'); dots.setAttribute('role', 'img');
+      dots.setAttribute('aria-label', LS('step', 'Geste {t} sur {n}, image {f} sur {m}').replace('{t}', t + 1).replace('{n}', tabs.length).replace('{f}', f + 1).replace('{m}', frames[t].length));
     }
     function show(nt, nf, instant) {
       t = nt; f = nf;
@@ -83,18 +85,20 @@
         var pre = new Image(); pre.onload = pre.onerror = function () { seen[fr[0]] = 2; img.classList.add('sw'); setTimeout(go, 120); };
         pre.src = src(fr[0]);
       }
-      preload(t, f + 1); if (f === frames[t].length - 1) preload((t + 1) % tabs.length, 0);
+      preload(t, f + 1); if (f > 0) preload(t, f - 1); if (f === frames[t].length - 1) preload((t + 1) % tabs.length, 0);
     }
     function next(auto) {
       if (f < frames[t].length - 1) show(t, f + 1);
       else if (auto && tour) show((t + 1) % tabs.length, 0);
       else show(t, 0);
     }
-    function prev() { if (f > 0) show(t, f - 1); else show(t, frames[t].length - 1); }
+    function prev() { if (f > 0) show(t, f - 1); else { var pt = (t + tabs.length - 1) % tabs.length; show(pt, frames[pt].length - 1); } }
+    /* image précédente / suivante à la main : on passe d'un geste au suivant, et la lecture automatique se met en pause */
+    function manual(d) { setPlay(false); if (d > 0) { if (f < frames[t].length - 1) show(t, f + 1); else show((t + 1) % tabs.length, 0); } else prev(); }
     function stopT() { clearInterval(timer); timer = null; }
     function startT() { stopT(); if (playing && vis) timer = setInterval(function () { next(true); }, 2900); }
     function setPlay(on) {
-      playing = on; playB.setAttribute('aria-pressed', on ? 'true' : 'false');
+      playing = on; playB.setAttribute('aria-pressed', on ? 'true' : 'false'); cap.setAttribute('aria-live', on ? 'off' : 'polite');
       playB.setAttribute('aria-label', on ? LS('pause', 'Mettre en pause') : LS('play', 'Lire la démonstration'));
       playB.innerHTML = on ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>' : '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>';
       startT();
@@ -110,11 +114,38 @@
     });
     pl.addEventListener('click', function (e) {
       var b = e.target.closest('[data-do]'); if (!b) return;
-      tour = false;
-      if (b.dataset.do === 'next') { next(false); startT(); }
-      else if (b.dataset.do === 'prev') { prev(); startT(); }
-      else setPlay(!playing);
+      if (b.dataset.do === 'next') manual(1);
+      else if (b.dataset.do === 'prev') manual(-1);
+      else { tour = true; setPlay(!playing); }
     });
+    /* clavier : flèches gauche / droite sur l'image ou les boutons (les onglets gardent les leurs) */
+    pl.addEventListener('keydown', function (e) {
+      if (e.target.closest('[role=tab]') || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); manual(1); } else if (e.key === 'ArrowLeft') { e.preventDefault(); manual(-1); }
+    });
+    /* tactile : glisser l'image vers la gauche / la droite (le défilement vertical de la page reste libre) */
+    var sx = null, sy = 0;
+    win.addEventListener('pointerdown', function (e) { if (e.pointerType === 'mouse') return; sx = e.clientX; sy = e.clientY; });
+    win.addEventListener('pointercancel', function () { sx = null; });
+    win.addEventListener('pointerup', function (e) {
+      if (sx === null) return; var dx = e.clientX - sx, dy = e.clientY - sy; sx = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > 1.6 * Math.abs(dy)) { swiped = true; setTimeout(function () { swiped = false; }, 400); manual(dx < 0 ? 1 : -1); }
+    });
+    win.addEventListener('click', function (e) {
+      if (swiped) { e.preventDefault(); e.stopPropagation(); return; }
+      /* capture agrandie : sur téléphone, on la voit à taille lisible et on la fait glisser */
+      if (e.target.closest('.pl-zoom')) setTimeout(function () { var lb = document.querySelector('dialog.lb'); if (lb) lb.classList.add('lb-pan'); }, 0);
+    }, true);
+    /* la légende garde la même hauteur d'une image à l'autre : les boutons ne bougent pas sous le doigt */
+    function fitCap() {
+      var m = cap.cloneNode(false); m.removeAttribute('role'); m.removeAttribute('aria-live');
+      m.style.cssText = 'position:absolute;visibility:hidden;pointer-events:none;min-height:0;flex:none;width:' + cap.offsetWidth + 'px';
+      cap.parentNode.appendChild(m); var h = 0;
+      frames.forEach(function (g) { g.forEach(function (fr) { m.textContent = fr[1]; h = Math.max(h, m.offsetHeight); }); });
+      cap.parentNode.removeChild(m); if (h) cap.style.minHeight = h + 'px';
+    }
+    var fitT; window.addEventListener('resize', function () { clearTimeout(fitT); fitT = setTimeout(fitCap, 150); });
+    fitCap(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitCap);
     drawDots();
     setPlay(false);
     if ('IntersectionObserver' in window) {
