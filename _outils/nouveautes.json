@@ -9,8 +9,19 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 21 décembre 2026",
+  "upd": "Mis à jour le 23 décembre 2026",
   "E": [
+   {
+    "date": "22 décembre 2026",
+    "title": "Caisse simplifiée : un écran fixe, façon vraie caisse",
+    "points": [
+     "Look caisse : barre de caisse avec l’état de la connexion (« les ventes sont gardées » hors ligne) et l’heure, ticket façon papier, afficheur du total et touches Espèces et Carte pour encaisser d’un seul toucher.",
+     "Écran fixe : seule la grille des produits défile ; la barre de fonctions reste en bas, avec le ticket à grosses touches, plus faciles à viser sur tablette.",
+     "Plein écran, mode Rush, quantités, organiser et sons sont rangés dans un tiroir « Options ». Le multiplicateur choisi (×3 par exemple) reste visible sur le bouton.",
+     "Avec un lecteur de code-barres ou le clavier, « Entrée » ajoute le produit quand la recherche n’en laisse qu’un. Petits sons à l’ajout et à l’encaissement, à couper à tout moment.",
+     "Le bouton « Classique » ramène l’affichage habituel ; « Look caisse » le rétablit. Le menu de gauche se réduit pendant la vente sur tablette."
+    ]
+   },
    {
     "date": "20 décembre 2026",
     "title": "Planning du personnel : PDF identique à l’écran",
@@ -145,8 +156,19 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated 21 December 2026",
+  "upd": "Updated 23 December 2026",
   "E": [
+   {
+    "date": "22 December 2026",
+    "title": "Simpler till: a fixed screen, like a real cash register",
+    "points": [
+     "Till look: a till bar showing the connection status (“sales are kept” when offline) and the time, a paper-style receipt, a total display and Cash and Card keys to take payment in one tap.",
+     "Fixed screen: only the product grid scrolls; the function bar stays at the bottom, with a receipt with big keys that are easier to hit on a tablet.",
+     "Full screen, Rush mode, quantities, organise and sounds are tucked into an “Options” drawer. The multiplier you chose (×3, for example) stays visible on the button.",
+     "With a barcode scanner or the keyboard, “Enter” adds the product when the search leaves only one. Small sounds when adding and when paying, which you can turn off at any time.",
+     "The “Classic” button brings back the usual display; “Till look” restores it. The left menu shrinks during a sale on a tablet."
+    ]
+   },
    {
     "date": "20 December 2026",
     "title": "Staff planning: PDF matches the screen",
@@ -281,8 +303,19 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 21 de diciembre de 2026",
+  "upd": "Actualizado el 23 de diciembre de 2026",
   "E": [
+   {
+    "date": "22 de diciembre de 2026",
+    "title": "Caja simplificada: pantalla fija, como una caja de verdad",
+    "points": [
+     "Aspecto de caja: barra de caja con el estado de la conexión («las ventas se guardan» sin conexión) y la hora, ticket tipo papel, visor del total y teclas Efectivo y Tarjeta para cobrar con un solo toque.",
+     "Pantalla fija: solo se desplaza la cuadrícula de productos; la barra de funciones queda abajo, con un ticket de teclas grandes, más fáciles de pulsar en tableta.",
+     "Pantalla completa, modo Rush, cantidades, organizar y sonidos se guardan en un cajón «Opciones». El multiplicador elegido (×3, por ejemplo) sigue visible en el botón.",
+     "Con un lector de códigos de barras o el teclado, «Intro» añade el producto cuando la búsqueda deja uno solo. Pequeños sonidos al añadir y al cobrar, que se pueden desactivar en cualquier momento.",
+     "El botón «Clásico» devuelve la vista habitual; «Aspecto de caja» la restablece. El menú de la izquierda se reduce durante la venta en tableta."
+    ]
+   },
    {
     "date": "20 de diciembre de 2026",
     "title": "Planning del personal: PDF idéntico a la pantalla",
@@ -417,8 +450,19 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 21. Dezember 2026",
+  "upd": "Aktualisiert am 23. Dezember 2026",
   "E": [
+   {
+    "date": "22. Dezember 2026",
+    "title": "Einfachere Kasse: ein feststehender Bildschirm wie bei einer echten Kasse",
+    "points": [
+     "Kassenlook: Kassenleiste mit Verbindungsstatus („Verkäufe bleiben gespeichert“ offline) und Uhrzeit, Bon im Papier-Stil, Summenanzeige und Tasten Bar und Karte zum Kassieren mit einer Berührung.",
+     "Fester Bildschirm: Nur das Produktraster scrollt; die Funktionsleiste bleibt unten, mit einem Bon mit großen Tasten, die sich am Tablet leichter treffen lassen.",
+     "Vollbild, Rush-Modus, Mengen, Anordnen und Töne liegen in einer Schublade „Optionen“. Der gewählte Multiplikator (z. B. ×3) bleibt auf der Taste sichtbar.",
+     "Mit Barcode-Scanner oder Tastatur fügt die Eingabetaste das Produkt hinzu, wenn die Suche nur eines übrig lässt. Kleine Töne beim Hinzufügen und Kassieren, jederzeit abschaltbar.",
+     "Die Taste „Klassisch“ bringt die gewohnte Ansicht zurück; „Kassenlook“ stellt ihn wieder her. Das linke Menü wird beim Verkauf am Tablet verkleinert."
+    ]
+   },
    {
     "date": "20. Dezember 2026",
     "title": "Personalplanung: PDF wie am Bildschirm",
@@ -553,8 +597,19 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato il 21 dicembre 2026",
+  "upd": "Aggiornato il 23 dicembre 2026",
   "E": [
+   {
+    "date": "22 dicembre 2026",
+    "title": "Cassa semplificata: schermo fisso, come una vera cassa",
+    "points": [
+     "Aspetto cassa: barra di cassa con lo stato della connessione («le vendite vengono conservate» offline) e l’ora, scontrino in stile carta, display del totale e tasti Contanti e Carta per incassare con un solo tocco.",
+     "Schermo fisso: scorre solo la griglia dei prodotti; la barra delle funzioni resta in basso, con uno scontrino a tasti grandi, più facili da premere su tablet.",
+     "Schermo intero, modalità Rush, quantità, organizza e suoni sono raccolti in un cassetto «Opzioni». Il moltiplicatore scelto (×3, ad esempio) resta visibile sul pulsante.",
+     "Con un lettore di codici a barre o la tastiera, «Invio» aggiunge il prodotto quando la ricerca ne lascia uno solo. Piccoli suoni all’aggiunta e all’incasso, disattivabili in qualsiasi momento.",
+     "Il pulsante «Classico» riporta la visualizzazione abituale; «Aspetto cassa» la ripristina. Il menu a sinistra si riduce durante la vendita su tablet."
+    ]
+   },
    {
     "date": "20 dicembre 2026",
     "title": "Planning del personale: PDF identico allo schermo",
