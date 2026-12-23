@@ -44,6 +44,7 @@
 - [Logiciel de réservation et de caisse pour escape game](https://lago-caisse.fr/guides/logiciel-reservation-escape-game.html)
 - [Logiciel de caisse pour boutique : les critères](https://lago-caisse.fr/guides/logiciel-de-caisse-boutique.html)
 - [Logiciel de caisse pour salle d'escalade](https://lago-caisse.fr/guides/logiciel-de-caisse-salle-d-escalade.html)
+- [Logiciel de caisse pour laser game : le guide 2026](https://lago-caisse.fr/guides/logiciel-de-caisse-laser-game.html)
 - [Carnets de séances et cartes cadeaux : le guide](https://lago-caisse.fr/guides/carnets-de-seances-cartes-cadeaux-parc-de-loisirs.html)
 - [Programme de fidélité pour commerce de proximité : le guide](https://lago-caisse.fr/guides/programme-fidelite-commerce-de-proximite.html)
 - [Accepter les Chèques-Vacances ANCV : conditions, coûts et caisse](https://lago-caisse.fr/guides/accepter-cheques-vacances-ancv.html)
