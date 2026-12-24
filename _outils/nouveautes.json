@@ -9,8 +9,19 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 23 décembre 2026",
+  "upd": "Mis à jour le 24 décembre 2026",
   "E": [
+   {
+    "date": "24 décembre 2026",
+    "title": "Code-barres : scannez vos produits à la caisse",
+    "points": [
+     "Nouveau champ « Code-barres » dans la fiche produit : cliquez dans le champ, scannez le produit, c’est enregistré.",
+     "À la caisse, scanner un produit l’ajoute au ticket. Une douchette USB ou Bluetooth suffit, sans réglage.",
+     "Code inconnu ou produit masqué : un message s’affiche et rien n’est ajouté. Un code déjà utilisé par un autre produit est refusé.",
+     "On peut aussi taper un code dans la recherche de la caisse ; il est affiché dans la liste des produits.",
+     "Caisse plus sobre : barre claire, total en gros chiffres noirs, touches plates et ticket simple."
+    ]
+   },
    {
     "date": "22 décembre 2026",
     "title": "Caisse simplifiée : un écran fixe, façon vraie caisse",
@@ -156,8 +167,19 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated 23 December 2026",
+  "upd": "Updated on 24 December 2026",
   "E": [
+   {
+    "date": "24 December 2026",
+    "title": "Barcodes: scan your products at the till",
+    "points": [
+     "New “Barcode” field on the product sheet: click in the field, scan the product, and it is saved.",
+     "At the till, scanning a product adds it to the receipt. A USB or Bluetooth scanner is enough, with no setup.",
+     "Unknown code or hidden product: a message is shown and nothing is added. A code already used by another product is refused.",
+     "You can also type a code in the till search; it is shown in the product list.",
+     "A plainer till: light bar, total in big black digits, flat keys and a simple receipt."
+    ]
+   },
    {
     "date": "22 December 2026",
     "title": "Simpler till: a fixed screen, like a real cash register",
@@ -303,8 +325,19 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 23 de diciembre de 2026",
+  "upd": "Actualizado el 24 de diciembre de 2026",
   "E": [
+   {
+    "date": "24 de diciembre de 2026",
+    "title": "Códigos de barras: escanee sus productos en la caja",
+    "points": [
+     "Nuevo campo « Código de barras » en la ficha del producto: haga clic en el campo, escanee el producto y queda guardado.",
+     "En la caja, escanear un producto lo añade al ticket. Basta un lector USB o Bluetooth, sin ajustes.",
+     "Código desconocido o producto oculto: aparece un mensaje y no se añade nada. Un código ya usado por otro producto se rechaza.",
+     "También puede escribir un código en la búsqueda de la caja; aparece en la lista de productos.",
+     "Caja más sobria: barra clara, total en cifras negras grandes, teclas planas y ticket sencillo."
+    ]
+   },
    {
     "date": "22 de diciembre de 2026",
     "title": "Caja simplificada: pantalla fija, como una caja de verdad",
@@ -450,8 +483,19 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 23. Dezember 2026",
+  "upd": "Aktualisiert am 24. Dezember 2026",
   "E": [
+   {
+    "date": "24. Dezember 2026",
+    "title": "Barcodes: Produkte an der Kasse scannen",
+    "points": [
+     "Neues Feld „Barcode“ im Produktblatt: ins Feld klicken, Produkt scannen, fertig gespeichert.",
+     "An der Kasse legt das Scannen eines Produkts es auf den Bon. Ein USB- oder Bluetooth-Scanner genügt, ohne Einstellungen.",
+     "Unbekannter Code oder ausgeblendetes Produkt: Es erscheint eine Meldung und nichts wird hinzugefügt. Ein Code, den schon ein anderes Produkt hat, wird abgelehnt.",
+     "Ein Code kann auch in der Kassensuche eingetippt werden; er steht in der Produktliste.",
+     "Schlichtere Kasse: helle Leiste, Summe in großen schwarzen Ziffern, flache Tasten und einfacher Bon."
+    ]
+   },
    {
     "date": "22. Dezember 2026",
     "title": "Einfachere Kasse: ein feststehender Bildschirm wie bei einer echten Kasse",
@@ -597,8 +641,19 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato il 23 dicembre 2026",
+  "upd": "Aggiornato il 24 dicembre 2026",
   "E": [
+   {
+    "date": "24 dicembre 2026",
+    "title": "Codici a barre: scansioni i prodotti in cassa",
+    "points": [
+     "Nuovo campo « Codice a barre » nella scheda prodotto: clicchi nel campo, scansioni il prodotto e viene salvato.",
+     "In cassa, scansionare un prodotto lo aggiunge allo scontrino. Basta un lettore USB o Bluetooth, senza impostazioni.",
+     "Codice sconosciuto o prodotto nascosto: compare un messaggio e non viene aggiunto nulla. Un codice già usato da un altro prodotto viene rifiutato.",
+     "Si può anche digitare un codice nella ricerca della cassa; compare nell’elenco dei prodotti.",
+     "Cassa più sobria: barra chiara, totale in grandi cifre nere, tasti piatti e scontrino semplice."
+    ]
+   },
    {
     "date": "22 dicembre 2026",
     "title": "Cassa semplificata: schermo fisso, come una vera cassa",
