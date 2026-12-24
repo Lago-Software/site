@@ -176,7 +176,9 @@
 <section class="sec" id="contact"><div class="wrap">
 <div class="band"><div class="two2">
 <div><h2>Voyons <span class="grad">lago</span> chez vous.</h2><p>Une démo de 20 minutes, sur vos vraies activités. Né sur le terrain, dans un trampoline park, Lago est fait par quelqu’un qui connaît vos samedis après-midi.</p><p class="alt">Vous préférez écrire directement ? <a href="mailto:lago.software.contact@gmail.com">lago.software.contact@gmail.com</a></p></div>
-<form class="form" data-demo aria-label="Demande de démonstration">
+<form class="form" data-demo aria-label="Demande de démonstration" data-err="Merci d’indiquer votre nom et une adresse e-mail valide." data-busy="Envoi…" data-invalid="Vérifiez vos informations : adresse e-mail, téléphone, et pas plus d’un lien dans le message." data-wait="Merci de réessayer dans quelques secondes (ou dans une heure si vous avez déjà envoyé plusieurs demandes)." data-fail="L’envoi n’a pas abouti." data-fallback="Nous écrire par e-mail" data-sent="Merci, votre demande est bien arrivée." data-sentb="Nous vous répondons par e-mail à l’adresse indiquée ({email}). Vous pouvez fermer cette page." data-lbl="Nom|Établissement|E-mail|Téléphone|Activité" data-subject="Demande de démo Lago">
+<input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;opacity:0">
+<div class="ok" hidden tabindex="-1"><h3 data-t></h3><p data-b></p></div>
 <div class="two"><label>Nom *<input type="text" name="nom" autocomplete="name" required></label>
 <label>Établissement<input type="text" name="etablissement" autocomplete="organization"></label></div>
 <div class="two"><label>E-mail *<input type="email" name="email" autocomplete="email" required></label>

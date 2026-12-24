@@ -1,6 +1,7 @@
 // Adresse du serveur d'inscription Lago (cloud/LISEZMOI.md)
 var LAGO_CLOUD = 'https://lago-cloud.leherice-h.workers.dev';
 // Adresse qui reçoit les demandes de démo : la renseigner ici active le formulaire.
+var LAGO_T0 = Date.now(); /* heure d'affichage de la page : un envoi plus rapide que 3 s est refusé par le serveur */
 var LAGO_CONTACT_EMAIL = 'lago.software.contact@gmail.com';
 document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a.zoom');
@@ -21,17 +22,43 @@ document.addEventListener('click', function (e) {
 });
 document.addEventListener('submit', function (e) {
   var f = e.target;
-  if (!f.matches('form[data-demo]')) return;
+  if (!f.matches || !f.matches('form[data-demo]')) return;
   e.preventDefault();
   var g = function (n) { var el = f.elements[n]; return el ? String(el.value || '').trim() : ''; };
-  var out = f.querySelector('.msg');
+  var out = f.querySelector('.msg'), btn = f.querySelector('button[type=submit]');
   var say = function (t, ok) { out.textContent = t; out.style.color = ok ? '#166534' : '#9A3412'; };
-  if (!g('nom') || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(g('email'))) { say('Please enter your name and a valid email address.'); return; }
-  if (!LAGO_CONTACT_EMAIL) { say('Online requests open very soon. Thank you for your interest!'); return; }
-  var body = 'Name: ' + g('nom') + '\nBusiness: ' + (g('etablissement') || '-') + '\nEmail: ' + g('email') +
-    '\nPhone: ' + (g('telephone') || '-') + '\nIndustry: ' + g('activite') + '\n\n' + g('message');
-  location.href = 'mailto:' + LAGO_CONTACT_EMAIL + '?subject=' + encodeURIComponent('Lago demo request') + '&body=' + encodeURIComponent(body);
-  say('Your email app opens with the request pre-filled: all that’s left is to send it.', true);
+  if (!g('nom') || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(g('email'))) { say(f.dataset.err); return; }
+  /* plan B : la messagerie de la personne s'ouvre avec la demande pré-remplie (serveur injoignable) */
+  var mail = function () {
+    var L = (f.dataset.lbl || '').split('|');
+    var body = (L[0] || 'Nom') + ' : ' + g('nom') + '\n' + (L[1] || 'Établissement') + ' : ' + (g('etablissement') || '-') + '\n' + (L[2] || 'E-mail') + ' : ' + g('email') +
+      '\n' + (L[3] || 'Téléphone') + ' : ' + (g('telephone') || '-') + '\n' + (L[4] || 'Activité') + ' : ' + g('activite') + '\n\n' + g('message');
+    location.href = 'mailto:' + LAGO_CONTACT_EMAIL + '?subject=' + encodeURIComponent(f.dataset.subject || 'Demande de démo Lago') + '&body=' + encodeURIComponent(body);
+  };
+  if (!LAGO_CLOUD) { mail(); return; }
+  var t0 = btn.textContent; btn.disabled = true; btn.textContent = f.dataset.busy; say('');
+  fetch(LAGO_CLOUD.replace(/\/+$/, '') + '/v1/contact', { method: 'POST', headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ nom: g('nom'), etablissement: g('etablissement'), email: g('email'), telephone: g('telephone'), activite: g('activite'), message: g('message'),
+      lang: (document.documentElement.lang || 'fr').slice(0, 2), hp: g('hp'), dt: Date.now() - LAGO_T0 }) })
+    .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }, function () { return { s: r.status, j: {} }; }); })
+    .then(function (x) {
+      if (x.s !== 200 || !x.j || x.j.ok !== true) { var er = new Error('envoi'); er.status = x.s; throw er; }
+      var ok = f.querySelector('.ok');
+      Array.prototype.forEach.call(f.children, function (c) { if (c !== ok) c.style.display = 'none'; });
+      ok.querySelector('[data-t]').textContent = f.dataset.sent;
+      ok.querySelector('[data-b]').textContent = f.dataset.sentb.replace('{email}', g('email'));
+      ok.hidden = false; ok.focus({ preventScroll: true }); ok.scrollIntoView({ block: 'center' });
+    })
+    .catch(function (er) {
+      btn.disabled = false; btn.textContent = t0;
+      var s = er && er.status;
+      if (s === 400) { say(f.dataset.invalid); return; }
+      if (s === 429) { say(f.dataset.wait); return; }
+      /* serveur injoignable, route absente ou erreur : on le dit et on propose l'e-mail */
+      say(f.dataset.fail + ' ');
+      var a = document.createElement('a'); a.href = '#'; a.textContent = f.dataset.fallback;
+      a.addEventListener('click', function (ev) { ev.preventDefault(); mail(); }); out.appendChild(a);
+    });
 });
 
 /* page Télécharger : création immédiate d'un espace Lago prêt à l'emploi */
