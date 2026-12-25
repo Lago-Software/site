@@ -9,8 +9,16 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 24 décembre 2026",
+  "upd": "Mis à jour le 25 décembre 2026",
   "E": [
+   {
+    "date": "24 décembre 2026",
+    "title": "Assistant de démarrage plus fidèle",
+    "points": [
+     "À la création d’un établissement, l’assistant de démarrage liste maintenant les produits réellement créés (leur nombre, leurs noms et leurs prix), au lieu d’un simple exemple.",
+     "Caisse : les sous-catégories défilent sur une seule ligne sur tablette et téléphone, sans déborder de l’écran."
+    ]
+   },
    {
     "date": "24 décembre 2026",
     "title": "Code-barres : scannez vos produits à la caisse",
@@ -167,8 +175,16 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated on 24 December 2026",
+  "upd": "Updated on 25 December 2026",
   "E": [
+   {
+    "date": "24 December 2026",
+    "title": "A more accurate setup wizard",
+    "points": [
+     "When you create a business, the setup wizard now lists the products it actually creates (how many, their names and prices) instead of a simple example.",
+     "Till: sub-categories scroll on a single line on tablets and phones, without overflowing the screen."
+    ]
+   },
    {
     "date": "24 December 2026",
     "title": "Barcodes: scan your products at the till",
@@ -325,8 +341,16 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 24 de diciembre de 2026",
+  "upd": "Actualizado el 25 de diciembre de 2026",
   "E": [
+   {
+    "date": "24 de diciembre de 2026",
+    "title": "Asistente de inicio más fiel",
+    "points": [
+     "Al crear un establecimiento, el asistente de inicio muestra ahora los productos que realmente se crean (cuántos, sus nombres y precios) en lugar de un simple ejemplo.",
+     "Caja: las subcategorías se desplazan en una sola línea en tableta y móvil, sin salirse de la pantalla."
+    ]
+   },
    {
     "date": "24 de diciembre de 2026",
     "title": "Códigos de barras: escanee sus productos en la caja",
@@ -483,8 +507,16 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 24. Dezember 2026",
+  "upd": "Aktualisiert am 25. Dezember 2026",
   "E": [
+   {
+    "date": "24. Dezember 2026",
+    "title": "Genauerer Startassistent",
+    "points": [
+     "Beim Anlegen eines Betriebs listet der Startassistent jetzt die tatsächlich angelegten Produkte auf (Anzahl, Namen und Preise) statt nur eines Beispiels.",
+     "Kasse: Die Unterkategorien scrollen auf Tablet und Smartphone in einer Zeile, ohne über den Bildschirm hinauszuragen."
+    ]
+   },
    {
     "date": "24. Dezember 2026",
     "title": "Barcodes: Produkte an der Kasse scannen",
@@ -641,8 +673,16 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato il 24 dicembre 2026",
+  "upd": "Aggiornato il 25 dicembre 2026",
   "E": [
+   {
+    "date": "24 dicembre 2026",
+    "title": "Assistente di avvio più fedele",
+    "points": [
+     "Quando crei un’attività, l’assistente di avvio elenca ora i prodotti realmente creati (quanti, nomi e prezzi) invece di un semplice esempio.",
+     "Cassa: le sottocategorie scorrono su una sola riga su tablet e smartphone, senza uscire dallo schermo."
+    ]
+   },
    {
     "date": "24 dicembre 2026",
     "title": "Codici a barre: scansioni i prodotti in cassa",
