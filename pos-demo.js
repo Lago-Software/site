@@ -6,7 +6,7 @@
   try { T = JSON.parse(root.getAttribute('data-i18n') || '{}'); } catch (e) {}
   var act = 'tramp', lines = [], disc = false, auto = true, timers = [], no = 1042, busy = false;
   var list = root.querySelector('.pl'), totalEl = root.querySelector('.pt-total'), pay = root.querySelector('.pay'), ov = root.querySelector('.ppay'), dbtn = root.querySelector('.pdisc');
-  var money = function (c) { var v = (c / 100).toFixed(2); return T.loc === 'en' ? '€' + v : v.replace('.', ',') + ' €'; };
+  var money = function (c) { var v = (c / 100).toFixed(2); return ['en', 'ja', 'ko', 'zh', 'hi'].indexOf(T.loc) >= 0 ? '€' + v : v.replace('.', ',') + ' €'; };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
   function sums() {
     var s = 0, n = 0;

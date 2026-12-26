@@ -11,6 +11,7 @@ INLINE={'a','strong','em','b','i','span','br','sup','sub','small','code','u','ma
 NAMES={'pt':('Português','pt_PT'),'nl':('Nederlands','nl_NL'),'pl':('Polski','pl_PL'),'sv':('Svenska','sv_SE'),'da':('Dansk','da_DK'),'no':('Norsk','nb_NO'),'fi':('Suomi','fi_FI'),'ca':('Català','ca_ES'),'tr':('Türkçe','tr_TR'),'ro':('Română','ro_RO'),'cs':('Čeština','cs_CZ'),'el':('Ελληνικά','el_GR'),'hu':('Magyar','hu_HU'),'ja':('日本語','ja_JP'),'ko':('한국어','ko_KR'),'zh':('中文','zh_CN'),'ar':('العربية','ar_AR'),'pt-BR':('Português (Brasil)','pt_BR'),'id':('Bahasa Indonesia','id_ID'),'hi':('हिन्दी','hi_IN'),'uk':('Українська','uk_UA'),'he':('עברית','he_IL'),'vi':('Tiếng Việt','vi_VN')}
 BASE=['fr','en','es','de','it']
 RTL={'ar','he'}
+DOTDEC={'ja','ko','zh','hi'}  # langues à point décimal : prix écrits €14.00 (comme en anglais)
 def done_langs():
     return [l for l in NAMES if os.path.exists(f'{R}/{l}/index.html')]
 def url(l,p):
@@ -86,7 +87,7 @@ def build(lang):
             d=json.loads(o['data-i18n']); d.update(upd); d['loc']=lang if lang!='pt-BR' else 'pt'; o['data-i18n']=json.dumps(d,ensure_ascii=False)
         for sp in soup.select('span.pr'):
             m=re.fullmatch(r'€\s*(\d+)[.,](\d\d)',sp.get_text().strip())
-            if m: sp.string=f'{m.group(1)},{m.group(2)} €'
+            if m: sp.string=(f'€{m.group(1)}.{m.group(2)}' if lang in DOTDEC else f'{m.group(1)},{m.group(2)} €')
         h=soup.html; h['lang']=lang
         if lang in RTL: h['dir']='rtl'
         # liens internes : pages de base -> langue ; le reste reste en anglais
