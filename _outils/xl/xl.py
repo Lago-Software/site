@@ -148,7 +148,7 @@ def links():
         return s[:pos]+block(p)+('\n' if '\n' in ws else '')+((autres+'\n') if autres else '')+s[end+len(ws):]
     def nav(cur,p,lab):
         parts=[]
-        for l in langs:
+        for l in [x for x in langs if has(x,p)]:   # jamais de lien vers une version qui n'existe pas
             n={'fr':'Français','en':'English','es':'Español','de':'Deutsch','it':'Italiano'}.get(l) or NAMES[l][0]
             if l==cur: parts.append(f'<strong aria-current="true" style="color:inherit">{n}</strong>')
             else: parts.append(f'<a href="{url(l,p)}" hreflang="{l}" lang="{l}" style="color:inherit;text-decoration:underline">{n}</a>')

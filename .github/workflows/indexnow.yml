@@ -1,0 +1,55 @@
+name: IndexNow
+
+# Après chaque mise en ligne sur main, prévient Bing, Yandex et les moteurs compatibles
+# des pages ajoutées ou modifiées (https://www.indexnow.org/). Google n'utilise pas IndexNow :
+# il lit le sitemap.xml.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'sitemap.xml'
+  workflow_dispatch:
+
+jobs:
+  notifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Liste des pages modifiées
+        id: liste
+        run: |
+          KEY=$(cat 5f76642296b92fab84d15797c99a0205.txt | tr -d '[:space:]')
+          echo "key=$KEY" >> "$GITHUB_OUTPUT"
+          git diff --name-only --diff-filter=AM HEAD~1 HEAD -- '*.html' > modifiees.txt || true
+          python3 - <<'PY'
+          import json, re
+          urls = []
+          for f in open('modifiees.txt', encoding='utf-8').read().split():
+              if f.startswith(('_outils/', '.github/')):
+                  continue
+              u = 'https://lago-caisse.fr/' + re.sub(r'(^|/)index\.html$', r'\1', f)
+              urls.append(u)
+          json.dump(sorted(set(urls))[:9000], open('urls.json', 'w'))
+          print(len(urls), 'pages à notifier')
+          PY
+      - name: Attendre la publication de GitHub Pages
+        run: sleep 120
+      - name: Notifier IndexNow
+        run: |
+          N=$(python3 -c "import json;print(len(json.load(open('urls.json'))))")
+          if [ "$N" = "0" ]; then echo "Rien à notifier"; exit 0; fi
+          python3 - <<PY > corps.json
+          import json
+          print(json.dumps({"host": "lago-caisse.fr", "key": "${{ steps.liste.outputs.key }}",
+                            "keyLocation": "https://lago-caisse.fr/${{ steps.liste.outputs.key }}.txt",
+                            "urlList": json.load(open('urls.json'))}))
+          PY
+          CODE=$(curl -s -o reponse.txt -w '%{http_code}' -X POST 'https://api.indexnow.org/IndexNow' \
+            -H 'Content-Type: application/json; charset=utf-8' --data @corps.json)
+          echo "IndexNow a répondu $CODE pour $N pages"
+          cat reponse.txt
+          # 200 et 202 = accepté ; on ne bloque pas la mise en ligne en cas d'erreur du service
+          case "$CODE" in 200|202) ;; *) echo "::warning::IndexNow a répondu $CODE" ;; esac
