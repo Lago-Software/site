@@ -9,8 +9,18 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 25 décembre 2026",
+  "upd": "Mis à jour le 27 décembre 2026",
   "E": [
+   {
+    "date": "26 décembre 2026",
+    "title": "Remboursement partiel, ticket 80 mm et code-barres normalisés",
+    "points": [
+     "Remboursement partiel : le bouton « Rembourser une partie » du ticket permet de choisir les articles et les quantités rendus. Un avoir est établi, le ticket d’origine reste conservé.",
+     "Vous choisissez le moyen de remboursement, ou « Comme à l’encaissement ». Plusieurs remboursements successifs sont possibles : « Rembourser le reste » termine le ticket.",
+     "Bouton « Imprimer » sur le ticket, l’avoir et le duplicata : mise en page 80 mm pour imprimante thermique ou toute imprimante installée.",
+     "Code-barres : contrôle des codes EAN-8, EAN-13, UPC-A et GTIN-14 (clé de contrôle), codes internes acceptés, douchettes se terminant par Entrée ou Tab, y compris sur clavier AZERTY."
+    ]
+   },
    {
     "date": "24 décembre 2026",
     "title": "Assistant de démarrage plus fidèle",
@@ -175,8 +185,18 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated on 25 December 2026",
+  "upd": "Updated on 27 December 2026",
   "E": [
+   {
+    "date": "26 December 2026",
+    "title": "Partial refunds, 80 mm receipts and standard barcodes",
+    "points": [
+     "Partial refund: the “Rembourser une partie” button on a receipt lets you choose the items and quantities given back. A credit note is issued and the original receipt is kept.",
+     "You choose how to refund, or keep “as at checkout”. Several refunds in a row are possible, and “Rembourser le reste” closes the receipt.",
+     "New “Imprimer” button on the receipt, credit note and duplicate: 80 mm layout for a thermal printer or any installed printer.",
+     "Barcodes: EAN-8, EAN-13, UPC-A and GTIN-14 codes are checked (check digit), internal codes are accepted, and scanners ending with Enter or Tab work, including on an AZERTY keyboard."
+    ]
+   },
    {
     "date": "24 December 2026",
     "title": "A more accurate setup wizard",
@@ -341,8 +361,18 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 25 de diciembre de 2026",
+  "upd": "Actualizado el 27 de diciembre de 2026",
   "E": [
+   {
+    "date": "26 de diciembre de 2026",
+    "title": "Reembolso parcial, ticket de 80 mm y códigos de barras normalizados",
+    "points": [
+     "Reembolso parcial: el botón « Rembourser une partie » del ticket permite elegir los artículos y las cantidades devueltas. Se emite un abono y el ticket original se conserva.",
+     "Usted elige la forma de reembolso, o « Comme à l’encaissement ». Se pueden hacer varios reembolsos seguidos; « Rembourser le reste » cierra el ticket.",
+     "Nuevo botón « Imprimer » en el ticket, el abono y el duplicado: formato de 80 mm para impresora térmica o cualquier impresora instalada.",
+     "Códigos de barras: se controlan los códigos EAN-8, EAN-13, UPC-A y GTIN-14 (dígito de control), se aceptan códigos internos y los lectores que terminan con Intro o Tab, también en teclado AZERTY."
+    ]
+   },
    {
     "date": "24 de diciembre de 2026",
     "title": "Asistente de inicio más fiel",
@@ -507,8 +537,18 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 25. Dezember 2026",
+  "upd": "Aktualisiert am 27. Dezember 2026",
   "E": [
+   {
+    "date": "26. Dezember 2026",
+    "title": "Teilerstattung, Bon im 80-mm-Format und genormte Barcodes",
+    "points": [
+     "Teilerstattung: Mit der Schaltfläche « Rembourser une partie » am Bon wählen Sie Artikel und Mengen, die zurückgegeben werden. Es wird eine Gutschrift erstellt, der ursprüngliche Bon bleibt erhalten.",
+     "Sie wählen die Erstattungsart oder « Comme à l’encaissement ». Mehrere Erstattungen nacheinander sind möglich; « Rembourser le reste » schließt den Bon ab.",
+     "Neue Schaltfläche « Imprimer » am Bon, an der Gutschrift und am Duplikat: 80-mm-Layout für Thermodrucker oder jeden installierten Drucker.",
+     "Barcodes: EAN-8, EAN-13, UPC-A und GTIN-14 werden geprüft (Prüfziffer), interne Codes werden akzeptiert, Scanner mit Enter oder Tab als Abschluss funktionieren, auch auf AZERTY-Tastatur."
+    ]
+   },
    {
     "date": "24. Dezember 2026",
     "title": "Genauerer Startassistent",
@@ -673,8 +713,18 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato il 25 dicembre 2026",
+  "upd": "Aggiornato il 27 dicembre 2026",
   "E": [
+   {
+    "date": "26 dicembre 2026",
+    "title": "Rimborso parziale, scontrino da 80 mm e codici a barre normalizzati",
+    "points": [
+     "Rimborso parziale: il pulsante « Rembourser une partie » sullo scontrino permette di scegliere gli articoli e le quantità restituite. Viene emessa una nota di credito e lo scontrino originale resta conservato.",
+     "Lei sceglie il mezzo di rimborso, oppure « Comme à l’encaissement ». Si possono fare più rimborsi di seguito; « Rembourser le reste » chiude lo scontrino.",
+     "Nuovo pulsante « Imprimer » su scontrino, nota di credito e duplicato: formato 80 mm per stampante termica o qualsiasi stampante installata.",
+     "Codici a barre: vengono controllati i codici EAN-8, EAN-13, UPC-A e GTIN-14 (cifra di controllo), sono accettati i codici interni e i lettori che terminano con Invio o Tab, anche su tastiera AZERTY."
+    ]
+   },
    {
     "date": "24 dicembre 2026",
     "title": "Assistente di avvio più fedele",
