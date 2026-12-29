@@ -9,8 +9,18 @@
   "eb": "Nouveautés",
   "h1": "Ce que Lago a gagné ces derniers jours",
   "lead": "Chaque ajout du logiciel est mis en ligne tout de suite, sans rien à installer. Voici les derniers.",
-  "upd": "Mis à jour le 27 décembre 2026",
+  "upd": "Mis à jour le 29 décembre 2026",
   "E": [
+   {
+    "date": "28 décembre 2026",
+    "title": "Carte de fidélité sur iPhone et caisse sur téléphone",
+    "points": [
+     "Scanner la carte du client : sur iPhone et iPad, Lago lit désormais le QR code avec la caméra, sans rien installer. L’image est analysée dans l’appareil.",
+     "En caisse, le bouton « Scanner la carte du client » rattache la carte lue au ticket en cours.",
+     "Carte Wallet : un bouton « Partager le lien » envoie la carte de fidélité au client, avec un rappel d’ouvrir le lien avec Safari sur iPhone.",
+     "Caisse sur téléphone : les sous-catégories tiennent sur une seule ligne."
+    ]
+   },
    {
     "date": "26 décembre 2026",
     "title": "Remboursement partiel, ticket 80 mm et code-barres normalisés",
@@ -185,8 +195,18 @@
   "eb": "What’s new",
   "h1": "What Lago has gained lately",
   "lead": "Every addition to the software goes live right away, with nothing to install. Here are the latest ones.",
-  "upd": "Updated on 27 December 2026",
+  "upd": "Updated on 29 December 2026",
   "E": [
+   {
+    "date": "28 December 2026",
+    "title": "Loyalty card on iPhone and till on phone",
+    "points": [
+     "Scan the customer’s card: on iPhone and iPad, Lago now reads the QR code with the camera, with nothing to install. The image is analysed on the device.",
+     "At the till, the “Scan the customer’s card” button attaches the scanned card to the current sale.",
+     "Wallet card: a “Share the link” button sends the loyalty card to the customer, with a reminder to open the link in Safari on iPhone.",
+     "Till on a phone: sub-categories now fit on a single line."
+    ]
+   },
    {
     "date": "26 December 2026",
     "title": "Partial refunds, 80 mm receipts and standard barcodes",
@@ -361,8 +381,18 @@
   "eb": "Novedades",
   "h1": "Lo que Lago ha ganado estos días",
   "lead": "Cada mejora del software se publica al instante, sin instalar nada. Estas son las últimas.",
-  "upd": "Actualizado el 27 de diciembre de 2026",
+  "upd": "Actualizado el 29 de diciembre de 2026",
   "E": [
+   {
+    "date": "28 de diciembre de 2026",
+    "title": "Tarjeta de fidelidad en iPhone y caja en el móvil",
+    "points": [
+     "Escanear la tarjeta del cliente: en iPhone y iPad, Lago ahora lee el código QR con la cámara, sin instalar nada. La imagen se analiza en el propio dispositivo.",
+     "En caja, el botón «Escanear la tarjeta del cliente» asocia la tarjeta leída al ticket en curso.",
+     "Tarjeta Wallet: un botón «Compartir el enlace» envía la tarjeta de fidelidad al cliente, con un recordatorio para abrir el enlace con Safari en iPhone.",
+     "Caja en el móvil: las subcategorías caben en una sola línea."
+    ]
+   },
    {
     "date": "26 de diciembre de 2026",
     "title": "Reembolso parcial, ticket de 80 mm y códigos de barras normalizados",
@@ -537,8 +567,18 @@
   "eb": "Neuigkeiten",
   "h1": "Was Lago in den letzten Tagen dazugewonnen hat",
   "lead": "Jede neue Funktion ist sofort online, ohne etwas zu installieren. Hier sind die neuesten.",
-  "upd": "Aktualisiert am 27. Dezember 2026",
+  "upd": "Aktualisiert am 29. Dezember 2026",
   "E": [
+   {
+    "date": "28. Dezember 2026",
+    "title": "Kundenkarte auf dem iPhone und Kasse auf dem Handy",
+    "points": [
+     "Karte des Kunden scannen: Auf iPhone und iPad liest Lago den QR-Code jetzt mit der Kamera, ohne etwas zu installieren. Das Bild wird auf dem Gerät ausgewertet.",
+     "An der Kasse ordnet die Schaltfläche „Karte des Kunden scannen“ die gelesene Karte dem laufenden Bon zu.",
+     "Wallet-Karte: Mit „Link teilen“ schicken Sie dem Kunden die Kundenkarte, mit dem Hinweis, den Link auf dem iPhone in Safari zu öffnen.",
+     "Kasse auf dem Handy: Die Unterkategorien passen in eine einzige Zeile."
+    ]
+   },
    {
     "date": "26. Dezember 2026",
     "title": "Teilerstattung, Bon im 80-mm-Format und genormte Barcodes",
@@ -713,8 +753,18 @@
   "eb": "Novità",
   "h1": "Cosa ha guadagnato Lago negli ultimi giorni",
   "lead": "Ogni novità del software va online subito, senza installare nulla. Ecco le ultime.",
-  "upd": "Aggiornato il 27 dicembre 2026",
+  "upd": "Aggiornato il 29 dicembre 2026",
   "E": [
+   {
+    "date": "28 dicembre 2026",
+    "title": "Carta fedeltà su iPhone e cassa sul telefono",
+    "points": [
+     "Scansione della carta del cliente: su iPhone e iPad Lago ora legge il QR code con la fotocamera, senza installare nulla. L’immagine viene analizzata sul dispositivo.",
+     "In cassa, il pulsante «Scansiona la carta del cliente» collega la carta letta allo scontrino in corso.",
+     "Carta Wallet: un pulsante «Condividi il link» invia la carta fedeltà al cliente, con il promemoria di aprire il link con Safari su iPhone.",
+     "Cassa sul telefono: le sottocategorie stanno su una sola riga."
+    ]
+   },
    {
     "date": "26 dicembre 2026",
     "title": "Rimborso parziale, scontrino da 80 mm e codici a barre normalizzati",
