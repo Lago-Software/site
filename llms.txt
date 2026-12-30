@@ -42,6 +42,7 @@
 - [Logiciel de caisse pour salon de coiffure](https://lago-caisse.fr/guides/logiciel-de-caisse-salon-de-coiffure.html)
 - [Logiciel de caisse pour restaurant : règles et choix](https://lago-caisse.fr/guides/logiciel-de-caisse-restaurant.html)
 - [Logiciel de réservation et de caisse pour escape game](https://lago-caisse.fr/guides/logiciel-reservation-escape-game.html)
+- [Logiciel de caisse pour boulangerie : TVA sur place et à emporter](https://lago-caisse.fr/guides/logiciel-de-caisse-boulangerie.html)
 - [Logiciel de caisse pour boutique : les critères](https://lago-caisse.fr/guides/logiciel-de-caisse-boutique.html)
 - [Logiciel de caisse pour salle d'escalade](https://lago-caisse.fr/guides/logiciel-de-caisse-salle-d-escalade.html)
 - [Logiciel de caisse pour laser game : le guide 2026](https://lago-caisse.fr/guides/logiciel-de-caisse-laser-game.html)
