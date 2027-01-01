@@ -74,7 +74,7 @@ for p in sorted(pages()):
     if not title: err.append(f'{r} : titre absent')
     elif len(title) > 65: warn.append(f'{r} : titre de {len(title)} caractères')
     if not desc: err.append(f'{r} : description absente')
-    elif not 70 <= len(desc) <= 170: warn.append(f'{r} : description de {len(desc)} caractères')
+    elif not (30 if lang in ('zh','ja','ko') else 70) <= len(desc) <= 170: warn.append(f'{r} : description de {len(desc)} caractères')
     if h1 != 1: err.append(f'{r} : {h1} balises H1')
     titles[(lang, title)].append(r)
     ts = set()
